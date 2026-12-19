@@ -1,0 +1,290 @@
+[
+ {
+  "id": "00_0",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-10%\" pitch=\"-4%\">Radio Nubis presenta… ¡El viaje de Nubis! Una radionovela del INSIVUMEH.</prosody>"
+ },
+ {
+  "id": "00_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Muy arriba, sobre los volcanes de Guatemala, flotaba Nubis: una nubecita blanca con mil preguntas.</prosody>"
+ },
+ {
+  "id": "00_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Hola! Soy Nubis. Hoy desperté con una duda gigante que no me deja flotar en paz...</prosody>"
+ },
+ {
+  "id": "01_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">En el cielo, las demás nubes discutían sin ponerse de acuerdo.</prosody>"
+ },
+ {
+  "id": "01_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Unas dicen que hoy hace «mal clima» y otras que hace «mal tiempo». ¿No son lo mismo? ¡Tengo que averiguarlo!</prosody>"
+ },
+ {
+  "id": "02_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Nubis escuchó que allá abajo existe un lugar donde entienden el idioma del cielo.</prosody>"
+ },
+ {
+  "id": "02_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Allá voy! Si bajo despacito, seguro encuentro a alguien que me lo explique.</prosody>"
+ },
+ {
+  "id": "03_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Deslizándose con el viento, Nubis vio montañas verdes, techos de colores y un edificio muy especial. ¡Y de pronto le salieron bracitos y piernitas!</prosody>"
+ },
+ {
+  "id": "03_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mirá qué bonito se ve todo desde aquí! Ese jardín lleno de aparatitos tiene que ser el lugar.</prosody>"
+ },
+ {
+  "id": "04_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Nubis aterrizó suavemente en el jardín del Observatorio Nacional, sede del INSIVUMEH.</prosody>"
+ },
+ {
+  "id": "04_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Guau! Qué lugar tan interesante... ¿Habrá alguien por aquí?</prosody>"
+ },
+ {
+  "id": "05_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Así se ve el Observatorio Nacional en la vida real, en la Finca La Aurora. ¿Reconocés las dos torres de cúpula verde?</prosody>"
+ },
+ {
+  "id": "06_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Fundado en 1925, el Observatorio cumplió cien años en 2025, y hoy sigue siendo la sede del INSIVUMEH.</prosody>"
+ },
+ {
+  "id": "07_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Antes de que pudiera tocar la puerta, tres personas con batas y sonrisas salieron a recibir a Nubis.</prosody>"
+ },
+ {
+  "id": "07_2",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "inner": "<prosody rate=\"-2%\">¡Hola, nubecita! Qué sorpresa tan bonita. ¡Te damos la bienvenida al INSIVUMEH!</prosody>"
+ },
+ {
+  "id": "08_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Nubis se sintió en casa de inmediato. El científico, la científica y el técnico se presentaron con alegría.</prosody>"
+ },
+ {
+  "id": "08_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Hola a todos! Me llamo Nubis y bajé del cielo porque tengo una gran pregunta.</prosody>"
+ },
+ {
+  "id": "09_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">El equipo escuchó a Nubis con mucha atención.</prosody>"
+ },
+ {
+  "id": "09_2",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">¡Qué excelente pregunta, Nubis! Mucha gente confunde el tiempo con el clima. Vení, te lo mostramos.</prosody>"
+ },
+ {
+  "id": "10_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Caminaron entre casetas blancas, veletas girando y termómetros muy precisos.</prosody>"
+ },
+ {
+  "id": "10_2",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "inner": "<prosody rate=\"+0%\">Aquí medimos el viento, el calor y la lluvia todos los días, ¡sin perdernos un solo detalle!</prosody>"
+ },
+ {
+  "id": "11_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Nubis se emocionó al ver cómo cada instrumento ayudaba a entender lo que pasa arriba.</prosody>"
+ },
+ {
+  "id": "11_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Qué genial! Entonces ustedes platican con el cielo usando estos aparatos.</prosody>"
+ },
+ {
+  "id": "12_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Luego subieron a la terraza del Observatorio, donde más instrumentos vigilan el cielo todo el día. Nubis volaba de pura felicidad.</prosody>"
+ },
+ {
+  "id": "12_2",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "inner": "<prosody rate=\"+0%\">Desde aquí arriba nada le estorba al viento ni a la lluvia: ¡por eso también medimos en la terraza!</prosody>"
+ },
+ {
+  "id": "13_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Al entrar al laboratorio, la científica le mostró un mapa lleno de líneas y números pequeñitos.</prosody>"
+ },
+ {
+  "id": "13_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Mmm... por más que me acerco, ¡todo se ve borroso! Creo que necesito ayuda para leer esto.</prosody>"
+ },
+ {
+  "id": "14_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Con una sonrisa, el equipo le regaló a Nubis unas gafas hechas justo a su medida.</prosody>"
+ },
+ {
+  "id": "14_2",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "inner": "<prosody rate=\"-2%\">¡Probatelas, Nubis! Ahora vas a poder ver el cielo con ojos de ciencia.</prosody>"
+ },
+ {
+  "id": "14_3",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Guau, ahora sí veo todo clarísimo! ¡Gracias, amigos!</prosody>"
+ },
+ {
+  "id": "15_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Ya con sus gafas nuevas, Nubis miró por la ventana cómo cambiaba el cielo.</prosody>"
+ },
+ {
+  "id": "15_2",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">El TIEMPO es lo que pasa hoy y ahora mismo: si hay sol, viento o lluvia. ¡Cambia en cuestión de horas!</prosody>"
+ },
+ {
+  "id": "16_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">La científica le dio un truco facilísimo para no olvidarlo jamás.</prosody>"
+ },
+ {
+  "id": "16_2",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "inner": "<prosody rate=\"-2%\">Pensalo así: el tiempo es la ropa que elegís ponerte hoy. En la mañana gorra para el sol, ¡y en la tarde capa para la lluvia!</prosody>"
+ },
+ {
+  "id": "17_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Luego, el técnico le enseñó unos libros enormes llenos de registros de muchos años.</prosody>"
+ },
+ {
+  "id": "17_2",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "inner": "<prosody rate=\"+0%\">El CLIMA es el promedio del tiempo durante muchos años, ¡como 30 años o más! Es lo que esperamos en cada época.</prosody>"
+ },
+ {
+  "id": "18_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Nubis dio un saltito de emoción al conectar las dos ideas.</prosody>"
+ },
+ {
+  "id": "18_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ah, con razón! El tiempo es lo que me pongo hoy, y el clima es todo mi clóset del año. ¡Qué fácil!</prosody>"
+ },
+ {
+  "id": "19_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">El equipo le explicó que estudiar el tiempo y el clima ayuda a proteger a las familias y las cosechas.</prosody>"
+ },
+ {
+  "id": "19_2",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Cuando compartimos información confiable, todos pueden prepararse mejor y cuidarse.</prosody>"
+ },
+ {
+  "id": "20_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">A Nubis se le iluminaron los ojos detrás de sus gafas.</prosody>"
+ },
+ {
+  "id": "20_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Yo también quiero ayudar! Puedo viajar por toda Guatemala contando lo que aprendí.</prosody>"
+ },
+ {
+  "id": "21_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Para celebrar, el equipo le entregó su uniforme oficial: un suéter calientito, una bufanda y su propio pluviómetro del INSIVUMEH.</prosody>"
+ },
+ {
+  "id": "21_2",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "inner": "<prosody rate=\"+0%\">¡Oficialmente sos parte del equipo, Nubis! Cuidá bien ese pluviómetro.</prosody>"
+ },
+ {
+  "id": "22_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Así se ve Nubis en su versión oficial en 3D, la nube que acompaña al equipo de Meteorología del INSIVUMEH en actividades educativas.</prosody>"
+ },
+ {
+  "id": "23_1",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-6%\">Feliz y con mucho orgullo, Nubis se despidió de sus nuevos amigos, con ganas de cuidar y enseñar a todos.</prosody>"
+ },
+ {
+  "id": "23_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Nos vemos pronto, amigos! Recuerden: conocer el tiempo y el clima nos ayuda a cuidarnos todos.</prosody>"
+ },
+ {
+  "id": "23_9",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "inner": "<prosody rate=\"-10%\" pitch=\"-4%\">Y así termina este capítulo… pero el viaje de Nubis apenas comienza. Hasta la próxima, en Radio Nubis.</prosody>"
+ }
+]
