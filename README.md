@@ -6,7 +6,7 @@ Tira cómica interactiva del INSIVUMEH: Nubis, una nube con mil preguntas, baja 
 
 Abrí `index.html` en el navegador. Funciona en compu y en teléfono.
 
-- **🔊 Narrar** reproduce la escena como radionovela: narrador, voces distintas para cada personaje, marimba y sonidos de ambiente.
+- **🔊 Narrar** reproduce la escena como radionovela, frase por frase con voces de Azure: se resalta la narración o el globo que está sonando. Tocá un globo para oír solo esa frase.
 - **⚙️ Opciones**: lectura automática, ficha de Nubis y las páginas originales de Canva.
 - Para cambiar de escena: tocá el borde izquierdo o derecho de la imagen, deslizá el dedo o usá los botones.
 - Efecto 2.5D: al mover el mouse, arrastrar o inclinar el teléfono, cada capa se mueve a distinta profundidad.
@@ -22,7 +22,8 @@ Abrí `index.html` en el navegador. Funciona en compu y en teléfono.
 | `img/*_d.jpg` | Mapa de profundidad del fondo |
 | `img/orig*.jpg` | Páginas originales de la tira en Canva |
 | `img/foto*.jpg`, `img/sello.png` | Fotos reales del Observatorio y sello institucional |
-| `audio/pNN.mp3` | Radionovela: una pista por página |
+| `audio/l/NN_k.mp3` | Una frase por archivo (página NN; k=1 narración, 2+ diálogos, 0 y 9 locutor) |
+| `audio/amb/` | Marimba de entrada y cambio de escena, y ambientes en bucle |
 | `radionovela/` | Guion por voz (`lineas.json`), script de Azure Speech y mezcla |
 
 Los cuadros `n*` son del guion de 20 escenas; `c10`, `c12` y `c20` se reutilizan de la versión anterior.

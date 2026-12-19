@@ -18,7 +18,9 @@ article{background:#fff8e7;color:#103649;border-radius:8px 26px 26px 8px;margin:
 @keyframes popup{from{transform:var(--z) rotateX(-75deg);opacity:0}}
 .bgin{animation:bgin .8s ease-out both}@keyframes bgin{from{transform:var(--z) scale(1.12);opacity:.3}}
 .head h1{font:bold clamp(22px,3.4vw,42px)/1.08 Georgia,serif;margin:2px 0 2px}.head{padding:0 4px}
-.bubs{position:absolute;inset:0;z-index:5;pointer-events:none}
+.bubs{position:absolute;inset:0;z-index:5;pointer-events:none}.bub{pointer-events:auto;cursor:pointer}
+.bub.speaking{box-shadow:0 0 0 .5cqw #ffd23f,0 .35cqw 0 #1d344230;transform:translateX(-50%) scale(1.05);transition:transform .25s,box-shadow .25s}
+#txt{cursor:pointer;border-radius:8px;transition:background .3s}#txt.speaking{background:#fff1b8;color:#103649}
 .bubs svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .bub{position:absolute;transform:translateX(-50%);background:#fff;border:max(1.5px,.3cqw) solid #1d3442;border-radius:1.4em;padding:.4em .7em .45em;
  font:700 clamp(7.5px,1.7cqw,20px)/1.18 "Comic Neue","Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;color:#13232c;text-align:center;
@@ -176,13 +178,25 @@ const DG=(()=>{const c=document.createElement('canvas');c.className='layer';cons
    const slot=document.getElementById('bgslot');if(slot){const L=slot.firstElementChild;L.replaceChildren(c);}}catch(e){}},
   draw(ox,oy){if(!ready)return;const r=c.getBoundingClientRect(),dp=Math.min(devicePixelRatio||1,2),W=Math.min(1280,Math.round(r.width*dp)),H=Math.round(W*9/16);if(c.width!==W){c.width=W;c.height=H}g.viewport(0,0,W,H);g.uniform2f(uo,ox,oy);g.drawArrays(g.TRIANGLE_STRIP,0,4)}}})();
 const src=p=>typeof IMG!=='undefined'&&IMG[p]||p;
-// radionovela: una pista por página (voces de Azure, marimba y ambientes); si falta, voz del navegador
-const AUD=new Audio();AUD.preload='auto';
-function hush(){AUD.pause();if(window.speechSynthesis)speechSynthesis.cancel()}
-function speak(t){hush();if(!voice)return;const src=full?null:`audio/p${String(i).padStart(2,'0')}.mp3`;
- const next=()=>{if(timer&&!full)timer=setTimeout(()=>move(1),1500)};
- if(src){AUD.src=src;AUD.onended=next;AUD.play().catch(()=>tts(t,next));return}
- tts(t,next)}
+// radionovela: cada frase con su voz de Azure; se resalta el texto o el globo que está sonando
+const LINES={"0": ["00_0", "00_1", "00_2"], "1": ["01_1", "01_2"], "2": ["02_1", "02_2"], "3": ["03_1", "03_2"], "4": ["04_1", "04_2"], "5": ["05_1"], "6": ["06_1"], "7": ["07_1", "07_2"], "8": ["08_1", "08_2"], "9": ["09_1", "09_2"], "10": ["10_1", "10_2"], "11": ["11_1", "11_2"], "12": ["12_1", "12_2"], "13": ["13_1", "13_2"], "14": ["14_1", "14_2", "14_3"], "15": ["15_1", "15_2"], "16": ["16_1", "16_2"], "17": ["17_1", "17_2"], "18": ["18_1", "18_2"], "19": ["19_1", "19_2"], "20": ["20_1", "20_2"], "21": ["21_1", "21_2"], "22": ["22_1"], "23": ["23_1", "23_2", "23_9"]},AMBP={"0": "viento", "1": "viento", "2": "viento", "3": "viento", "4": "pajaros", "5": "marimba", "6": "marimba", "7": "pajaros", "8": "sala", "9": "sala", "10": "pajaros", "11": "pajaros", "12": "pajaros", "13": "sala", "14": "sala", "15": "lluvia", "16": "sala", "17": "sala", "18": "sala", "19": "sala", "20": "sala", "21": "sala", "22": "marimba", "23": "pajaros"};
+const aurl=p=>(typeof AUDS!=='undefined'&&AUDS[p])||p;
+const AUD=new Audio(),BED=new Audio(),FX=new Audio();BED.loop=true;BED.volume=.35;FX.volume=.8;let qTok=0;
+function mark(id){document.querySelectorAll('.speaking').forEach(e=>e.classList.remove('speaking'));if(!id)return;
+ const k=+id.split('_')[1];const el=k>=2&&k<9?document.querySelector(`.bub[data-j="${k-2}"]`):$('#txt');if(el)el.classList.add('speaking')}
+function hush(){qTok++;AUD.pause();FX.pause();BED.pause();mark(null);if(window.speechSynthesis)speechSynthesis.cancel()}
+function playIds(ids,done,withFx){const t=++qTok;let n=0;
+ const step=()=>{if(t!==qTok)return;if(n>=ids.length){mark(null);if(done)done();return}const id=ids[n++];mark(id);
+  AUD.src=aurl(`audio/l/${id}.mp3`);AUD.onended=()=>{if(t!==qTok)return;mark(null);setTimeout(step,380)};AUD.play().catch(()=>{mark(null)})};
+ if(withFx){FX.src=aurl(withFx);FX.currentTime=0;FX.play().catch(()=>{});setTimeout(step,withFx.includes('tema')?2200:650)}else step()}
+function speak(t){hush();if(!voice)return;const next=()=>{if(timer&&!full)timer=setTimeout(()=>move(1),1500)};
+ const ids=full?null:LINES[i];if(!ids){tts(t,next);return}
+ const amb=AMBP[i];if(amb){BED.src=aurl(`audio/amb/${amb}.mp3`);BED.play().catch(()=>{})}
+ playIds(ids,()=>{if(i===S.length-1){FX.src=aurl('audio/amb/final.mp3');FX.play().catch(()=>{})}next()},i===0?'audio/amb/tema.mp3':'audio/amb/cambio.mp3')}
+// tocar un globo o la narración: se oye solo esa frase
+document.addEventListener('click',e=>{const b=e.target.closest('.bub');const tx=e.target.closest('#txt');if(!b&&!tx)return;const ids=LINES[i];if(!ids||full)return;
+ const id=b?ids.find(x=>+x.split('_')[1]===2+ +b.dataset.j):ids.find(x=>x.endsWith('_1'));if(!id)return;e.stopPropagation();
+ AUD.pause();playIds([id],()=>{if(voice)mark(null)})},true);
 function tts(t,next){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='es-MX';const vs=speechSynthesis.getVoices();const v=vs.find(v=>/es[-_](GT|MX|US|419)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang));if(v)u.voice=v;u.rate=.95;u.onend=next;speechSynthesis.speak(u)}
 const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const num=j=>S.slice(0,j+1).filter(x=>!x.x).length;
