@@ -1,1 +1,1 @@
-window.VOZ_LISTA=false;
+window.VOZ_LISTA=true;
