@@ -43,3 +43,15 @@ La edad del Observatorio (fundado el 15 de septiembre de 1925) se calcula sola c
 Voces de Azure Speech: narrador y locutor (es-MX-JorgeNeural), Nubis (es-GT-MartaNeural con tono alto y dulce), científico (es-GT-AndresNeural), científica (es-MX-DaliaNeural) y técnico (es-MX-CecilioNeural).
 
 Para regenerar las voces en la PC con la clave de Azure: ejecutar `radionovela/GENERAR_VOCES.bat` (lee la clave de `G:\GeoTIFF_IA\.env`, no la guarda en el repositorio). Luego `mezcla.py` arma las pistas con la marimba y los ambientes.
+
+## Idiomas mayas y sugerencias
+
+El libro tiene un selector de idioma: Español, K'iche', Kaqchikel, Q'eqchi' y Mam.
+Las traducciones mayas son **borradores automáticos** y necesitan revisión de hablantes nativos
+(idealmente con la Academia de Lenguas Mayas de Guatemala). Por ahora la narración con voz es solo en español.
+
+Cada escena tiene un botón **✏️ Sugerir mejora**. Si el libro se abre desde el servidor local
+(`voz_local/SERVIDOR_SUGERENCIAS.bat`, puerto 8765), las sugerencias se guardan en la PC que lo corre
+(`sugerencias.jsonl` y `sugerencias.csv`), y se pueden revisar en `http://localhost:8765/sugerencias`.
+Si se abre desde otro lugar (GitHub Pages o el archivo suelto), quedan guardadas en el navegador
+y se pueden descargar desde ⚙️ Opciones › «Mis sugerencias guardadas».
