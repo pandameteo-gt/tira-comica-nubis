@@ -1,0 +1,794 @@
+[
+ {
+  "id": "00_0",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Radio Nubis presenta: Nubis y el secreto de los relámpagos. El misterio del trueno que llegó tarde.",
+  "inner": "<prosody rate=\"-10%\" pitch=\"-4%\">Radio Nubis presenta: Nubis y el secreto de los relámpagos. El misterio del trueno que llegó tarde.</prosody>"
+ },
+ {
+  "id": "00_a",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Misterio uno: ¿quién encendió el cielo? ¡Quiero saber de dónde sale esa luz!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Misterio uno: ¿quién encendió el cielo? ¡Quiero saber de dónde sale esa luz!</prosody>"
+ },
+ {
+  "id": "00_b",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Misterio dos: ¿por qué llegó tarde el trueno? ¿Se habrá perdido por el camino?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Misterio dos: ¿por qué llegó tarde el trueno? ¿Se habrá perdido por el camino?</prosody>"
+ },
+ {
+  "id": "00_c",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Misterio tres: ¿cómo podemos cuidarnos? ¡Eso es lo más importante!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Misterio tres: ¿cómo podemos cuidarnos? ¡Eso es lo más importante!</prosody>"
+ },
+ {
+  "id": "00_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Nubis había descubierto que el satélite GOES-19 podía observar destellos sobre las nubes. Desde entonces, una nueva pregunta no lo dejaba en paz.",
+  "inner": "<prosody rate=\"-6%\">Nubis había descubierto que el satélite Goes diecinueve podía observar destellos sobre las nubes. Desde entonces, una nueva pregunta no lo dejaba en paz.</prosody>"
+ },
+ {
+  "id": "00_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Si un satélite ve relámpagos desde tan lejos… quiero saber cómo nacen!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Si un satélite ve relámpagos desde tan lejos… quiero saber cómo nacen!</prosody>"
+ },
+ {
+  "id": "00_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Hoy llevaremos nuestra feria de ciencias a una escuela de Jutiapa. Podremos investigar tus preguntas con los niños.",
+  "inner": "<prosody rate=\"-2%\">Hoy llevaremos nuestra feria de ciencias a una escuela de Jutiapa. Podremos investigar tus preguntas con los niños.</prosody>"
+ },
+ {
+  "id": "00_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Prepararé mi cuaderno de detective!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Prepararé mi cuaderno de detective!</prosody>"
+ },
+ {
+  "id": "01_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la escuela, el equipo preparó los juegos y revisó las condiciones del tiempo antes de empezar. La maestra miró unas nubes que crecían sobre las montañas.",
+  "inner": "<prosody rate=\"-6%\">En la escuela, el equipo preparó los juegos y revisó las condiciones del tiempo antes de empezar. La maestra miró unas nubes que crecían sobre las montañas.</prosody>"
+ },
+ {
+  "id": "01_2",
+  "speaker": "Docente",
+  "voice": "es-MX-BeatrizNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Parece que esta tarde podría haber tormentas.",
+  "inner": "<prosody rate=\"-2%\">Parece que esta tarde podría haber tormentas.</prosody>"
+ },
+ {
+  "id": "01_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Revisemos la información disponible. Si cambia el tiempo, seguiremos la feria dentro del aula.",
+  "inner": "<prosody rate=\"+0%\">Revisemos la información disponible. Si cambia el tiempo, seguiremos la feria dentro del aula.</prosody>"
+ },
+ {
+  "id": "01_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Una feria científica también necesita un plan!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Una feria científica también necesita un plan!</prosody>"
+ },
+ {
+  "id": "02_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Pasó un rato y aquellas nubes se hicieron más altas. Nubis las observó en una imagen reciente del visor mientras ayudaba a organizar el material.",
+  "inner": "<prosody rate=\"-6%\">Pasó un rato y aquellas nubes se hicieron más altas. Nubis las observó en una imagen reciente del visor mientras ayudaba a organizar el material.</prosody>"
+ },
+ {
+  "id": "02_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Esa nube parece un enorme castillo de algodón!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Esa nube parece un enorme castillo de algodón!</prosody>"
+ },
+ {
+  "id": "02_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Cuando el aire cálido y húmedo asciende en condiciones favorables, puede enfriarse, condensarse y formar nubes que crecen mucho.",
+  "inner": "<prosody rate=\"-2%\">Cuando el aire cálido y húmedo asciende en condiciones favorables, puede enfriarse, condensarse y formar nubes que crecen mucho.</prosody>"
+ },
+ {
+  "id": "02_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Y si sigue creciendo? ¡Veamos qué sucede!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y si sigue creciendo? ¡Veamos qué sucede!</prosody>"
+ },
+ {
+  "id": "02_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "El modelo mostró el camino paso a paso: el aire húmedo sube, se enfría y forma gotitas. Solo si las condiciones ayudan, la nube sigue creciendo hacia arriba.",
+  "inner": "<prosody rate=\"-6%\">El modelo mostró el camino paso a paso: el aire húmedo sube, se enfría y forma gotitas. Solo si las condiciones ayudan, la nube sigue creciendo hacia arriba.</prosody>"
+ },
+ {
+  "id": "03_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "El equipo observó que las condiciones estaban cambiando. Antes de que comenzaran los truenos, todos llevaron la actividad al aula cerrada.",
+  "inner": "<prosody rate=\"-6%\">El equipo observó que las condiciones estaban cambiando. Antes de que comenzaran los truenos, todos llevaron la actividad al aula cerrada.</prosody>"
+ },
+ {
+  "id": "03_2",
+  "speaker": "Docente",
+  "voice": "es-MX-BeatrizNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¡La feria de ciencias continúa aquí dentro!",
+  "inner": "<prosody rate=\"-2%\">¡La feria de ciencias continúa aquí dentro!</prosody>"
+ },
+ {
+  "id": "03_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Se cancelan nuestras aventuras?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Se cancelan nuestras aventuras?</prosody>"
+ },
+ {
+  "id": "03_4",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "¡Claro que no! Saber cuidarnos es parte de la aventura.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">¡Claro que no! Saber cuidarnos es parte de la aventura.</prosody>"
+ },
+ {
+  "id": "04_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Los cumulonimbos son nubes de gran desarrollo vertical asociadas a tormentas.",
+  "inner": "<prosody rate=\"-6%\">Los cumulonimbos son nubes de gran desarrollo vertical asociadas a tormentas.</prosody>"
+ },
+ {
+  "id": "04_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Algunas parecen llevar un enorme sombrero de nube!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Algunas parecen llevar un enorme sombrero de nube!</prosody>"
+ },
+ {
+  "id": "05_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Ya dentro del aula segura, el equipo observaba una recreación didáctica de una tormenta en la pantalla. En la secuencia apareció un resplandor… y unos segundos después se escuchó un trueno suave.",
+  "inner": "<prosody rate=\"-6%\">Ya dentro del aula segura, el equipo observaba una recreación didáctica de una tormenta en la pantalla. En la secuencia apareció un resplandor… y unos segundos después se escuchó un trueno suave.</prosody>"
+ },
+ {
+  "id": "05_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Caray! ¡Vi una luz y el ruido llegó tarde!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Caray! ¡Vi una luz y el ruido llegó tarde!</prosody>"
+ },
+ {
+  "id": "05_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Es una pregunta excelente. ¿La luz y el sonido tienen algo que ver?",
+  "inner": "<prosody rate=\"+0%\">Es una pregunta excelente. ¿La luz y el sonido tienen algo que ver?</prosody>"
+ },
+ {
+  "id": "05_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Ese será nuestro nuevo misterio!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ese será nuestro nuevo misterio!</prosody>"
+ },
+ {
+  "id": "06_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La científica abrió un modelo virtual de una nube gigante. Nubis descubrió que, dentro del dibujo, había agua y pequeñas partículas de hielo.",
+  "inner": "<prosody rate=\"-6%\">La científica abrió un modelo virtual de una nube gigante. Nubis descubrió que, dentro del dibujo, había agua y pequeñas partículas de hielo.</prosody>"
+ },
+ {
+  "id": "06_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Pensé que todas las nubes eran sólo gotitas!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Pensé que todas las nubes eran sólo gotitas!</prosody>"
+ },
+ {
+  "id": "06_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "En las tormentas, el aire ascendente puede transportar agua hacia regiones muy frías. Allí pueden coexistir gotas líquidas sobreenfriadas y partículas de hielo.",
+  "inner": "<prosody rate=\"-2%\">En las tormentas, el aire ascendente puede transportar agua hacia regiones muy frías. Allí pueden coexistir gotas líquidas sobreenfriadas y partículas de hielo.</prosody>"
+ },
+ {
+  "id": "06_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Entonces adentro pasan cosas que no vemos!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces adentro pasan cosas que no vemos!</prosody>"
+ },
+ {
+  "id": "06_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la parte baja del modelo había gotas de agua. En medio, gotas muy frías que aún eran líquidas, junto a cristales y bolitas blandas de hielo. Y en lo más alto, casi todo era hielo.",
+  "inner": "<prosody rate=\"-6%\">En la parte baja del modelo había gotas de agua. En medio, gotas muy frías que aún eran líquidas, junto a cristales y bolitas blandas de hielo. Y en lo más alto, casi todo era hielo.</prosody>"
+ },
+ {
+  "id": "07_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En el modelo, pequeños cristales y partículas de hielo blando se encontraron una y otra vez, llevados por el movimiento del aire.",
+  "inner": "<prosody rate=\"-6%\">En el modelo, pequeños cristales y partículas de hielo blando se encontraron una y otra vez, llevados por el movimiento del aire.</prosody>"
+ },
+ {
+  "id": "07_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Todos parecen bailar dentro de la nube!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Todos parecen bailar dentro de la nube!</prosody>"
+ },
+ {
+  "id": "07_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Sus interacciones pueden transferir carga eléctrica. Las corrientes dentro de la nube ayudan a separar regiones de carga.",
+  "inner": "<prosody rate=\"-2%\">Sus interacciones pueden transferir carga eléctrica. Las corrientes dentro de la nube ayudan a separar regiones de carga.</prosody>"
+ },
+ {
+  "id": "07_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Carga eléctrica dentro del cielo? ¡Qué descubrimiento!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Carga eléctrica dentro del cielo? ¡Qué descubrimiento!</prosody>"
+ },
+ {
+  "id": "07_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Los cristales, muy livianos, subieron con el aire. El hielo blando, más pesado, se quedó más abajo. Así, en el modelo, las cargas quedaron en regiones distintas.",
+  "inner": "<prosody rate=\"-6%\">Los cristales, muy livianos, subieron con el aire. El hielo blando, más pesado, se quedó más abajo. Así, en el modelo, las cargas quedaron en regiones distintas.</prosody>"
+ },
+ {
+  "id": "08_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Nubis vio que en el modelo algunas regiones acumulaban más carga positiva y otras más negativa. El aire todavía separaba esas regiones.",
+  "inner": "<prosody rate=\"-6%\">Nubis vio que en el modelo algunas regiones acumulaban más carga positiva y otras más negativa. El aire todavía separaba esas regiones.</prosody>"
+ },
+ {
+  "id": "08_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Es como cuando dos globos pueden atraerse?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Es como cuando dos globos pueden atraerse?</prosody>"
+ },
+ {
+  "id": "08_3",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Es una analogía de electricidad estática. En una nube real intervienen procesos mucho más complejos y una enorme región de aire.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Es una analogía de electricidad estática. En una nube real intervienen procesos mucho más complejos y una enorme región de aire.</prosody>"
+ },
+ {
+  "id": "08_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Entonces la nube no es una batería gigante… ¡es un laboratorio de la naturaleza!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Entonces la nube no es una batería gigante… ¡es un laboratorio de la naturaleza!</prosody>"
+ },
+ {
+  "id": "08_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En el dibujo de la pizarra, la parte alta de la nube quedó con carga positiva y la parte media con carga negativa. Es un esquema típico; las nubes reales pueden ordenarse de otras maneras.",
+  "inner": "<prosody rate=\"-6%\">En el dibujo de la pizarra, la parte alta de la nube quedó con carga positiva y la parte media con carga negativa. Es un esquema típico; las nubes reales pueden ordenarse de otras maneras.</prosody>"
+ },
+ {
+  "id": "09_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Las tormentas pueden separar cargas de diferentes signos. La temperatura, el agua líquida y las colisiones entre partículas de hielo influyen en ese proceso.",
+  "inner": "<prosody rate=\"-6%\">Las tormentas pueden separar cargas de diferentes signos. La temperatura, el agua líquida y las colisiones entre partículas de hielo influyen en ese proceso.</prosody>"
+ },
+ {
+  "id": "09_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Los científicos investigan incluso lo que sucede a escala de un cristal!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Los científicos investigan incluso lo que sucede a escala de un cristal!</prosody>"
+ },
+ {
+  "id": "10_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Cuando la diferencia de cargas es suficientemente grande en determinadas regiones, el aire puede permitir una descarga eléctrica rápida. En el modelo apareció una trayectoria luminosa.",
+  "inner": "<prosody rate=\"-6%\">Cuando la diferencia de cargas es suficientemente grande en determinadas regiones, el aire puede permitir una descarga eléctrica rápida. En el modelo apareció una trayectoria luminosa.</prosody>"
+ },
+ {
+  "id": "10_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Entonces esa luz no es una lámpara!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces esa luz no es una lámpara!</prosody>"
+ },
+ {
+  "id": "10_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Es el destello asociado a una descarga eléctrica: el relámpago que observamos.",
+  "inner": "<prosody rate=\"-2%\">Es el destello asociado a una descarga eléctrica: el relámpago que observamos.</prosody>"
+ },
+ {
+  "id": "10_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Primera pista resuelta!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Primera pista resuelta!</prosody>"
+ },
+ {
+  "id": "11_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "El técnico mostró tres dibujos de descargas. Algunas se quedaban dentro de una nube, otras conectaban regiones de distintas nubes y otras alcanzaban el suelo.",
+  "inner": "<prosody rate=\"-6%\">El técnico mostró tres dibujos de descargas. Algunas se quedaban dentro de una nube, otras conectaban regiones de distintas nubes y otras alcanzaban el suelo.</prosody>"
+ },
+ {
+  "id": "11_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Hay relámpagos escondidos dentro de las nubes!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Hay relámpagos escondidos dentro de las nubes!</prosody>"
+ },
+ {
+  "id": "11_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Exacto. No todos llegan a tierra. Aun así, las tormentas eléctricas requieren prevención.",
+  "inner": "<prosody rate=\"+0%\">Exacto. No todos llegan a tierra. Aun así, las tormentas eléctricas requieren prevención.</prosody>"
+ },
+ {
+  "id": "11_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡El cielo tiene muchos caminos eléctricos!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡El cielo tiene muchos caminos eléctricos!</prosody>"
+ },
+ {
+  "id": "12_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Nubis recordó el trueno tardío. La científica explicó que el aire alrededor de una descarga se calienta muy rápidamente y se expande.",
+  "inner": "<prosody rate=\"-6%\">Nubis recordó el trueno tardío. La científica explicó que el aire alrededor de una descarga se calienta muy rápidamente y se expande.</prosody>"
+ },
+ {
+  "id": "12_2",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Esa expansión genera ondas de presión que escuchamos como un trueno.",
+  "inner": "<prosody rate=\"-2%\">Esa expansión genera ondas de presión que escuchamos como un trueno.</prosody>"
+ },
+ {
+  "id": "12_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Así que el sonido nace del propio relámpago!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Así que el sonido nace del propio relámpago!</prosody>"
+ },
+ {
+  "id": "12_4",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Sí. No son nubes chocando entre sí como tambores.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Sí. No son nubes chocando entre sí como tambores.</prosody>"
+ },
+ {
+  "id": "13_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Llegó el momento de resolver el misterio. En una animación, Nubis vio que dos señales partían al mismo tiempo hacia un observador.",
+  "inner": "<prosody rate=\"-6%\">Llegó el momento de resolver el misterio. En una animación, Nubis vio que dos señales partían al mismo tiempo hacia un observador.</prosody>"
+ },
+ {
+  "id": "13_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡La luz llegó casi enseguida! ¿Y el trueno?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡La luz llegó casi enseguida! ¿Y el trueno?</prosody>"
+ },
+ {
+  "id": "13_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "El sonido viaja mucho más despacio por el aire. Por eso solemos ver el destello antes de escuchar el trueno.",
+  "inner": "<prosody rate=\"+0%\">El sonido viaja mucho más despacio por el aire. Por eso solemos ver el destello antes de escuchar el trueno.</prosody>"
+ },
+ {
+  "id": "13_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡No llegó tarde por distraído; simplemente viaja más lento!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡No llegó tarde por distraído; simplemente viaja más lento!</prosody>"
+ },
+ {
+  "id": "13_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la simulación, la luz llegó casi de inmediato y el sonido tardó unos segundos. Es solo un juego de pantalla: en la vida real no contés segundos. Si escuchás un trueno, buscá resguardo de inmediato.",
+  "inner": "<prosody rate=\"-6%\">En la simulación, la luz llegó casi de inmediato y el sonido tardó unos segundos. Es solo un juego de pantalla: en la vida real no contés segundos. Si escuchás un trueno, buscá resguardo de inmediato.</prosody>"
+ },
+ {
+  "id": "14_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Cerca de veinte grados Celsius, la velocidad del sonido en aire es aproximadamente 343 metros por segundo. La luz en el aire viaja muchísimo más rápido, cerca de 300 000 kilómetros por segundo.",
+  "inner": "<prosody rate=\"-6%\">Cerca de veinte grados Celsius, la velocidad del sonido en aire es aproximadamente trescientos cuarenta y tres metros por segundo. La luz en el aire viaja muchísimo más rápido, cerca de trescientos mil kilómetros por segundo.</prosody>"
+ },
+ {
+  "id": "14_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Por eso la luz ganó la carrera!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Por eso la luz ganó la carrera!</prosody>"
+ },
+ {
+  "id": "15_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "De regreso al visor de la misión, Nubis recordó a su amigo GOES-19. El equipo abrió una secuencia didáctica de destellos detectados.",
+  "inner": "<prosody rate=\"-6%\">De regreso al visor de la misión, Nubis recordó a su amigo Goes diecinueve. El equipo abrió una secuencia didáctica de destellos detectados.</prosody>"
+ },
+ {
+  "id": "15_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡El GLM! ¡Ya lo conocimos en nuestra aventura anterior!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡El ge ele eme! ¡Ya lo conocimos en nuestra aventura anterior!</prosody>"
+ },
+ {
+  "id": "15_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Este instrumento registra señales luminosas asociadas a relámpagos desde el espacio.",
+  "inner": "<prosody rate=\"+0%\">Este instrumento registra señales luminosas asociadas a relámpagos desde el espacio.</prosody>"
+ },
+ {
+  "id": "15_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Es una pista que llega desde muy arriba!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Es una pista que llega desde muy arriba!</prosody>"
+ },
+ {
+  "id": "16_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La pantalla mostró regiones con destellos registrados. Nubis señaló uno con entusiasmo.",
+  "inner": "<prosody rate=\"-6%\">La pantalla mostró regiones con destellos registrados. Nubis señaló uno con entusiasmo.</prosody>"
+ },
+ {
+  "id": "16_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Eso significa que un rayo cayó exactamente en ese puntito?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Eso significa que un rayo cayó exactamente en ese puntito?</prosody>"
+ },
+ {
+  "id": "16_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "No necesariamente. Los datos del GLM pueden representar el área iluminada por destellos y tienen limitaciones. No identifican por sí solos cada impacto en la superficie.",
+  "inner": "<prosody rate=\"-2%\">No necesariamente. Los datos del ge ele eme pueden representar el área iluminada por destellos y tienen limitaciones. No identifican por sí solos cada impacto en la superficie.</prosody>"
+ },
+ {
+  "id": "16_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Un mapa nos da pistas, no certezas sobre cada casa!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Un mapa nos da pistas, no certezas sobre cada casa!</prosody>"
+ },
+ {
+  "id": "16_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la pantalla se iluminó un área de varios kilómetros, no un punto exacto. Y una zona sin destellos en el mapa tampoco es una zona segura.",
+  "inner": "<prosody rate=\"-6%\">En la pantalla se iluminó un área de varios kilómetros, no un punto exacto. Y una zona sin destellos en el mapa tampoco es una zona segura.</prosody>"
+ },
+ {
+  "id": "17_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "El equipo puso en orden tres imágenes. En nuestra simulación, el desarrollo de las nubes y la actividad eléctrica cambiaban con el tiempo.",
+  "inner": "<prosody rate=\"-6%\">El equipo puso en orden tres imágenes. En nuestra simulación, el desarrollo de las nubes y la actividad eléctrica cambiaban con el tiempo.</prosody>"
+ },
+ {
+  "id": "17_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Los destellos aumentaron en esta parte! ¿Significa que la tormenta está cambiando?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Los destellos aumentaron en esta parte! ¿Significa que la tormenta está cambiando?</prosody>"
+ },
+ {
+  "id": "17_3",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Puede aportar indicios, pero debemos considerar las demás observaciones y el análisis de los especialistas.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Puede aportar indicios, pero debemos considerar las demás observaciones y el análisis de los especialistas.</prosody>"
+ },
+ {
+  "id": "17_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Como en el misterio de los ojos del cielo!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Como en el misterio de los ojos del cielo!</prosody>"
+ },
+ {
+  "id": "18_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La maestra recordó que los juegos preparados afuera podían esperar. Nubis mostró tres opciones de refugio en una pantalla de práctica.",
+  "inner": "<prosody rate=\"-6%\">La maestra recordó que los juegos preparados afuera podían esperar. Nubis mostró tres opciones de refugio en una pantalla de práctica.</prosody>"
+ },
+ {
+  "id": "18_2",
+  "speaker": "Docente",
+  "voice": "es-MX-BeatrizNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Si escuchamos truenos, ¿cuál es el mejor lugar de estos dibujos?",
+  "inner": "<prosody rate=\"-2%\">Si escuchamos truenos, ¿cuál es el mejor lugar de estos dibujos?</prosody>"
+ },
+ {
+  "id": "18_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Un árbol no es refugio! Tampoco una champa abierta. El edificio cerrado es la mejor opción de esta actividad.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Un árbol no es refugio! Tampoco una champa abierta. El edificio cerrado es la mejor opción de esta actividad.</prosody>"
+ },
+ {
+  "id": "18_4",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Eso es. No hay un lugar seguro al aire libre durante una tormenta eléctrica.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Eso es. No hay un lugar seguro al aire libre durante una tormenta eléctrica.</prosody>"
+ },
+ {
+  "id": "19_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La mejor protección es planificar y resguardarse a tiempo.",
+  "inner": "<prosody rate=\"-6%\">La mejor protección es planificar y resguardarse a tiempo.</prosody>"
+ },
+ {
+  "id": "19_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Mi regla favorita es cuidar a mis amigos!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mi regla favorita es cuidar a mis amigos!</prosody>"
+ },
+ {
+  "id": "20_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Nubis reunió sus tres pistas en el cuaderno. La maestra pidió ayuda a toda la clase para resolver el caso.",
+  "inner": "<prosody rate=\"-6%\">Nubis reunió sus tres pistas en el cuaderno. La maestra pidió ayuda a toda la clase para resolver el caso.</prosody>"
+ },
+ {
+  "id": "20_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Uno: la carga eléctrica se separa. Dos: la descarga ilumina el cielo. Tres: el aire se calienta, se expande y produce el sonido.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Uno: la carga eléctrica se separa. Dos: la descarga ilumina el cielo. Tres: el aire se calienta, se expande y produce el sonido.</prosody>"
+ },
+ {
+  "id": "20_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Muy bien. Ahora ordenemos el descubrimiento.",
+  "inner": "<prosody rate=\"-2%\">Muy bien. Ahora ordenemos el descubrimiento.</prosody>"
+ },
+ {
+  "id": "20_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Vamos, equipo de investigadores!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Vamos, equipo de investigadores!</prosody>"
+ },
+ {
+  "id": "21_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La docente pidió a Nubis que explicara lo aprendido a las familias. El equipo revisó su mensaje antes de compartirlo como ejercicio.",
+  "inner": "<prosody rate=\"-6%\">La docente pidió a Nubis que explicara lo aprendido a las familias. El equipo revisó su mensaje antes de compartirlo como ejercicio.</prosody>"
+ },
+ {
+  "id": "21_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "«Si escuchás un trueno, buscá resguardo de inmediato. No esperés a que empiece a llover. Consultá la información oficial y seguí las recomendaciones de las autoridades».",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Si escuchás un trueno, buscá resguardo de inmediato. No esperés a que empiece a llover. Consultá la información oficial y seguí las recomendaciones de las autoridades.</prosody>"
+ },
+ {
+  "id": "21_3",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "¡Excelente! La información clara puede ayudar a proteger a todos.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">¡Excelente! La información clara puede ayudar a proteger a todos.</prosody>"
+ },
+ {
+  "id": "21_4",
+  "speaker": "Docente",
+  "voice": "es-MX-BeatrizNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¡La ciencia llegó a nuestra feria!",
+  "inner": "<prosody rate=\"-2%\">¡La ciencia llegó a nuestra feria!</prosody>"
+ },
+ {
+  "id": "22_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Nubis abrió su cuaderno en la página del primer misterio. Ahora comprendía por qué había visto la luz antes de escuchar el trueno.",
+  "inner": "<prosody rate=\"-6%\">Nubis abrió su cuaderno en la página del primer misterio. Ahora comprendía por qué había visto la luz antes de escuchar el trueno.</prosody>"
+ },
+ {
+  "id": "22_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Misterio resuelto! El relámpago y el trueno están relacionados, pero la luz viaja mucho más rápido que el sonido.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Misterio resuelto! El relámpago y el trueno están relacionados, pero la luz viaja mucho más rápido que el sonido.</prosody>"
+ },
+ {
+  "id": "22_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Y el GLM puede ayudarnos a observar la actividad eléctrica desde el espacio.",
+  "inner": "<prosody rate=\"+0%\">Y el ge ele eme puede ayudarnos a observar la actividad eléctrica desde el espacio.</prosody>"
+ },
+ {
+  "id": "22_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Ahora veo una tormenta con ojos de ciencia y con mucho respeto!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ahora veo una tormenta con ojos de ciencia y con mucho respeto!</prosody>"
+ },
+ {
+  "id": "23_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Cuando la tormenta había pasado y los adultos consideraron apropiado finalizar el resguardo siguiendo las recomendaciones, la feria terminó con una linda sorpresa: los niños entregaron a Nubis un dibujo del cielo.",
+  "inner": "<prosody rate=\"-6%\">Cuando la tormenta había pasado y los adultos consideraron apropiado finalizar el resguardo siguiendo las recomendaciones, la feria terminó con una linda sorpresa: los niños entregaron a Nubis un dibujo del cielo.</prosody>"
+ },
+ {
+  "id": "23_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Muchas gracias! Hoy aprendimos que la ciencia no sólo explica lo que vemos, también nos ayuda a cuidarnos.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Muchas gracias! Hoy aprendimos que la ciencia no sólo explica lo que vemos, también nos ayuda a cuidarnos.</prosody>"
+ },
+ {
+  "id": "23_3",
+  "speaker": "Docente",
+  "voice": "es-MX-BeatrizNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Cuál será la próxima pregunta de nuestro amigo?",
+  "inner": "<prosody rate=\"-2%\">¿Cuál será la próxima pregunta de nuestro amigo?</prosody>"
+ },
+ {
+  "id": "23_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Mmm… ¿por qué hay días en que la lluvia no llega cuando más la necesitamos? ¡Esa será otra aventura!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Mmm… ¿por qué hay días en que la lluvia no llega cuando más la necesitamos? ¡Esa será otra aventura!</prosody>"
+ },
+ {
+  "id": "23_9",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Y así, escuchando, observando y protegiéndose, terminó una nueva aventura de Nubis. ¡Hasta la próxima, detectives del cielo!",
+  "inner": "<prosody rate=\"-10%\" pitch=\"-4%\">Y así, escuchando, observando y protegiéndose, terminó una nueva aventura de Nubis. ¡Hasta la próxima, detectives del cielo!</prosody>"
+ }
+]
