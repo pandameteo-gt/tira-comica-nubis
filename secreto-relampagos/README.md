@@ -24,6 +24,7 @@ Todavía no hay grabaciones: `voz.js` está en `false` y la página usa la voz d
 
 ## Recursos
 
+- **Estatura:** Nubis mide el 75 % de un adulto, con la misma escala por pose que «Los ojos del cielo» (`ESTANDAR_LECTOR_NUBIS.md`).
 - **Lector:** «Estándar del lector de Nubis v1», igual que «Los ojos del cielo».
 - **Reutilizados sin cambios:** interfaz, motor de globos, audio y 2.5D; `b_jardin`, `ir2`, `vis0–2`, `nubis_insignia`; ambientes, efectos y tema musical.
 - **Reutilizados y recompuestos:** Nubis, científica, técnico y científico mayor, recortados de los cuadros aprobados de «Los ojos del cielo» (`s01_fg`–`s20_fg`). La docente viene de `escuela.webp`, sin el teléfono.
