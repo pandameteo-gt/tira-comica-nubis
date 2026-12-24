@@ -260,104 +260,104 @@
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "En el modelo, pequeños cristales y partículas de hielo blando se encontraron una y otra vez, llevados por el movimiento del aire.",
-  "inner": "<prosody rate=\"-6%\">En el modelo, pequeños cristales y partículas de hielo blando se encontraron una y otra vez, llevados por el movimiento del aire.</prosody>"
+  "text": "En el modelo, un cristal de hielo, muy liviano, subía con el aire. En el camino se topó con una bolita de hielo blando, más pesada. ¡Toc! Chocaron y rebotaron.",
+  "inner": "<prosody rate=\"-6%\">En el modelo, un cristal de hielo, muy liviano, subía con el aire. En el camino se topó con una bolita de hielo blando, más pesada. ¡Toc! Chocaron y rebotaron.</prosody>"
  },
  {
   "id": "07_2",
   "speaker": "Nubis",
   "voice": "es-GT-MartaNeural",
   "fallback": "es-MX-DaliaNeural",
-  "text": "¡Todos parecen bailar dentro de la nube!",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Todos parecen bailar dentro de la nube!</prosody>"
+  "text": "¡Se dieron un topetón!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Se dieron un topetón!</prosody>"
  },
  {
   "id": "07_3",
   "speaker": "Científica",
   "voice": "es-MX-DaliaNeural",
   "fallback": "es-MX-NuriaNeural",
-  "text": "Sus interacciones pueden transferir carga eléctrica. Las corrientes dentro de la nube ayudan a separar regiones de carga.",
-  "inner": "<prosody rate=\"-2%\">Sus interacciones pueden transferir carga eléctrica. Las corrientes dentro de la nube ayudan a separar regiones de carga.</prosody>"
+  "text": "Y en el topetón pasó un poquito de carga de uno al otro. El cristal quedó con más carga positiva, y la bolita, con más carga negativa.",
+  "inner": "<prosody rate=\"-2%\">Y en el topetón pasó un poquito de carga de uno al otro. El cristal quedó con más carga positiva, y la bolita, con más carga negativa.</prosody>"
  },
  {
   "id": "07_4",
   "speaker": "Nubis",
   "voice": "es-GT-MartaNeural",
   "fallback": "es-MX-DaliaNeural",
-  "text": "¿Carga eléctrica dentro del cielo? ¡Qué descubrimiento!",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Carga eléctrica dentro del cielo? ¡Qué descubrimiento!</prosody>"
+  "text": "¿Un choquecito tan pequeño hace un relámpago?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Un choquecito tan pequeño hace un relámpago?</prosody>"
  },
  {
   "id": "07_8",
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "Los cristales, muy livianos, subieron con el aire. El hielo blando, más pesado, se quedó más abajo. Así, en el modelo, las cargas quedaron en regiones distintas.",
-  "inner": "<prosody rate=\"-6%\">Los cristales, muy livianos, subieron con el aire. El hielo blando, más pesado, se quedó más abajo. Así, en el modelo, las cargas quedaron en regiones distintas.</prosody>"
+  "text": "Uno solo no. Pero en una tormenta hay muchísimos choques. Cada uno mueve muy poquita carga, y entre todos juntan muchísima.",
+  "inner": "<prosody rate=\"-6%\">Uno solo no. Pero en una tormenta hay muchísimos choques. Cada uno mueve muy poquita carga, y entre todos juntan muchísima.</prosody>"
  },
  {
   "id": "08_1",
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "Nubis vio que en el modelo algunas regiones acumulaban más carga positiva y otras más negativa. El aire todavía separaba esas regiones.",
-  "inner": "<prosody rate=\"-6%\">Nubis vio que en el modelo algunas regiones acumulaban más carga positiva y otras más negativa. El aire todavía separaba esas regiones.</prosody>"
+  "text": "Después de tantos choques, el aire que subía se llevó los cristales livianos hasta lo más alto. Las bolitas, más pesadas, se quedaron en medio de la nube.",
+  "inner": "<prosody rate=\"-6%\">Después de tantos choques, el aire que subía se llevó los cristales livianos hasta lo más alto. Las bolitas, más pesadas, se quedaron en medio de la nube.</prosody>"
  },
  {
   "id": "08_2",
   "speaker": "Nubis",
   "voice": "es-GT-MartaNeural",
   "fallback": "es-MX-DaliaNeural",
-  "text": "¿Es como cuando dos globos pueden atraerse?",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Es como cuando dos globos pueden atraerse?</prosody>"
+  "text": "¡Arriba quedó el equipo «más» y en medio el equipo «menos»!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Arriba quedó el equipo «más» y en medio el equipo «menos»!</prosody>"
  },
  {
   "id": "08_3",
   "speaker": "Científico",
   "voice": "es-GT-AndresNeural",
   "fallback": "es-MX-LibertoNeural",
-  "text": "Es una analogía de electricidad estática. En una nube real intervienen procesos mucho más complejos y una enorme región de aire.",
-  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Es una analogía de electricidad estática. En una nube real intervienen procesos mucho más complejos y una enorme región de aire.</prosody>"
+  "text": "Así es en una tormenta típica. Y lo positivo y lo negativo se atraen: tienden a juntarse otra vez.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Así es en una tormenta típica. Y lo positivo y lo negativo se atraen: tienden a juntarse otra vez.</prosody>"
  },
  {
   "id": "08_4",
   "speaker": "Nubis",
   "voice": "es-GT-MartaNeural",
   "fallback": "es-MX-DaliaNeural",
-  "text": "Entonces la nube no es una batería gigante… ¡es un laboratorio de la naturaleza!",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Entonces la nube no es una batería gigante… ¡es un laboratorio de la naturaleza!</prosody>"
+  "text": "¿Y por qué no se juntan de una vez?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y por qué no se juntan de una vez?</prosody>"
  },
  {
   "id": "08_8",
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "En el dibujo de la pizarra, la parte alta de la nube quedó con carga positiva y la parte media con carga negativa. Es un esquema típico; las nubes reales pueden ordenarse de otras maneras.",
-  "inner": "<prosody rate=\"-6%\">En el dibujo de la pizarra, la parte alta de la nube quedó con carga positiva y la parte media con carga negativa. Es un esquema típico; las nubes reales pueden ordenarse de otras maneras.</prosody>"
+  "text": "Porque entre los dos hay aire, y el aire casi no deja pasar la electricidad. Es como una pared. Por ahora aguanta, pero cada vez hay más y más carga.",
+  "inner": "<prosody rate=\"-6%\">Porque entre los dos hay aire, y el aire casi no deja pasar la electricidad. Es como una pared. Por ahora aguanta, pero cada vez hay más y más carga.</prosody>"
  },
  {
   "id": "09_1",
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "Las tormentas pueden separar cargas de diferentes signos. La temperatura, el agua líquida y las colisiones entre partículas de hielo influyen en ese proceso.",
-  "inner": "<prosody rate=\"-6%\">Las tormentas pueden separar cargas de diferentes signos. La temperatura, el agua líquida y las colisiones entre partículas de hielo influyen en ese proceso.</prosody>"
+  "text": "Cuando frotás un globo en tu pelo, pasa carga de uno al otro. En la nube ocurre algo parecido cuando chocan los pedacitos de hielo.",
+  "inner": "<prosody rate=\"-6%\">Cuando frotás un globo en tu pelo, pasa carga de uno al otro. En la nube ocurre algo parecido cuando chocan los pedacitos de hielo.</prosody>"
  },
  {
   "id": "09_2",
   "speaker": "Nubis",
   "voice": "es-GT-MartaNeural",
   "fallback": "es-MX-DaliaNeural",
-  "text": "¡Los científicos investigan incluso lo que sucede a escala de un cristal!",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Los científicos investigan incluso lo que sucede a escala de un cristal!</prosody>"
+  "text": "¡Mi globo se parece un poquito a una nube de tormenta!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mi globo se parece un poquito a una nube de tormenta!</prosody>"
  },
  {
   "id": "10_1",
   "speaker": "N",
   "voice": "es-MX-JorgeNeural",
   "fallback": "es-MX-GerardoNeural",
-  "text": "Cuando la diferencia de cargas es suficientemente grande en determinadas regiones, el aire puede permitir una descarga eléctrica rápida. En el modelo apareció una trayectoria luminosa.",
-  "inner": "<prosody rate=\"-6%\">Cuando la diferencia de cargas es suficientemente grande en determinadas regiones, el aire puede permitir una descarga eléctrica rápida. En el modelo apareció una trayectoria luminosa.</prosody>"
+  "text": "Había tanta carga arriba y en medio que, en una parte de la nube, el aire ya no aguantó. Dejó de ser una pared, se abrió un camino y pasó una descarga eléctrica.",
+  "inner": "<prosody rate=\"-6%\">Había tanta carga arriba y en medio que, en una parte de la nube, el aire ya no aguantó. Dejó de ser una pared, se abrió un camino y pasó una descarga eléctrica.</prosody>"
  },
  {
   "id": "10_2",
