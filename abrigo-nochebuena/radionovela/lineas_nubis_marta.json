@@ -24,16 +24,16 @@
   "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!</prosody>"
  },
  {
-  "id": "05_1",
+  "id": "05_2",
   "voice": "es-GT-MartaNeural",
   "fallback": "",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y las nubes ayudamos a que el suelo no pierda tanto calor?</prosody>"
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y todo ese calor se escapa?</prosody>"
  },
  {
-  "id": "05_3",
+  "id": "05_4",
   "voice": "es-GT-MartaNeural",
   "fallback": "",
-  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces somos un poquito como una cobija del cielo!</prosody>"
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces las nubes somos un poquito como una cobija del cielo!</prosody>"
  },
  {
   "id": "06_2",

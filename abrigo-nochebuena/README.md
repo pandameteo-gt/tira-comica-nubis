@@ -8,8 +8,9 @@ Cuento de 12 escenas para el día 24 del Calendario de Adviento. Guion: Joel Ixc
 - **Logos:** recortados de `ojos-del-cielo/img/nubis_insignia.webp` y `logo_ins.webp`. El rótulo del CNM se compuso con tipografía parecida a la de la fachada.
 - **Mapa y pantalla de la cobija:** dibujo propio e ilustrativo. Costas de Natural Earth (dominio público). No son imagen satelital ni mapa oficial.
 - **Capas:** cada personaje es un archivo aparte en `img/`; su posición está en `index.html`.
-- **Voces:** 34 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
+- **Voces:** 36 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
   - **Nubis (16 frases):** Marta de Guatemala (Azure `es-GT-MartaNeural`), tono +18 %, ritmo +2 %: la voz dulce oficial, igual que en «Los ojos del cielo». Se genera en la PC de Joel con `radionovela/GENERAR_NUBIS_MARTA.bat`. No usar la imitación de la IA local para Nubis en este cuento.
-  - **Los demás (18 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. En 03_2 y 08_3 se usó la toma 21.
+  - **Los demás (20 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. En 03_2 y 08_3 se usó la toma 21.
   - Todas se compararon con el guion por transcripción automática. Falta la escucha final de Joel.
+- **Transiciones:** `audio/amb/` tiene `tema`, `cambio` y `final`, los mismos archivos de la radionovela del cómic 1, con los mismos tiempos.
 - **`exportar/Nubis_Nochebuena.zip`:** es el paquete anterior a las voces.

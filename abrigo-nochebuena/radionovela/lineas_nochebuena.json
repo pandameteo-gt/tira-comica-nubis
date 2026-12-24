@@ -89,21 +89,23 @@
  },
  {
   "id": "05_1",
-  "ref": "nubis",
-  "text": "¿Y las nubes ayudamos a que el suelo no pierda tanto calor?",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ref": "cientifica",
+  "text": "De día, el sol calienta el suelo. De noche, el suelo va soltando ese calor hacia el cielo, y por eso refresca.",
+  "ex": 0.5,
+  "cfg": 0.5,
   "seeds": [
    7,
-   21
+   21,
+   33,
+   48
   ]
  },
  {
   "id": "05_2",
-  "ref": "cientifica",
-  "text": "¡Sí! De noche, el suelo suelta el calor del día, y las nubes le devuelven una parte. Pero si llega aire frío, igual toca abrigarse.",
-  "ex": 0.5,
-  "cfg": 0.5,
+  "ref": "nubis",
+  "text": "¿Y todo ese calor se escapa?",
+  "ex": 0.6,
+  "cfg": 0.45,
   "seeds": [
    7,
    21
@@ -111,13 +113,39 @@
  },
  {
   "id": "05_3",
+  "ref": "cientifica",
+  "text": "Con el cielo despejado, se escapa más. Pero si hay nubes, ellas absorben una parte de ese calor y la devuelven hacia el suelo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ]
+ },
+ {
+  "id": "05_4",
   "ref": "nubis",
-  "text": "¡Entonces somos un poquito como una cobija del cielo!",
+  "text": "¡Entonces las nubes somos un poquito como una cobija del cielo!",
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
    7,
    21
+  ]
+ },
+ {
+  "id": "05_5",
+  "ref": "cientifica",
+  "text": "¡Exacto, Nubis! Pero si llega aire frío, como hoy, igual toca abrigarse.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
   ]
  },
  {
