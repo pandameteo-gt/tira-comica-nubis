@@ -214,7 +214,7 @@ para(){on=false;cancelAnimationFrame(raf)},toca(x,y){if(on&&y<.62)lanza(x,Math.m
 // Narración: audio/l/EE_K.mp3 (escena y frase). Se activa cuando audio/voz.js pone VOZ_LISTA=true.
 // Transiciones de la radionovela del cómic 1: tema al abrir, cambio entre escenas y final al cerrar.
 const au=new Audio(),fx=new Audio();fx.volume=.8;let sona=false,k1=0,uno=false,esp;
-const arch=k=>`audio/l/${String(i+1).padStart(2,'0')}_${k}.mp3?v=6`;
+const arch=k=>`audio/l/${String(i+1).padStart(2,'0')}_${k}.mp3?v=7`;
 function marca(k){if(k&&E[i].ded)asoma(k);document.querySelectorAll('.voz').forEach(p=>p.classList.remove('voz'));if(k){const m=cont(k-1);if(m!==mo)paso(m);document.querySelectorAll(`[data-l="${k}"]`).forEach(p=>p.classList.add('voz'));const p=document.querySelector('#dial .voz');if(p)$('mas').scrollTop=p.offsetTop-$('mas').offsetTop-6}}
 function boton(){$('nar').textContent=sona?'Pausar':'Narrar';$('nar').setAttribute('aria-pressed',sona)}
 function suena(f){fx.src=`audio/amb/${f}.mp3`;fx.play().catch(()=>{})}

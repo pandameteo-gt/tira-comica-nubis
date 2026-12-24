@@ -16,7 +16,7 @@ Cuento de 12 escenas para el día 24 del Calendario de Adviento. Guion: Joel Ixc
 - **Globos:** se acomodan solos junto a quien habla, sin tapar caras. Las escenas largas (5, 6, 7, 9 y 11) se leen por partes con «Siguiente».
 - **Voces:** 41 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
   - **Nubis (16 frases):** IA local (Chatterbox es-MX), como en el cómic 1, a partir de la voz dulce `nubis.wav`. Se hicieron 8 interpretaciones por frase y se eligió la más parecida al Nubis del cómic 1, con mejor entonación y fiel al guion. La semilla elegida está en `radionovela/lineas_nochebuena.json`. La versión con Azure directo (Marta +18 %) sonaba robotizada; su generador queda como respaldo.
-  - **Los demás (20 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. En 03_2 y 08_3 se usó la toma 21.
+  - **Los demás (20 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. 
   - Todas se compararon con el guion por transcripción automática. Falta la escucha final de Joel.
 - **Transiciones:** `audio/amb/` tiene `tema`, `cambio` y `final`, los mismos archivos de la radionovela del cómic 1, con los mismos tiempos.
 - **`exportar/Nubis_Nochebuena.zip`:** es el paquete anterior a las voces.
