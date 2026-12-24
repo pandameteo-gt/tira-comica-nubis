@@ -1,0 +1,866 @@
+[
+ {
+  "id": "00_0",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Radio Nubis presenta: Nubis y el misterio de la gota perdida. El increíble viaje del agua.",
+  "inner": "<prosody rate=\"-10%\" pitch=\"-4%\">Radio Nubis presenta: Nubis y el misterio de la gota perdida. El increíble viaje del agua.</prosody>"
+ },
+ {
+  "id": "00_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Desde Panajachel, Nubis dibujaba un mapa del lago de Atitlán. Ya llevaba tres volcanes, dos lanchas y una mancha de tinta con forma de tortilla.",
+  "inner": "<prosody rate=\"-6%\">Desde Panajachel, Nubis dibujaba un mapa del lago de Atitlán. Ya llevaba tres volcanes, dos lanchas y una mancha de tinta con forma de tortilla.</prosody>"
+ },
+ {
+  "id": "00_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Este río entra al lago… ¿y dónde dibujo la flecha del río que sale?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Este río entra al lago… ¿y dónde dibujo la flecha del río que sale?</prosody>"
+ },
+ {
+  "id": "00_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Guardá esa flecha, Nubis. Aquí no vas a encontrar un río que salga del lago por la superficie.",
+  "inner": "<prosody rate=\"-2%\">Guardá esa flecha, Nubis. Aquí no vas a encontrar un río que salga del lago por la superficie.</prosody>"
+ },
+ {
+  "id": "00_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Y entonces cómo puede irse el agua? ¡Esa pregunta sí merece una página entera!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y entonces cómo puede irse el agua? ¡Esa pregunta sí merece una página entera!</prosody>"
+ },
+ {
+  "id": "01_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En una vista aérea de Panajachel, el equipo siguió el curso del río San Francisco hasta la orilla del lago.",
+  "inner": "<prosody rate=\"-6%\">En una vista aérea de Panajachel, el equipo siguió el curso del río San Francisco hasta la orilla del lago.</prosody>"
+ },
+ {
+  "id": "01_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Si sigo el cauce desde las montañas, llego al lago. ¡Esta flecha ya tiene casa!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Si sigo el cauce desde las montañas, llego al lago. ¡Esta flecha ya tiene casa!</prosody>"
+ },
+ {
+  "id": "01_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "¿Y qué pasa con la lluvia que cae a los lados del río?",
+  "inner": "<prosody rate=\"+0%\">¿Y qué pasa con la lluvia que cae a los lados del río?</prosody>"
+ },
+ {
+  "id": "01_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Parte baja por las laderas y puede llegar al cauce. ¡Hay que dibujar también las montañas!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Parte baja por las laderas y puede llegar al cauce. ¡Hay que dibujar también las montañas!</prosody>"
+ },
+ {
+  "id": "02_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Bajo el corredor de la escuela, una gotita de agua limpia resbaló de la jarra y se quedó sobre un plato azul. Nubis se agachó. En su imaginación, la gota le sonrió.",
+  "inner": "<prosody rate=\"-6%\">Bajo el corredor de la escuela, una gotita de agua limpia resbaló de la jarra y se quedó sobre un plato azul. Nubis se agachó. En su imaginación, la gota le sonrió.</prosody>"
+ },
+ {
+  "id": "02_2",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Me dibujás un camino para conocer el cielo?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¿Me dibujás un camino para conocer el cielo?</prosody>"
+ },
+ {
+  "id": "02_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Con gusto. ¿Tenés alas?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Con gusto. ¿Tenés alas?</prosody>"
+ },
+ {
+  "id": "02_4",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Ni alas ni zapatos. Me llamo Gotita. ¿Y vos, cómo hiciste para llegar hasta aquí?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Ni alas ni zapatos. Me llamo Gotita. ¿Y vos, cómo hiciste para llegar hasta aquí?</prosody>"
+ },
+ {
+  "id": "02_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Flotando! Aunque ahora que lo preguntás… ¿cómo llegó el agua hasta una nube como yo?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Flotando! Aunque ahora que lo preguntás… ¿cómo llegó el agua hasta una nube como yo?</prosody>"
+ },
+ {
+  "id": "03_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Después del recreo, la flor seguía en el plato. Gotita ya no estaba.",
+  "inner": "<prosody rate=\"-6%\">Después del recreo, la flor seguía en el plato. Gotita ya no estaba.</prosody>"
+ },
+ {
+  "id": "03_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Gotita? ¿Te escondiste detrás de un pétalo?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Gotita? ¿Te escondiste detrás de un pétalo?</prosody>"
+ },
+ {
+  "id": "03_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Veamos lo que anotaste. ¿Qué cambió desde la mañana?",
+  "inner": "<prosody rate=\"-2%\">Veamos lo que anotaste. ¿Qué cambió desde la mañana?</prosody>"
+ },
+ {
+  "id": "03_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "El plato sigue entero y la mesa está seca. ¡Me falta averiguar si el agua pudo irse por el aire!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">El plato sigue entero y la mesa está seca. ¡Me falta averiguar si el agua pudo irse por el aire!</prosody>"
+ },
+ {
+  "id": "03_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la libreta quedaron tres ideas: el agua se derramó, pasó al aire, o todavía no lo sé. ¿Cuál elegirías vos?",
+  "inner": "<prosody rate=\"-6%\">En la libreta quedaron tres ideas: el agua se derramó, pasó al aire, o todavía no lo sé. ¿Cuál elegirías vos?</prosody>"
+ },
+ {
+  "id": "04_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En el sur de la cuenca se levantan los volcanes San Pedro, Tolimán y Atitlán. Las partes altas del terreno ayudan a delimitar hacia dónde corre el agua.",
+  "inner": "<prosody rate=\"-6%\">En el sur de la cuenca se levantan los volcanes San Pedro, Tolimán y Atitlán. Las partes altas del terreno ayudan a delimitar hacia dónde corre el agua.</prosody>"
+ },
+ {
+  "id": "04_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Ahora entiendo por qué mi dibujo necesitaba montañas!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ahora entiendo por qué mi dibujo necesitaba montañas!</prosody>"
+ },
+ {
+  "id": "05_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "A la mañana siguiente, la clase puso la misma cantidad de agua en dos platos iguales. Uno quedó al aire y otro bajo una cubierta transparente. Más tarde compararon los resultados.",
+  "inner": "<prosody rate=\"-6%\">A la mañana siguiente, la clase puso la misma cantidad de agua en dos platos iguales. Uno quedó al aire y otro bajo una cubierta transparente. Más tarde compararon los resultados.</prosody>"
+ },
+ {
+  "id": "05_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "En el plato abierto queda menos agua. Y mirá, ¡hay gotitas por dentro de la cubierta!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">En el plato abierto queda menos agua. Y mirá, ¡hay gotitas por dentro de la cubierta!</prosody>"
+ },
+ {
+  "id": "05_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Parte del agua líquida pasó al aire como vapor. A ese cambio lo llamamos evaporación.",
+  "inner": "<prosody rate=\"-2%\">Parte del agua líquida pasó al aire como vapor. A ese cambio lo llamamos evaporación.</prosody>"
+ },
+ {
+  "id": "05_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Y ni siquiera tuvimos que hervirla! ¿También le pasa al agua del lago?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Y ni siquiera tuvimos que hervirla! ¿También le pasa al agua del lago?</prosody>"
+ },
+ {
+  "id": "05_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Durante el día, el nivel del plato abierto bajó poco a poco. En el tapado, parte del agua pasó al aire de adentro y volvió a ser gotitas en la cubierta. La comparación nos da una pista, pero no mide cuánta agua evapora el lago.",
+  "inner": "<prosody rate=\"-6%\">Durante el día, el nivel del plato abierto bajó poco a poco. En el tapado, parte del agua pasó al aire de adentro y volvió a ser gotitas en la cubierta. La comparación nos da una pista, pero no mide cuánta agua evapora el lago.</prosody>"
+ },
+ {
+  "id": "06_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Desde el corredor, Nubis miró la superficie del lago. Una lancha dejaba dos líneas que poco a poco se borraban.",
+  "inner": "<prosody rate=\"-6%\">Desde el corredor, Nubis miró la superficie del lago. Una lancha dejaba dos líneas que poco a poco se borraban.</prosody>"
+ },
+ {
+  "id": "06_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Si el agua de un plato puede pasar al aire, ¡el lago tiene una salida por toda su superficie!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Si el agua de un plato puede pasar al aire, ¡el lago tiene una salida por toda su superficie!</prosody>"
+ },
+ {
+  "id": "06_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Así es. El Sol aporta energía y el aire puede transportar el vapor.",
+  "inner": "<prosody rate=\"+0%\">Así es. El Sol aporta energía y el aire puede transportar el vapor.</prosody>"
+ },
+ {
+  "id": "06_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Voy a limpiar mis lentes por si acaso… Nada. Sigo sin verlo.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Voy a limpiar mis lentes por si acaso… Nada. Sigo sin verlo.</prosody>"
+ },
+ {
+  "id": "06_5",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Tus lentes están bien. El vapor de agua es invisible.",
+  "inner": "<prosody rate=\"+0%\">Tus lentes están bien. El vapor de agua es invisible.</prosody>"
+ },
+ {
+  "id": "07_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "A la hora de la refacción, la científica puso dos vasos secos por fuera sobre la mesa. Uno tenía agua fría.",
+  "inner": "<prosody rate=\"-6%\">A la hora de la refacción, la científica puso dos vasos secos por fuera sobre la mesa. Uno tenía agua fría.</prosody>"
+ },
+ {
+  "id": "07_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Aparecieron gotas en el de agua fría! ¿Se habrá agujereado?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Aparecieron gotas en el de agua fría! ¿Se habrá agujereado?</prosody>"
+ },
+ {
+  "id": "07_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Fijate en las paredes de los dos vasos. El aire junto al frío se enfrió lo suficiente para que parte de su vapor se hiciera líquido.",
+  "inner": "<prosody rate=\"-2%\">Fijate en las paredes de los dos vasos. El aire junto al frío se enfrió lo suficiente para que parte de su vapor se hiciera líquido.</prosody>"
+ },
+ {
+  "id": "07_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Entonces estas gotas llegaron del aire. ¡Acabamos de encontrar el camino de regreso!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Entonces estas gotas llegaron del aire. ¡Acabamos de encontrar el camino de regreso!</prosody>"
+ },
+ {
+  "id": "08_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En una secuencia de la ladera sobre el lago, una nube empezó a cubrir parte del paisaje.",
+  "inner": "<prosody rate=\"-6%\">En una secuencia de la ladera sobre el lago, una nube empezó a cubrir parte del paisaje.</prosody>"
+ },
+ {
+  "id": "08_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Esa montaña se puso una bufanda como la mía! ¿Dónde escondió el vaso frío?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Esa montaña se puso una bufanda como la mía! ¿Dónde escondió el vaso frío?</prosody>"
+ },
+ {
+  "id": "08_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Aquí el aire húmedo puede ascender por la ladera. Al subir, se expande y se enfría. Si alcanza la saturación, pueden formarse gotitas.",
+  "inner": "<prosody rate=\"-2%\">Aquí el aire húmedo puede ascender por la ladera. Al subir, se expande y se enfría. Si alcanza la saturación, pueden formarse gotitas.</prosody>"
+ },
+ {
+  "id": "08_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Ahora veo lo que pasa cuando nacen muchas gotitas juntas!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ahora veo lo que pasa cuando nacen muchas gotitas juntas!</prosody>"
+ },
+ {
+  "id": "08_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En el modelo, el aire húmedo subió por la ladera y formó una nube. Con aire más seco, el cielo siguió despejado en ese tramo.",
+  "inner": "<prosody rate=\"-6%\">En el modelo, el aire húmedo subió por la ladera y formó una nube. Con aire más seco, el cielo siguió despejado en ese tramo.</prosody>"
+ },
+ {
+  "id": "09_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la mesa había hielo dentro del vaso, agua líquida y vapor invisible en el aire.",
+  "inner": "<prosody rate=\"-6%\">En la mesa había hielo dentro del vaso, agua líquida y vapor invisible en el aire.</prosody>"
+ },
+ {
+  "id": "09_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Tres formas de agua en un solo lugar de Panajachel!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Tres formas de agua en un solo lugar de Panajachel!</prosody>"
+ },
+ {
+  "id": "10_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En su libreta, Nubis dibujó una nube sobre el lago. Luego acercó la lupa del dibujo hasta descubrir un montón de puntitos.",
+  "inner": "<prosody rate=\"-6%\">En su libreta, Nubis dibujó una nube sobre el lago. Luego acercó la lupa del dibujo hasta descubrir un montón de puntitos.</prosody>"
+ },
+ {
+  "id": "10_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Si el vapor es invisible y ustedes sí pueden verme… ¿qué hay en una nube de verdad?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Si el vapor es invisible y ustedes sí pueden verme… ¿qué hay en una nube de verdad?</prosody>"
+ },
+ {
+  "id": "10_3",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Gotitas diminutas, cristales de hielo o ambos. Al dispersar la luz podemos ver la nube.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Gotitas diminutas, cristales de hielo o ambos. Al dispersar la luz podemos ver la nube.</prosody>"
+ },
+ {
+  "id": "10_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Con razón me cuesta tanto dibujarme gotita por gotita!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Con razón me cuesta tanto dibujarme gotita por gotita!</prosody>"
+ },
+ {
+  "id": "11_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Desde la página de la nube se oyeron dos golpecitos. Nubis reconoció aquel saludo.",
+  "inner": "<prosody rate=\"-6%\">Desde la página de la nube se oyeron dos golpecitos. Nubis reconoció aquel saludo.</prosody>"
+ },
+ {
+  "id": "11_2",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Ya me dibujaste el camino al cielo?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¿Ya me dibujaste el camino al cielo?</prosody>"
+ },
+ {
+  "id": "11_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Gotita! Te busqué por todo Panajachel. ¡Y estabas en mi dibujo!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Gotita! Te busqué por todo Panajachel. ¡Y estabas en mi dibujo!</prosody>"
+ },
+ {
+  "id": "11_4",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Me faltaba una flecha. ¿Cómo paso del aire a una gotita de nube?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Me faltaba una flecha. ¿Cómo paso del aire a una gotita de nube?</prosody>"
+ },
+ {
+  "id": "11_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Cuando el vapor se condensa. ¡Ahora sí podemos terminar la página juntos!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Cuando el vapor se condensa. ¡Ahora sí podemos terminar la página juntos!</prosody>"
+ },
+ {
+  "id": "12_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Una nube cruzó la bahía sin dejar lluvia. En el dibujo de Nubis, otras gotas comenzaron a juntarse.",
+  "inner": "<prosody rate=\"-6%\">Una nube cruzó la bahía sin dejar lluvia. En el dibujo de Nubis, otras gotas comenzaron a juntarse.</prosody>"
+ },
+ {
+  "id": "12_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Por qué no llueve cada vez que pasa una nube?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Por qué no llueve cada vez que pasa una nube?</prosody>"
+ },
+ {
+  "id": "12_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Muchas gotitas siguen suspendidas o se evaporan. Algunas chocan y se unen. Si crecen lo suficiente, pueden caer a través del aire que sube.",
+  "inner": "<prosody rate=\"-2%\">Muchas gotitas siguen suspendidas o se evaporan. Algunas chocan y se unen. Si crecen lo suficiente, pueden caer a través del aire que sube.</prosody>"
+ },
+ {
+  "id": "12_4",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¡En esta página voy a viajar acompañada!",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¡En esta página voy a viajar acompañada!</prosody>"
+ },
+ {
+  "id": "12_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En un dibujo, las gotitas se evaporaron antes de crecer. En el otro chocaron, se unieron, se hicieron grandes y cayeron.",
+  "inner": "<prosody rate=\"-6%\">En un dibujo, las gotitas se evaporaron antes de crecer. En el otro chocaron, se unieron, se hicieron grandes y cayeron.</prosody>"
+ },
+ {
+  "id": "13_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Ya bajo resguardo en el aula, el equipo comparó dos imágenes tomadas a la misma hora. Una cortina de lluvia cubría parte de la orilla opuesta. El patio de la escuela seguía seco.",
+  "inner": "<prosody rate=\"-6%\">Ya bajo resguardo en el aula, el equipo comparó dos imágenes tomadas a la misma hora. Una cortina de lluvia cubría parte de la orilla opuesta. El patio de la escuela seguía seco.</prosody>"
+ },
+ {
+  "id": "13_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Mirá qué curioso! Si me preguntan si llueve en Atitlán, ¿qué digo?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mirá qué curioso! Si me preguntan si llueve en Atitlán, ¿qué digo?</prosody>"
+ },
+ {
+  "id": "13_3",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Empezá por decir dónde y cuándo observaste.",
+  "inner": "<prosody rate=\"+0%\">Empezá por decir dónde y cuándo observaste.</prosody>"
+ },
+ {
+  "id": "13_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "En nuestro patio, a esta hora, todavía no llueve. Al otro lado del lago sí se ve lluvia.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">En nuestro patio, a esta hora, todavía no llueve. Al otro lado del lago sí se ve lluvia.</prosody>"
+ },
+ {
+  "id": "14_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La clase hizo una postal del lago con dos lugares y una misma hora.",
+  "inner": "<prosody rate=\"-6%\">La clase hizo una postal del lago con dos lugares y una misma hora.</prosody>"
+ },
+ {
+  "id": "14_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Qué pondrías debajo para que otra persona entienda lo que viste?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Qué pondrías debajo para que otra persona entienda lo que viste?</prosody>"
+ },
+ {
+  "id": "15_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Más tarde llovió también en la escuela. Al terminar la jornada de observación, el equipo revisó el registro del pluviómetro.",
+  "inner": "<prosody rate=\"-6%\">Más tarde llovió también en la escuela. Al terminar la jornada de observación, el equipo revisó el registro del pluviómetro.</prosody>"
+ },
+ {
+  "id": "15_2",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "En nuestro ejemplo cayeron cinco milímetros en este punto durante la tarde.",
+  "inner": "<prosody rate=\"+0%\">En nuestro ejemplo cayeron cinco milímetros en este punto durante la tarde.</prosody>"
+ },
+ {
+  "id": "15_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Cuánta agua recibiría un cuadrado de patio de un metro por lado?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Cuánta agua recibiría un cuadrado de patio de un metro por lado?</prosody>"
+ },
+ {
+  "id": "15_4",
+  "speaker": "Técnico",
+  "voice": "es-MX-CecilioNeural",
+  "fallback": "es-MX-LucianoNeural",
+  "text": "Si recibió esa misma lluvia, cinco litros.",
+  "inner": "<prosody rate=\"+0%\">Si recibió esa misma lluvia, cinco litros.</prosody>"
+ },
+ {
+  "id": "15_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Y yo que pensaba que cinco milímetros eran poquita cosa!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Y yo que pensaba que cinco milímetros eran poquita cosa!</prosody>"
+ },
+ {
+  "id": "15_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "La cuenta es así: un litro repartido sobre un metro cuadrado forma una capa de un milímetro. Con diez milímetros serían diez litros. Eso vale para ese punto, no para toda la cuenca.",
+  "inner": "<prosody rate=\"-6%\">La cuenta es así: un litro repartido sobre un metro cuadrado forma una capa de un milímetro. Con diez milímetros serían diez litros. Eso vale para ese punto, no para toda la cuenca.</prosody>"
+ },
+ {
+  "id": "16_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Al día siguiente, el equipo visitó un cafetal de San Juan La Laguna. Entre las hileras, Nubis vio hojas mojadas y un surquito en la tierra.",
+  "inner": "<prosody rate=\"-6%\">Al día siguiente, el equipo visitó un cafetal de San Juan La Laguna. Entre las hileras, Nubis vio hojas mojadas y un surquito en la tierra.</prosody>"
+ },
+ {
+  "id": "16_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Mirá, Gotita! Aquí el agua dejó un camino.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mirá, Gotita! Aquí el agua dejó un camino.</prosody>"
+ },
+ {
+  "id": "16_3",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Y la que cayó entre esas hojas?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¿Y la que cayó entre esas hojas?</prosody>"
+ },
+ {
+  "id": "16_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Buena pregunta. Si sólo sigo el surco, me voy a perder la mitad de la historia.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Buena pregunta. Si sólo sigo el surco, me voy a perder la mitad de la historia.</prosody>"
+ },
+ {
+  "id": "17_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En la libreta apareció un corte del terreno. Entre los pedacitos de suelo había espacios pequeños por donde podía entrar el agua.",
+  "inner": "<prosody rate=\"-6%\">En la libreta apareció un corte del terreno. Entre los pedacitos de suelo había espacios pequeños por donde podía entrar el agua.</prosody>"
+ },
+ {
+  "id": "17_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Ah, ¡este camino baja por debajo de mis pies!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Ah, ¡este camino baja por debajo de mis pies!</prosody>"
+ },
+ {
+  "id": "17_3",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Se llama infiltración. Parte del agua queda en el suelo, cerca de las raíces. Otra parte puede seguir bajando y recargar el agua subterránea.",
+  "inner": "<prosody rate=\"-2%\">Se llama infiltración. Parte del agua queda en el suelo, cerca de las raíces. Otra parte puede seguir bajando y recargar el agua subterránea.</prosody>"
+ },
+ {
+  "id": "17_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Voy a dibujar dos caminos. A veces el agua también se queda un rato.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Voy a dibujar dos caminos. A veces el agua también se queda un rato.</prosody>"
+ },
+ {
+  "id": "17_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En un suelo suelto y con hojas, el agua encuentra más espacio para entrar. En uno apretado, más agua corre por encima. Y aunque pase por el suelo, eso no la vuelve segura para beber.",
+  "inner": "<prosody rate=\"-6%\">En un suelo suelto y con hojas, el agua encuentra más espacio para entrar. En uno apretado, más agua corre por encima. Y aunque pase por el suelo, eso no la vuelve segura para beber.</prosody>"
+ },
+ {
+  "id": "18_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Gotita apareció dibujada junto a una raíz. Nubis trazó una línea por el tallo hasta una hoja del cafeto.",
+  "inner": "<prosody rate=\"-6%\">Gotita apareció dibujada junto a una raíz. Nubis trazó una línea por el tallo hasta una hoja del cafeto.</prosody>"
+ },
+ {
+  "id": "18_2",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Y aquí se acaba mi boleto?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¿Y aquí se acaba mi boleto?</prosody>"
+ },
+ {
+  "id": "18_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "A ver… las raíces absorben agua y parte llega hasta las hojas. ¿Qué sigue?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">A ver… las raíces absorben agua y parte llega hasta las hojas. ¿Qué sigue?</prosody>"
+ },
+ {
+  "id": "18_4",
+  "speaker": "Científica",
+  "voice": "es-MX-DaliaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Parte de esa agua pasa al aire como vapor por unos poros diminutos. Es la transpiración.",
+  "inner": "<prosody rate=\"-2%\">Parte de esa agua pasa al aire como vapor por unos poros diminutos. Es la transpiración.</prosody>"
+ },
+ {
+  "id": "18_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Encontramos otra flecha hacia el cielo, en una hoja de café!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Encontramos otra flecha hacia el cielo, en una hoja de café!</prosody>"
+ },
+ {
+  "id": "18_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Son dos caminos distintos. La gota de lluvia que quedó sobre la hoja se evapora por fuera. El agua de las raíces viaja por dentro de la planta y sale por los poros: eso es transpirar.",
+  "inner": "<prosody rate=\"-6%\">Son dos caminos distintos. La gota de lluvia que quedó sobre la hoja se evapora por fuera. El agua de las raíces viaja por dentro de la planta y sale por los poros: eso es transpirar.</prosody>"
+ },
+ {
+  "id": "19_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En el cafetal, una capa de hojas cubría parte del suelo. En el dibujo de la parcela vecina, la lluvia golpeaba la tierra descubierta.",
+  "inner": "<prosody rate=\"-6%\">En el cafetal, una capa de hojas cubría parte del suelo. En el dibujo de la parcela vecina, la lluvia golpeaba la tierra descubierta.</prosody>"
+ },
+ {
+  "id": "19_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Qué otras cosas podría llevarse el agua cuesta abajo?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Qué otras cosas podría llevarse el agua cuesta abajo?</prosody>"
+ },
+ {
+  "id": "20_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "En San Juan La Laguna, Nubis abrió la libreta sobre una mesa. Gotita se sentó en la esquina de la página del lago.",
+  "inner": "<prosody rate=\"-6%\">En San Juan La Laguna, Nubis abrió la libreta sobre una mesa. Gotita se sentó en la esquina de la página del lago.</prosody>"
+ },
+ {
+  "id": "20_2",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Yo quiero empezar por el cafeto.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Yo quiero empezar por el cafeto.</prosody>"
+ },
+ {
+  "id": "20_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Y yo puedo empezar por el lago?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y yo puedo empezar por el lago?</prosody>"
+ },
+ {
+  "id": "20_4",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Claro. Veamos dónde se cruzan sus caminos.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Claro. Veamos dónde se cruzan sus caminos.</prosody>"
+ },
+ {
+  "id": "20_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡En el aire! Por la hoja o por el lago, el agua puede volver a la atmósfera.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡En el aire! Por la hoja o por el lago, el agua puede volver a la atmósfera.</prosody>"
+ },
+ {
+  "id": "20_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Un camino sale del lago, por evaporación. Otro sube del suelo a la raíz, de la raíz a la hoja, y sale por transpiración. Los dos se encuentran en el aire.",
+  "inner": "<prosody rate=\"-6%\">Un camino sale del lago, por evaporación. Otro sube del suelo a la raíz, de la raíz a la hoja, y sale por transpiración. Los dos se encuentran en el aire.</prosody>"
+ },
+ {
+  "id": "21_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Al terminar el dibujo, Nubis dejó un espacio en blanco encima del cafetal.",
+  "inner": "<prosody rate=\"-6%\">Al terminar el dibujo, Nubis dejó un espacio en blanco encima del cafetal.</prosody>"
+ },
+ {
+  "id": "21_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Gotita, ¿te dibujo de regreso aquí mañana a las tres?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Gotita, ¿te dibujo de regreso aquí mañana a las tres?</prosody>"
+ },
+ {
+  "id": "21_3",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¡Ay, Nubis! ¿Y si el viento me lleva a otra parte?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¡Ay, Nubis! ¿Y si el viento me lleva a otra parte?</prosody>"
+ },
+ {
+  "id": "21_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Tenés razón. Sé cómo puede volver el agua, pero todavía no sé dónde ni cuándo lloverá.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Tenés razón. Sé cómo puede volver el agua, pero todavía no sé dónde ni cuándo lloverá.</prosody>"
+ },
+ {
+  "id": "21_5",
+  "speaker": "Científico",
+  "voice": "es-GT-AndresNeural",
+  "fallback": "es-MX-LibertoNeural",
+  "text": "Por eso seguimos observando el tiempo.",
+  "inner": "<prosody rate=\"-8%\" pitch=\"-10%\">Por eso seguimos observando el tiempo.</prosody>"
+ },
+ {
+  "id": "22_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "¿Te acordás de la primera página? Allí seguía la flecha suelta, al lado de aquella mancha de tinta con forma de tortilla.",
+  "inner": "<prosody rate=\"-6%\">¿Te acordás de la primera página? Allí seguía la flecha suelta, al lado de aquella mancha de tinta con forma de tortilla.</prosody>"
+ },
+ {
+  "id": "22_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Ya sé dónde va. Del lago hacia el aire, por evaporación. Y en el plato pudo pasar lo mismo.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Ya sé dónde va. Del lago hacia el aire, por evaporación. Y en el plato pudo pasar lo mismo.</prosody>"
+ },
+ {
+  "id": "22_3",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¿Ahora sí me dibujás el camino para conocer el cielo?",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¿Ahora sí me dibujás el camino para conocer el cielo?</prosody>"
+ },
+ {
+  "id": "22_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¡Te dibujé dos! Y si volvés en forma de lluvia, hay toda una cuenca por explorar.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Te dibujé dos! Y si volvés en forma de lluvia, hay toda una cuenca por explorar.</prosody>"
+ },
+ {
+  "id": "22_8",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Una flecha quedó dibujada sobre el lago, apuntando hacia el cielo. La otra sale de la hoja del cafeto. Eran dos los caminos que faltaban.",
+  "inner": "<prosody rate=\"-6%\">Una flecha quedó dibujada sobre el lago, apuntando hacia el cielo. La otra sale de la hoja del cafeto. Eran dos los caminos que faltaban.</prosody>"
+ },
+ {
+  "id": "23_1",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "De vuelta en el Observatorio, Nubis guardó la libreta. Toc, toc. La abrió otra vez.",
+  "inner": "<prosody rate=\"-6%\">De vuelta en el Observatorio, Nubis guardó la libreta. Toc, toc. La abrió otra vez.</prosody>"
+ },
+ {
+  "id": "23_2",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "Te faltó firmar el dibujo.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Te faltó firmar el dibujo.</prosody>"
+ },
+ {
+  "id": "23_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "¿Y si lo firmamos juntos? Vos me enseñaste a mirar el agua hasta cuando no la veo.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y si lo firmamos juntos? Vos me enseñaste a mirar el agua hasta cuando no la veo.</prosody>"
+ },
+ {
+  "id": "23_4",
+  "speaker": "Gotita",
+  "voice": "es-MX-MarinaNeural",
+  "fallback": "es-MX-NuriaNeural",
+  "text": "¡Trato hecho!",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¡Trato hecho!</prosody>"
+ },
+ {
+  "id": "23_5",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "es-MX-DaliaNeural",
+  "text": "Si alguna vez visitás Atitlán, buscá con la mirada los caminos del agua. Y si encontrás otro que no dibujamos, ¡guardame una página!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Si alguna vez visitás Atitlán, buscá con la mirada los caminos del agua. Y si encontrás otro que no dibujamos, ¡guardame una página!</prosody>"
+ },
+ {
+  "id": "02_d",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Es un plato azul con una flor blanca pintada, de centro amarillo. La gota está a la derecha de la flor, sola y redondita.",
+  "inner": "<prosody rate=\"-6%\">Es un plato azul con una flor blanca pintada, de centro amarillo. La gota está a la derecha de la flor, sola y redondita.</prosody>"
+ },
+ {
+  "id": "23_9",
+  "speaker": "N",
+  "voice": "es-MX-JorgeNeural",
+  "fallback": "es-MX-GerardoNeural",
+  "text": "Y así, con dos flechas en la libreta y una amiga en cada página, terminó una nueva aventura de Nubis. El agua cambia de forma y de lugar: su viaje continúa. ¡Hasta la próxima!",
+  "inner": "<prosody rate=\"-6%\">Y así, con dos flechas en la libreta y una amiga en cada página, terminó una nueva aventura de Nubis. El agua cambia de forma y de lugar: su viaje continúa. ¡Hasta la próxima!</prosody>"
+ }
+]

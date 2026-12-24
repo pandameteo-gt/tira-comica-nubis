@@ -1,0 +1,109 @@
+﻿scene_id,line_id,speaker_id,text_es,emotion,cue,audio_file,duration_ms,status
+s01,00_0,es-MX-JorgeNeural,Radio Nubis presenta: Nubis y el misterio de la gota perdida. El increíble viaje del agua.,,,audio/l/00_0.mp3,,pendiente
+s01,00_1,es-MX-JorgeNeural,"Desde Panajachel, Nubis dibujaba un mapa del lago de Atitlán. Ya llevaba tres volcanes, dos lanchas y una mancha de tinta con forma de tortilla.",,lapiz,audio/l/00_1.mp3,,pendiente
+s01,00_2,es-GT-MartaNeural,Este río entra al lago… ¿y dónde dibujo la flecha del río que sale?,,,audio/l/00_2.mp3,,pendiente
+s01,00_3,es-MX-DaliaNeural,"Guardá esa flecha, Nubis. Aquí no vas a encontrar un río que salga del lago por la superficie.",,,audio/l/00_3.mp3,,pendiente
+s01,00_4,es-GT-MartaNeural,¿Y entonces cómo puede irse el agua? ¡Esa pregunta sí merece una página entera!,,,audio/l/00_4.mp3,,pendiente
+s02,01_1,es-MX-JorgeNeural,"En una vista aérea de Panajachel, el equipo siguió el curso del río San Francisco hasta la orilla del lago.",,,audio/l/01_1.mp3,,pendiente
+s02,01_2,es-GT-MartaNeural,"Si sigo el cauce desde las montañas, llego al lago. ¡Esta flecha ya tiene casa!",,,audio/l/01_2.mp3,,pendiente
+s02,01_3,es-MX-CecilioNeural,¿Y qué pasa con la lluvia que cae a los lados del río?,,,audio/l/01_3.mp3,,pendiente
+s02,01_4,es-GT-MartaNeural,Parte baja por las laderas y puede llegar al cauce. ¡Hay que dibujar también las montañas!,,,audio/l/01_4.mp3,,pendiente
+s03,02_1,es-MX-JorgeNeural,"Bajo el corredor de la escuela, una gotita de agua limpia resbaló de la jarra y se quedó sobre un plato azul. Nubis se agachó. En su imaginación, la gota le sonrió.",,toc,audio/l/02_1.mp3,,pendiente
+s03,02_2,es-MX-MarinaNeural,¿Me dibujás un camino para conocer el cielo?,,,audio/l/02_2.mp3,,pendiente: aprobar voz
+s03,02_3,es-GT-MartaNeural,Con gusto. ¿Tenés alas?,,,audio/l/02_3.mp3,,pendiente
+s03,02_4,es-MX-MarinaNeural,"Ni alas ni zapatos. Me llamo Gotita. ¿Y vos, cómo hiciste para llegar hasta aquí?",,,audio/l/02_4.mp3,,pendiente: aprobar voz
+s03,02_5,es-GT-MartaNeural,¡Flotando! Aunque ahora que lo preguntás… ¿cómo llegó el agua hasta una nube como yo?,,,audio/l/02_5.mp3,,pendiente
+s04,03_1,es-MX-JorgeNeural,"Después del recreo, la flor seguía en el plato. Gotita ya no estaba.",,misterio,audio/l/03_1.mp3,,pendiente
+s04,03_2,es-GT-MartaNeural,¿Gotita? ¿Te escondiste detrás de un pétalo?,,,audio/l/03_2.mp3,,pendiente
+s04,03_3,es-MX-DaliaNeural,Veamos lo que anotaste. ¿Qué cambió desde la mañana?,,,audio/l/03_3.mp3,,pendiente
+s04,03_4,es-GT-MartaNeural,El plato sigue entero y la mesa está seca. ¡Me falta averiguar si el agua pudo irse por el aire!,,,audio/l/03_4.mp3,,pendiente
+s04,03_8,es-MX-JorgeNeural,"En la libreta quedaron tres ideas: el agua se derramó, pasó al aire, o todavía no lo sé. ¿Cuál elegirías vos?",,,audio/l/03_8.mp3,,pendiente
+e01,04_1,es-MX-JorgeNeural,"En el sur de la cuenca se levantan los volcanes San Pedro, Tolimán y Atitlán. Las partes altas del terreno ayudan a delimitar hacia dónde corre el agua.",,,audio/l/04_1.mp3,,pendiente
+e01,04_2,es-GT-MartaNeural,¡Ahora entiendo por qué mi dibujo necesitaba montañas!,,,audio/l/04_2.mp3,,pendiente
+s05,05_1,es-MX-JorgeNeural,"A la mañana siguiente, la clase puso la misma cantidad de agua en dos platos iguales. Uno quedó al aire y otro bajo una cubierta transparente. Más tarde compararon los resultados.",,,audio/l/05_1.mp3,,pendiente
+s05,05_2,es-GT-MartaNeural,"En el plato abierto queda menos agua. Y mirá, ¡hay gotitas por dentro de la cubierta!",,,audio/l/05_2.mp3,,pendiente
+s05,05_3,es-MX-DaliaNeural,Parte del agua líquida pasó al aire como vapor. A ese cambio lo llamamos evaporación.,,,audio/l/05_3.mp3,,pendiente
+s05,05_4,es-GT-MartaNeural,¡Y ni siquiera tuvimos que hervirla! ¿También le pasa al agua del lago?,,,audio/l/05_4.mp3,,pendiente
+s05,05_8,es-MX-JorgeNeural,"Durante el día, el nivel del plato abierto bajó poco a poco. En el tapado, parte del agua pasó al aire de adentro y volvió a ser gotitas en la cubierta. La comparación nos da una pista, pero no mide cuánta agua evapora el lago.",,,audio/l/05_8.mp3,,pendiente
+s06,06_1,es-MX-JorgeNeural,"Desde el corredor, Nubis miró la superficie del lago. Una lancha dejaba dos líneas que poco a poco se borraban.",,,audio/l/06_1.mp3,,pendiente
+s06,06_2,es-GT-MartaNeural,"Si el agua de un plato puede pasar al aire, ¡el lago tiene una salida por toda su superficie!",,,audio/l/06_2.mp3,,pendiente
+s06,06_3,es-MX-CecilioNeural,Así es. El Sol aporta energía y el aire puede transportar el vapor.,,,audio/l/06_3.mp3,,pendiente
+s06,06_4,es-GT-MartaNeural,Voy a limpiar mis lentes por si acaso… Nada. Sigo sin verlo.,,,audio/l/06_4.mp3,,pendiente
+s06,06_5,es-MX-CecilioNeural,Tus lentes están bien. El vapor de agua es invisible.,,,audio/l/06_5.mp3,,pendiente
+s07,07_1,es-MX-JorgeNeural,"A la hora de la refacción, la científica puso dos vasos secos por fuera sobre la mesa. Uno tenía agua fría.",,descubre,audio/l/07_1.mp3,,pendiente
+s07,07_2,es-GT-MartaNeural,¡Aparecieron gotas en el de agua fría! ¿Se habrá agujereado?,,,audio/l/07_2.mp3,,pendiente
+s07,07_3,es-MX-DaliaNeural,Fijate en las paredes de los dos vasos. El aire junto al frío se enfrió lo suficiente para que parte de su vapor se hiciera líquido.,,,audio/l/07_3.mp3,,pendiente
+s07,07_4,es-GT-MartaNeural,Entonces estas gotas llegaron del aire. ¡Acabamos de encontrar el camino de regreso!,,,audio/l/07_4.mp3,,pendiente
+s08,08_1,es-MX-JorgeNeural,"En una secuencia de la ladera sobre el lago, una nube empezó a cubrir parte del paisaje.",,,audio/l/08_1.mp3,,pendiente
+s08,08_2,es-GT-MartaNeural,¡Esa montaña se puso una bufanda como la mía! ¿Dónde escondió el vaso frío?,,,audio/l/08_2.mp3,,pendiente
+s08,08_3,es-MX-DaliaNeural,"Aquí el aire húmedo puede ascender por la ladera. Al subir, se expande y se enfría. Si alcanza la saturación, pueden formarse gotitas.",,,audio/l/08_3.mp3,,pendiente
+s08,08_4,es-GT-MartaNeural,¡Ahora veo lo que pasa cuando nacen muchas gotitas juntas!,,,audio/l/08_4.mp3,,pendiente
+s08,08_8,es-MX-JorgeNeural,"En el modelo, el aire húmedo subió por la ladera y formó una nube. Con aire más seco, el cielo siguió despejado en ese tramo.",,,audio/l/08_8.mp3,,pendiente
+e02,09_1,es-MX-JorgeNeural,"En la mesa había hielo dentro del vaso, agua líquida y vapor invisible en el aire.",,,audio/l/09_1.mp3,,pendiente
+e02,09_2,es-GT-MartaNeural,¡Tres formas de agua en un solo lugar de Panajachel!,,,audio/l/09_2.mp3,,pendiente
+s09,10_1,es-MX-JorgeNeural,"En su libreta, Nubis dibujó una nube sobre el lago. Luego acercó la lupa del dibujo hasta descubrir un montón de puntitos.",,lapiz,audio/l/10_1.mp3,,pendiente
+s09,10_2,es-GT-MartaNeural,Si el vapor es invisible y ustedes sí pueden verme… ¿qué hay en una nube de verdad?,,,audio/l/10_2.mp3,,pendiente
+s09,10_3,es-GT-AndresNeural,"Gotitas diminutas, cristales de hielo o ambos. Al dispersar la luz podemos ver la nube.",,,audio/l/10_3.mp3,,pendiente
+s09,10_4,es-GT-MartaNeural,¡Con razón me cuesta tanto dibujarme gotita por gotita!,,,audio/l/10_4.mp3,,pendiente
+s10,11_1,es-MX-JorgeNeural,Desde la página de la nube se oyeron dos golpecitos. Nubis reconoció aquel saludo.,,toc,audio/l/11_1.mp3,,pendiente
+s10,11_2,es-MX-MarinaNeural,¿Ya me dibujaste el camino al cielo?,,,audio/l/11_2.mp3,,pendiente: aprobar voz
+s10,11_3,es-GT-MartaNeural,¡Gotita! Te busqué por todo Panajachel. ¡Y estabas en mi dibujo!,,,audio/l/11_3.mp3,,pendiente
+s10,11_4,es-MX-MarinaNeural,Me faltaba una flecha. ¿Cómo paso del aire a una gotita de nube?,,,audio/l/11_4.mp3,,pendiente: aprobar voz
+s10,11_5,es-GT-MartaNeural,Cuando el vapor se condensa. ¡Ahora sí podemos terminar la página juntos!,,,audio/l/11_5.mp3,,pendiente
+s11,12_1,es-MX-JorgeNeural,"Una nube cruzó la bahía sin dejar lluvia. En el dibujo de Nubis, otras gotas comenzaron a juntarse.",,,audio/l/12_1.mp3,,pendiente
+s11,12_2,es-GT-MartaNeural,¿Por qué no llueve cada vez que pasa una nube?,,,audio/l/12_2.mp3,,pendiente
+s11,12_3,es-MX-DaliaNeural,"Muchas gotitas siguen suspendidas o se evaporan. Algunas chocan y se unen. Si crecen lo suficiente, pueden caer a través del aire que sube.",,,audio/l/12_3.mp3,,pendiente
+s11,12_4,es-MX-MarinaNeural,¡En esta página voy a viajar acompañada!,,,audio/l/12_4.mp3,,pendiente: aprobar voz
+s11,12_8,es-MX-JorgeNeural,"En un dibujo, las gotitas se evaporaron antes de crecer. En el otro chocaron, se unieron, se hicieron grandes y cayeron.",,,audio/l/12_8.mp3,,pendiente
+s12,13_1,es-MX-JorgeNeural,"Ya bajo resguardo en el aula, el equipo comparó dos imágenes tomadas a la misma hora. Una cortina de lluvia cubría parte de la orilla opuesta. El patio de la escuela seguía seco.",,gotas,audio/l/13_1.mp3,,pendiente
+s12,13_2,es-GT-MartaNeural,"¡Mirá qué curioso! Si me preguntan si llueve en Atitlán, ¿qué digo?",,,audio/l/13_2.mp3,,pendiente
+s12,13_3,es-MX-CecilioNeural,Empezá por decir dónde y cuándo observaste.,,,audio/l/13_3.mp3,,pendiente
+s12,13_4,es-GT-MartaNeural,"En nuestro patio, a esta hora, todavía no llueve. Al otro lado del lago sí se ve lluvia.",,,audio/l/13_4.mp3,,pendiente
+e03,14_1,es-MX-JorgeNeural,La clase hizo una postal del lago con dos lugares y una misma hora.,,,audio/l/14_1.mp3,,pendiente
+e03,14_2,es-GT-MartaNeural,¿Qué pondrías debajo para que otra persona entienda lo que viste?,,,audio/l/14_2.mp3,,pendiente
+s13,15_1,es-MX-JorgeNeural,"Más tarde llovió también en la escuela. Al terminar la jornada de observación, el equipo revisó el registro del pluviómetro.",,gotas,audio/l/15_1.mp3,,pendiente
+s13,15_2,es-MX-CecilioNeural,En nuestro ejemplo cayeron cinco milímetros en este punto durante la tarde.,,,audio/l/15_2.mp3,,pendiente
+s13,15_3,es-GT-MartaNeural,¿Cuánta agua recibiría un cuadrado de patio de un metro por lado?,,,audio/l/15_3.mp3,,pendiente
+s13,15_4,es-MX-CecilioNeural,"Si recibió esa misma lluvia, cinco litros.",,,audio/l/15_4.mp3,,pendiente
+s13,15_5,es-GT-MartaNeural,¡Y yo que pensaba que cinco milímetros eran poquita cosa!,,,audio/l/15_5.mp3,,pendiente
+s13,15_8,es-MX-JorgeNeural,"La cuenta es así: un litro repartido sobre un metro cuadrado forma una capa de un milímetro. Con diez milímetros serían diez litros. Eso vale para ese punto, no para toda la cuenca.",,,audio/l/15_8.mp3,,pendiente
+s14,16_1,es-MX-JorgeNeural,"Al día siguiente, el equipo visitó un cafetal de San Juan La Laguna. Entre las hileras, Nubis vio hojas mojadas y un surquito en la tierra.",,gotas,audio/l/16_1.mp3,,pendiente
+s14,16_2,es-GT-MartaNeural,"¡Mirá, Gotita! Aquí el agua dejó un camino.",,,audio/l/16_2.mp3,,pendiente
+s14,16_3,es-MX-MarinaNeural,¿Y la que cayó entre esas hojas?,,,audio/l/16_3.mp3,,pendiente: aprobar voz
+s14,16_4,es-GT-MartaNeural,"Buena pregunta. Si sólo sigo el surco, me voy a perder la mitad de la historia.",,,audio/l/16_4.mp3,,pendiente
+s15,17_1,es-MX-JorgeNeural,En la libreta apareció un corte del terreno. Entre los pedacitos de suelo había espacios pequeños por donde podía entrar el agua.,,,audio/l/17_1.mp3,,pendiente
+s15,17_2,es-GT-MartaNeural,"Ah, ¡este camino baja por debajo de mis pies!",,,audio/l/17_2.mp3,,pendiente
+s15,17_3,es-MX-DaliaNeural,"Se llama infiltración. Parte del agua queda en el suelo, cerca de las raíces. Otra parte puede seguir bajando y recargar el agua subterránea.",,,audio/l/17_3.mp3,,pendiente
+s15,17_4,es-GT-MartaNeural,Voy a dibujar dos caminos. A veces el agua también se queda un rato.,,,audio/l/17_4.mp3,,pendiente
+s15,17_8,es-MX-JorgeNeural,"En un suelo suelto y con hojas, el agua encuentra más espacio para entrar. En uno apretado, más agua corre por encima. Y aunque pase por el suelo, eso no la vuelve segura para beber.",,,audio/l/17_8.mp3,,pendiente
+s16,18_1,es-MX-JorgeNeural,Gotita apareció dibujada junto a una raíz. Nubis trazó una línea por el tallo hasta una hoja del cafeto.,,toc,audio/l/18_1.mp3,,pendiente
+s16,18_2,es-MX-MarinaNeural,¿Y aquí se acaba mi boleto?,,,audio/l/18_2.mp3,,pendiente: aprobar voz
+s16,18_3,es-GT-MartaNeural,A ver… las raíces absorben agua y parte llega hasta las hojas. ¿Qué sigue?,,,audio/l/18_3.mp3,,pendiente
+s16,18_4,es-MX-DaliaNeural,Parte de esa agua pasa al aire como vapor por unos poros diminutos. Es la transpiración.,,,audio/l/18_4.mp3,,pendiente
+s16,18_5,es-GT-MartaNeural,"¡Encontramos otra flecha hacia el cielo, en una hoja de café!",,,audio/l/18_5.mp3,,pendiente
+s16,18_8,es-MX-JorgeNeural,Son dos caminos distintos. La gota de lluvia que quedó sobre la hoja se evapora por fuera. El agua de las raíces viaja por dentro de la planta y sale por los poros: eso es transpirar.,,,audio/l/18_8.mp3,,pendiente
+e04,19_1,es-MX-JorgeNeural,"En el cafetal, una capa de hojas cubría parte del suelo. En el dibujo de la parcela vecina, la lluvia golpeaba la tierra descubierta.",,,audio/l/19_1.mp3,,pendiente
+e04,19_2,es-GT-MartaNeural,¿Qué otras cosas podría llevarse el agua cuesta abajo?,,,audio/l/19_2.mp3,,pendiente
+s17,20_1,es-MX-JorgeNeural,"En San Juan La Laguna, Nubis abrió la libreta sobre una mesa. Gotita se sentó en la esquina de la página del lago.",,lapiz,audio/l/20_1.mp3,,pendiente
+s17,20_2,es-MX-MarinaNeural,Yo quiero empezar por el cafeto.,,,audio/l/20_2.mp3,,pendiente: aprobar voz
+s17,20_3,es-GT-MartaNeural,¿Y yo puedo empezar por el lago?,,,audio/l/20_3.mp3,,pendiente
+s17,20_4,es-GT-AndresNeural,Claro. Veamos dónde se cruzan sus caminos.,,,audio/l/20_4.mp3,,pendiente
+s17,20_5,es-GT-MartaNeural,"¡En el aire! Por la hoja o por el lago, el agua puede volver a la atmósfera.",,,audio/l/20_5.mp3,,pendiente
+s17,20_8,es-MX-JorgeNeural,"Un camino sale del lago, por evaporación. Otro sube del suelo a la raíz, de la raíz a la hoja, y sale por transpiración. Los dos se encuentran en el aire.",,,audio/l/20_8.mp3,,pendiente
+s18,21_1,es-MX-JorgeNeural,"Al terminar el dibujo, Nubis dejó un espacio en blanco encima del cafetal.",,,audio/l/21_1.mp3,,pendiente
+s18,21_2,es-GT-MartaNeural,"Gotita, ¿te dibujo de regreso aquí mañana a las tres?",,,audio/l/21_2.mp3,,pendiente
+s18,21_3,es-MX-MarinaNeural,"¡Ay, Nubis! ¿Y si el viento me lleva a otra parte?",,,audio/l/21_3.mp3,,pendiente: aprobar voz
+s18,21_4,es-GT-MartaNeural,"Tenés razón. Sé cómo puede volver el agua, pero todavía no sé dónde ni cuándo lloverá.",,,audio/l/21_4.mp3,,pendiente
+s18,21_5,es-GT-AndresNeural,Por eso seguimos observando el tiempo.,,,audio/l/21_5.mp3,,pendiente
+s19,22_1,es-MX-JorgeNeural,"¿Te acordás de la primera página? Allí seguía la flecha suelta, al lado de aquella mancha de tinta con forma de tortilla.",,toc,audio/l/22_1.mp3,,pendiente
+s19,22_2,es-GT-MartaNeural,"Ya sé dónde va. Del lago hacia el aire, por evaporación. Y en el plato pudo pasar lo mismo.",,,audio/l/22_2.mp3,,pendiente
+s19,22_3,es-MX-MarinaNeural,¿Ahora sí me dibujás el camino para conocer el cielo?,,,audio/l/22_3.mp3,,pendiente: aprobar voz
+s19,22_4,es-GT-MartaNeural,"¡Te dibujé dos! Y si volvés en forma de lluvia, hay toda una cuenca por explorar.",,,audio/l/22_4.mp3,,pendiente
+s19,22_8,es-MX-JorgeNeural,"Una flecha quedó dibujada sobre el lago, apuntando hacia el cielo. La otra sale de la hoja del cafeto. Eran dos los caminos que faltaban.",,,audio/l/22_8.mp3,,pendiente
+s20,23_1,es-MX-JorgeNeural,"De vuelta en el Observatorio, Nubis guardó la libreta. Toc, toc. La abrió otra vez.",,toc,audio/l/23_1.mp3,,pendiente
+s20,23_2,es-MX-MarinaNeural,Te faltó firmar el dibujo.,,,audio/l/23_2.mp3,,pendiente: aprobar voz
+s20,23_3,es-GT-MartaNeural,¿Y si lo firmamos juntos? Vos me enseñaste a mirar el agua hasta cuando no la veo.,,,audio/l/23_3.mp3,,pendiente
+s20,23_4,es-MX-MarinaNeural,¡Trato hecho!,,,audio/l/23_4.mp3,,pendiente: aprobar voz
+s20,23_5,es-GT-MartaNeural,"Si alguna vez visitás Atitlán, buscá con la mirada los caminos del agua. Y si encontrás otro que no dibujamos, ¡guardame una página!",,,audio/l/23_5.mp3,,pendiente
+s03,02_d,es-MX-JorgeNeural,"Es un plato azul con una flor blanca pintada, de centro amarillo. La gota está a la derecha de la flor, sola y redondita.",,,audio/l/02_d.mp3,,pendiente
+s20,23_9,es-MX-JorgeNeural,"Y así, con dos flechas en la libreta y una amiga en cada página, terminó una nueva aventura de Nubis. El agua cambia de forma y de lugar: su viaje continúa. ¡Hasta la próxima!",,,audio/l/23_9.mp3,,pendiente
