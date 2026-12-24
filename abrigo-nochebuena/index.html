@@ -29,7 +29,7 @@ article{--w:min(calc(100vw - 58px),calc((100dvh - 206px)*16/9));background:var(-
 .con-voz [data-l]{cursor:pointer}
 .stage{place-self:center;width:var(--w);aspect-ratio:16/9;position:relative;overflow:hidden;background:#07102e;border-radius:14px;box-shadow:inset 0 0 0 3px #1b2a55;container-type:inline-size;perspective:1100px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .capa{position:absolute;inset:0;width:100%;height:100%;will-change:transform;pointer-events:none}
-.capa>canvas,.capa>img{position:absolute;inset:0;width:100%;height:100%;display:block}.capa>img{transform:scale(1.03)}
+.capa>canvas,.capa>img{position:absolute;inset:0;width:100%;height:100%;display:block}.capa>img,#cohetes{transform:scale(1.055)}
 .capa.rel>img{filter:drop-shadow(-.35cqw .6cqw .5cqw rgba(4,8,30,.5))}
 .capa.ent{animation:fondo .8s ease-out both}@keyframes fondo{from{opacity:.25}}
 .pj{position:absolute;transform:translateX(-50%);transform-origin:50% 100%}
@@ -79,7 +79,7 @@ article.ded #mas{display:none}.capa>canvas#cielo{cursor:pointer}#brillo{mix-blen
 #dedi div{position:absolute;left:4.6%;top:6.5%;width:59%}
 #dedi p{font-size:1.98cqw;line-height:1.42;margin-bottom:1.15cqw;text-wrap:pretty}#dedi .ti{font-size:3.7cqw;line-height:1.12;color:#f6d58a}#dedi .fe{font-size:2.5cqw;line-height:1.25;color:#f6d58a}#dedi .fe i{display:block;font-size:.84em;color:#fff3d6;margin-top:.2cqw}#dedi .es{font-size:2.35cqw;font-style:italic;color:#f6d58a;margin:0}
 #dedi p,.ded #dial p{opacity:0;transform:translateY(.5em);transition:opacity 1.6s ease,transform 1.6s ease}#dedi p.va,.ded #dial p.va{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.avion{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.avion{transform:none}#brillo{display:none}}
 @media (max-aspect-ratio:11/10){article.ded{--w:100%}article.ded #mas{display:block;padding:6px 4px}.ded #dial p{background:none;border:0;padding:0 4px;margin:0 0 14px;font:18px/1.45 "Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;color:#fff3d6}.ded #dial .ti{font-size:27px;line-height:1.15;color:#f6d58a}.ded #dial .fe,.ded #dial .es{font-size:21px;color:#f6d58a}.ded #dial .fe i{display:block;color:#fff3d6;font-size:.86em}.ded #dial .es{font-style:italic}.ded #dial p.voz{background:none}#dedi{display:none}}
 </style>
 </head>
@@ -96,7 +96,7 @@ const NB=36.5,AD=48.5,CAL='https://pandameteo-gt.github.io/nubis-adviento/?dia='
 const FAR=[['Servicio',20],['Gratitud',22],['Paz',23],['Esperanza',24]];
 const N='Narrador',U='Nubis',C='Meteoróloga',O='Observador',G='Niña';
 const E=[
-{t:'¡Es Nochebuena!',m:[[0,1]],c:[['arbustos_dia',1.7,1]],b:'b_ocaso',a:'Nubis abre los brazos frente al Observatorio Nacional al atardecer.',p:[['a1',79.2,96.5,NB,'nubis']],d:[[N,'Era 24 de diciembre. En toda Guatemala, las familias se preparaban para celebrar la Nochebuena.'],[U,'¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?']]},
+{t:'¡Es Nochebuena!',m:[[0,1]],c:[['arbustos_dia',1.2,1]],b:'b_ocaso',a:'Nubis abre los brazos frente al Observatorio Nacional al atardecer.',p:[['a1',80,97.2,NB,'nubis']],d:[[N,'Era 24 de diciembre. En toda Guatemala, las familias se preparaban para celebrar la Nochebuena.'],[U,'¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?']]},
 {t:'Una luz sigue encendida',m:[[0,1]],c:[['edificio',.62]],z:[14,5,99,32,.3],b:'b_cnm',a:'Nubis señala las ventanas iluminadas del Centro Nacional de Monitoreo.',p:[['a2',22,97,NB,'nubis']],d:[[N,'Cuando cayó la noche, Nubis pasó frente al Centro Nacional de Monitoreo. Una ventana seguía iluminada.'],[U,'¡Mira! ¿Quién estará despierto trabajando?']]},
 {t:'La guardia de Nochebuena',m:[[0,1]],b:'b_sala',c:[['pantalla_mapa',.5]],a:'Nubis saluda a la meteoróloga de turno, que sostiene una taza caliente.',p:[['a5',33,96,NB,'nubis'],['m1',62,96,AD]],d:[[U,'¿Todavía estás trabajando? ¡Es Nochebuena!'],[C,'El tiempo no toma vacaciones, Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.']]},
 {t:'Una visita del norte',m:[[0,1]],z:[34,4,97,54,.6],b:'b_sala',c:[['pantalla_mapa',.5]],a:'La meteoróloga muestra en la pantalla un frente frío que se acerca a Yucatán.',p:[['a3',20,96,NB,'nubis'],['m2',88,97,AD]],d:[[C,'Mira aquí: un frente frío se acerca a Yucatán. Esta noche tendremos más nubes, viento norte y bastante frío en las zonas altas.'],[U,'¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!']]},
@@ -108,7 +108,7 @@ const E=[
 {t:'Compartir también abriga',m:[[0,1,2]],b:'b_sala',c:[['pantalla_mapa',.5]],a:'La meteoróloga abraza a Nubis. A un lado espera la canasta con tamales y ponche.',p:[['d4',75,67.5,18,'obj'],['m5',47,97,AD+1,'nubis']],d:[[N,'Nubis dejó unos tamales en La Aurora y volvió al Centro Nacional de Monitoreo con el resto.'],[U,'¡La ciencia también merece su cena de Nochebuena!'],[C,'¡Qué detalle, Nubis! Qué bonito es pasar la Nochebuena en compañía.']]},
 {t:'¡¿Relámpagos?!',m:[[0,1],[2,3]],z:[3,12,25,46,2],b:'b_sala',c:[['pantalla_mapa',.5]],x:'<svg viewBox="0 0 1600 900" style="inset:0;width:100%;height:100%" aria-hidden="true" id="cohetes"></svg>',a:'Nubis brinca de sorpresa al ver luces de colores lejanas por la ventana.',p:[['a7',41,90,NB+1,'nubis aire'],['m1',68,97,AD]],d:[[N,'A medianoche, unas luces de colores brillaron a lo lejos.'],[U,'¡Ay! ¿Una tormenta?'],[C,'Calma, Nubis. Son fuegos artificiales.'],[U,'¡Uf! ¡Ya iba corriendo a revisar el detector de relámpagos!']]},
 {t:'Que la esperanza nos reúna',m:[[0,1]],c:[['arbustos_noche',.95]],z:[58,3,100,28,3],b:'b_obs',a:'Nubis, la meteoróloga y el observador frente al Observatorio iluminado. Arriba, el Centro Nacional de Monitoreo, La Aurora y la aldea.',x:[['cnm',66.5],['aurora',80.5],['aldea',94]].map((v,i)=>`<i class="vin" style="left:${v[1]-1}%;top:15%;background-image:url(img/b_${v[0]}.jpg);background-position:${[20,15,55][i]}% 50%"></i>`).join(''),p:[['m4',63,95,AD],['c8',92,95,AD],['c5',78,97,NB,'nubis']],fin:1,d:[[N,'Aquella noche, Nubis comprendió que hay muchas maneras de dar abrigo.'],[U,'Una cobija abriga el cuerpo, un pronóstico nos ayuda a cuidarnos y un abrazo abriga el corazón. ¡Feliz Nochebuena, Guatemala!']]},
-{t:'Para quienes nos cuidan',ded:1,b:'b_ded',m:[[0,1,2,3,4]],c:[['ded_montes',.2],['ded_pueblo',.75],['ded_techos',1.35]],a:'Ilustración a lápiz y acuarela: Nubis vuela de noche sobre un pueblo iluminado de Guatemala, con volcanes y fuegos artificiales a lo lejos.',p:[['nv',81,50,40.5,'vuela']],d:[[U,'Para quienes nos cuidan'],[U,'A todas las personas que, con esfuerzo y dedicación, trabajan cada día para construir un mundo mejor, incluso durante estas fechas especiales.'],[U,'Que nunca les falte esperanza, que su esfuerzo sea reconocido y que siempre tengan un feliz y seguro retorno a casa.'],[U,'¡Feliz Nochebuena, Guatemala!<i>Con cariño, Nubis.</i>'],[U,'«Que la esperanza nos reúna».']]}
+{t:'Para quienes nos cuidan',ded:1,b:'b_ded',m:[[0,1,2,3,4]],c:[['ded_montes',.2],['ded_pueblo',.75],['ded_techos',1.2]],a:'Ilustración a lápiz y acuarela: Nubis vuela de noche sobre un pueblo iluminado de Guatemala, con volcanes y fuegos artificiales a lo lejos.',p:[['nv',81,50,40.5,'vuela']],d:[[U,'Para quienes nos cuidan'],[U,'A todas las personas que, con esfuerzo y dedicación, trabajan cada día para construir un mundo mejor, incluso durante estas fechas especiales.'],[U,'Que nunca les falte esperanza, que su esfuerzo sea reconocido y que siempre tengan un feliz y seguro retorno a casa.'],[U,'¡Feliz Nochebuena, Guatemala!<i>Con cariño, Nubis.</i>'],[U,'«Que la esperanza nos reúna».']]}
 ];
 const $=s=>document.getElementById(s),luz=new Set();let i=0,mo=0;
 // silueta de cada figura (16x16) y boca, para colocar los globos sin tapar a nadie
@@ -118,11 +118,11 @@ const url=f=>window.IMG&&IMG[f]||f,quieto=matchMedia('(prefers-reduced-motion:re
 const farol=([n,d],k)=>`<a class="farol${luz.has(d)?' on':''}" data-f="${d}" style="left:${[14,36,79,93][k]}%" href="${CAL+d}" target="_blank" rel="noopener" aria-label="${n}: abrir el día ${d}"><svg viewBox="0 0 60 90" aria-hidden="true"><circle class="hal" cx="30" cy="52" r="42" fill="#ffd65e" opacity="0"/><path d="M20 20a10 12 0 0 1 20 0" fill="none" stroke="#2b1608" stroke-width="4"/><path d="M12 30 30 14 48 30z" fill="#7a4a22" stroke="#2b1608" stroke-width="4" stroke-linejoin="round"/><rect class="luz" x="15" y="30" width="30" height="42" stroke="#2b1608" stroke-width="4"/><path d="M30 30v42" stroke="#2b1608" stroke-width="3"/><rect x="10" y="72" width="40" height="10" rx="3" fill="#7a4a22" stroke="#2b1608" stroke-width="4"/></svg><b>${n}</b></a>`;
 function cohetes(){const s=$('cohetes');if(!s)return;let h='';[[115,168,'#ff9d6b',36],[285,165,'#8fe3ff',44],[112,285,'#ffe27a',28],[290,290,'#ff9ad5',32]].forEach(([x,y,c,r],k)=>{h+=`<g stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".95">`;for(let a=0;a<10;a++){const q=a*Math.PI/5;h+=`<path d="M${x+Math.cos(q)*r*.4} ${y+Math.sin(q)*r*.4}L${x+Math.cos(q)*r} ${y+Math.sin(q)*r}"/>`}h+=matchMedia('(prefers-reduced-motion:reduce)').matches?'</g>':`<animate attributeName="opacity" values=".15;1;.8;.15" dur="4s" begin="${-k}s" repeatCount="indefinite"/></g>`});s.innerHTML=h}
 // Fondo 3D: cada píxel se desplaza según su mapa de profundidad (WebGL), igual que en «El viaje de Nubis»
-const FZ=.018,FY=.010,ESC=1.03;
+const FZ=.036,FY=.017,ESC=1.055;
 const DG=(()=>{const c=document.createElement('canvas'),g=c.getContext('webgl',{premultipliedAlpha:false});if(!g)return null;
 const sh=(t,q)=>{const o=g.createShader(t);g.shaderSource(o,q);g.compileShader(o);return o},p=g.createProgram();
 g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0,1);}'));
-g.attachShader(p,sh(g.FRAGMENT_SHADER,'precision mediump float;varying vec2 v;uniform sampler2D im,dp;uniform vec2 o;void main(){vec2 u=(v-.5)/1.03+.5;float d=texture2D(dp,u).r;vec2 w=u+o*(d-.45);d=texture2D(dp,w).r;w=u+o*(d-.45);gl_FragColor=texture2D(im,clamp(w,.001,.999));}'));
+g.attachShader(p,sh(g.FRAGMENT_SHADER,'precision mediump float;varying vec2 v;uniform sampler2D im,dp;uniform vec2 o;void main(){vec2 u=(v-.5)/1.055+.5;float d=texture2D(dp,u).r;vec2 w=u+o*(d-.45);d=texture2D(dp,w).r;w=u+o*(d-.45);gl_FragColor=texture2D(im,clamp(w,.001,.999));}'));
 g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);
 const al=g.getAttribLocation(p,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);
 const tx=[g.createTexture(),g.createTexture()],uo=g.getUniformLocation(p,'o');g.uniform1i(g.getUniformLocation(p,'im'),0);g.uniform1i(g.getUniformLocation(p,'dp'),1);let ok=false,n=0,cual='';
@@ -134,7 +134,8 @@ draw(x,y){if(!ok||!c.isConnected)return;const W=Math.min(1600,Math.round(c.clien
 // movimiento: ratón, dedo o inclinación del teléfono; en reposo se mece solo
 let gx=0,gy=0,mx=0,my=0,uso=0,giro=false;const lim=v=>Math.max(-1,Math.min(1,v));
 function mueve(){const W=$('esc').clientWidth;$('esc').querySelectorAll('.capa[data-p]').forEach(e=>{const k=+e.dataset.p-.45;e.style.transform=`translate(${(-mx*FZ*k*W).toFixed(2)}px,${(-my*FY*k*W*9/16).toFixed(2)}px)`});if(DG)DG.draw(mx*FZ,my*FY)}
-(function pulso(t){if(!quieto){if(!uso||t-uso>(giro?1500:2500)){gx=Math.sin(t/2600)*.6;gy=Math.sin(t/3700)*.3}mx+=(gx-mx)*.1;my+=(gy-my)*.1}mueve();requestAnimationFrame(pulso)})(0);
+// con «reducir movimiento» no se mece solo, pero sí responde al ratón, al dedo y a la inclinación
+(function pulso(t){if(!uso||t-uso>(giro?1500:2500)){gx=quieto?0:Math.sin(t/2100)*.75;gy=quieto?0:Math.sin(t/3300)*.35}mx+=(gx-mx)*.085;my+=(gy-my)*.085;mueve();requestAnimationFrame(pulso)})(0);
 const hondo=y=>.95+(y-80)*.0175;
 function cont(k){return Math.max(0,E[i].m.findIndex(g=>g.includes(k)))}
 // globos: cada uno busca el lugar libre más cercano a la boca de quien habla
@@ -144,7 +145,7 @@ function acomoda(){const e=E[i],g=$('globos'),W=$('esc').clientWidth,H=W*9/16;if
 const A=new Uint8Array(100*100);e.p.forEach(([f,x,y,h])=>{const[r,b]=SIL[f],w=h*r*9/16;for(let v=0;v<16;v++){const q=parseInt(b.substr(v*4,4),16);for(let u=0;u<16;u++)if(q>>(15-u)&1){const cab=v<8?2:1;for(let Y=Math.floor(y-h+v*h/16);Y<y-h+(v+1)*h/16;Y++)for(let X=Math.floor(x-w/2+u*w/16);X<x-w/2+(u+1)*w/16;X++)if(X>=0&&X<100&&Y>=0&&Y<100)A[Y*100+X]=Math.max(A[Y*100+X],cab)}}});
 const pos=[],L2=g.querySelectorAll('.bub').length;let h='';g.querySelectorAll('.bub').forEach((el,n)=>{const w=e.d[el.dataset.l-1][0],[f,px,py,ph,cl]=quien(e,w),[r]=SIL[f]||[1],pw=ph*r*9/16,[bx,by]=w===C&&f==='m5'?[.43,.295]:w===U&&f==='m5'?[.66,.465]:BOCA[f],qx=px-pw/2+bx*pw,qy=py-ph+by*ph;
 let best=null;for(const a of [20,24,28,33,38,44,50]){el.style.width=a+'%';el.style.left='50%';el.style.top='0';const c=el.offsetHeight/H*100;if(c>66)continue;
-for(let y=2;y+c<97;y+=2)for(let x=a/2+1.5;x+a/2<98.5;x+=2){const x0=x-a/2,x1=x+a/2,y1=y+c;let s=0;
+for(let y=2;y+c<97;y+=2)for(let x=a/2+2.6;x+a/2<97.4;x+=2){const x0=x-a/2,x1=x+a/2,y1=y+c;let s=0;
 for(let Y=Math.floor(y);Y<y1;Y+=2)for(let X=Math.floor(x0);X<x1;X+=2)s+=A[Y*100+X]*(A[Y*100+X]>1?9:4);
 if(e.z){const[za,zb,zc,zd,zk]=e.z;s+=Math.max(0,Math.min(x1,zc)-Math.max(x0,za))*Math.max(0,Math.min(y1,zd)-Math.max(y,zb))*zk}
 for(const o of pos){s+=Math.max(0,Math.min(x1+1.5,o[2])-Math.max(x0-1.5,o[0]))*Math.max(0,Math.min(y1+3,o[3])-Math.max(y-3,o[1]))*9;const der=x0>o[2]-6;s+=Math.max(0,o[1]+(der?0:9)-y)*(der?1.5:7)}
@@ -171,7 +172,7 @@ $('esc').setAttribute('aria-label',e.a);const im=(f)=>`<img alt="" src="img/l_${
 $('esc').innerHTML=`<div class="capa ent" id="fondo"><img alt="" src="${url(`img/${e.b}_bg.jpg`)}"></div>`+(e.av?'<div class="capa" data-p=".05"><img class="avion" alt="" src="img/l_avion.webp"></div>':'')
 +(e.ded?'<div class="capa" data-p=".12"><canvas id="cielo"></canvas></div>':'')+cs.filter(c=>!c[2]).map(([f,z])=>`<div class="capa ent rel" data-p="${z}">${im(f)}</div>`).join('')+(e.x?`<div class="capa ent" data-p="${e.fin?1.2:0}">${e.x}</div>`:'')
 +e.p.map(([f,x,y,h,c],k)=>`<div class="capa" data-p="${/obj/.test(c||'')?.4:e.ded?1.5:hondo(y).toFixed(2)}"><div class="pj ${c||''}" style="left:${x}%;bottom:${100-y}%;height:${h}%"><div class="sube" style="animation-delay:${.12+k*.12}s"><img alt="" src="img/${f}.webp" draggable="false"></div></div></div>`).join('')
-+(e.f?`<div class="capa" data-p="1.55">${FAR.map(farol).join('')}</div>`:'')+cs.filter(c=>c[2]).map(([f,z])=>`<div class="capa ent rel" data-p="${z}">${im(f)}</div>`).join('')+(e.ded?`<div class="capa"><canvas id="brillo" width="160" height="90"></canvas></div><div class="capa" id="dedi" data-p=".8"><div>${lineas(e)}</div></div>`:'<div class="capa" id="globos" data-p="1.15"></div>');
++(e.f?`<div class="capa" data-p="1.2">${FAR.map(farol).join('')}</div>`:'')+cs.filter(c=>c[2]).map(([f,z])=>`<div class="capa ent rel" data-p="${z}">${im(f)}</div>`).join('')+(e.ded?`<div class="capa"><canvas id="brillo" width="160" height="90"></canvas></div><div class="capa" id="dedi" data-p=".8"><div>${lineas(e)}</div></div>`:'<div class="capa" id="globos" data-p="1.05"></div>');
 if(DG)DG.set(e.b);cohetes();$('hoja').classList.toggle('fin2',!!e.fin);$('hoja').classList.toggle('ded',!!e.ded);rel.forEach(clearTimeout);rel=[];FU.para();
 document.querySelector('h1').textContent=e.t;$('num').textContent=e.ded?'Dedicatoria':`Escena ${i+1} de ${E.length-1}`;
 $('ext').innerHTML=(e.f?`<div class="chips far">${FAR.map(([n,d])=>`<a class="b" data-f="${d}" href="${CAL+d}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`:'')
@@ -208,7 +209,7 @@ cx.globalAlpha=Math.min(1,al);cx.strokeStyle=p.c;cx.lineWidth=p.w*u*(.55+l*.75)*
 if(P.length>2600)P.splice(0,P.length-2600);
 bx.globalCompositeOperation='source-over';bx.clearRect(0,0,160,90);bx.globalCompositeOperation='lighter';
 B=B.filter(b=>{b.t+=dt;const l=1-b.t/1.5;if(l<=0)return false;const h=(ctx,x,y,r,a)=>{const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,b.c);g.addColorStop(1,'rgba(0,0,0,0)');ctx.globalAlpha=a;ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2)};if(b.t<.3)h(cx,b.x,b.y,b.r*.9,(1-b.t/.3)*.1);h(bx,b.x/W*160,b.y/H*90,b.r/W*160*1.7,l*l*.62);return true});cx.globalAlpha=1}
-return{va(s0){cv=$('cielo');br=$('brillo');if(!cv)return;cx=cv.getContext('2d');bx=br.getContext('2d');on=true;t0=s0||0;sig=t0+1.4;P=[];C=[];B=[];son=0;ant=performance.now();if(quieto){sig=1e9}cancelAnimationFrame(raf);raf=requestAnimationFrame(pinta)},
+return{va(s0){cv=$('cielo');br=$('brillo');if(!cv)return;cx=cv.getContext('2d');bx=br.getContext('2d');on=true;t0=s0||0;sig=t0+1.4;P=[];C=[];B=[];son=0;ant=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(pinta)},
 para(){on=false;cancelAnimationFrame(raf)},toca(x,y){if(on&&y<.62)lanza(x,Math.max(.09,y),az(1.35,1.85))}}})();
 // Narración: audio/l/EE_K.mp3 (escena y frase). Se activa cuando audio/voz.js pone VOZ_LISTA=true.
 // Transiciones de la radionovela del cómic 1: tema al abrir, cambio entre escenas y final al cerrar.
