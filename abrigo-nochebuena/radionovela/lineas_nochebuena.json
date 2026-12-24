@@ -54,7 +54,7 @@
  {
   "id": "03_2",
   "ref": "cientifica",
-  "text": "El tiempo no toma vacaciones, Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.",
+  "text": "El tiempo no toma vacaciones Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.",
   "ex": 0.5,
   "cfg": 0.5,
   "seeds": [
@@ -132,7 +132,7 @@
  {
   "id": "05_5",
   "ref": "cientifica",
-  "text": "¡Exacto, Nubis! Pero si llega aire frío, como hoy, igual toca abrigarse.",
+  "text": "¡Exacto Nubis! Pero si llega aire frío, como hoy, igual toca abrigarse.",
   "ex": 0.5,
   "cfg": 0.5,
   "seeds": [
@@ -166,7 +166,7 @@
  {
   "id": "06_3",
   "ref": "tecnico",
-  "text": "Sí, Nubis. Yo vigilo el viento, las nubes y la visibilidad para ayudar a que vuelen seguros.",
+  "text": "Sí Nubis. Yo vigilo el viento, las nubes y la visibilidad para ayudar a que vuelen seguros.",
   "ex": 0.5,
   "cfg": 0.5,
   "seeds": [
@@ -250,7 +250,7 @@
  {
   "id": "08_3",
   "ref": "gotita",
-  "text": "¡Gracias, Nubis! Ya vamos por los suéteres y las cobijas.",
+  "text": "¡Gracias Nubis! Ya vamos por los suéteres y las cobijas.",
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
@@ -314,7 +314,7 @@
  {
   "id": "10_3",
   "ref": "cientifica",
-  "text": "¡Qué detalle, Nubis! Qué bonito es pasar la Nochebuena en compañía.",
+  "text": "¡Qué detalle Nubis! Qué bonito es pasar la Nochebuena en compañía.",
   "ex": 0.5,
   "cfg": 0.5,
   "seeds": [
@@ -346,7 +346,7 @@
  {
   "id": "11_3",
   "ref": "cientifica",
-  "text": "Calma, Nubis. Son fuegos artificiales.",
+  "text": "Calma Nubis. Son fuegos artificiales.",
   "ex": 0.5,
   "cfg": 0.5,
   "seeds": [
