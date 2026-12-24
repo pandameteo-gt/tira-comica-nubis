@@ -14,9 +14,14 @@ Cuento de 12 escenas para el día 24 del Calendario de Adviento. Guion: Joel Ixc
   - Se mueve con el ratón, el dedo o la inclinación del teléfono. La posición y la profundidad de cada capa están en `index.html`.
   - `fondos_locales.js` solo se usa al abrir `index.html` con doble clic.
 - **Globos:** se acomodan solos junto a quien habla, sin tapar caras. Las escenas largas (5, 6, 7, 9 y 11) se leen por partes con «Siguiente».
-- **Voces:** 36 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
+- **Voces:** 41 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
   - **Nubis (16 frases):** IA local (Chatterbox es-MX), como en el cómic 1, a partir de la voz dulce `nubis.wav`. Se hicieron 8 interpretaciones por frase y se eligió la más parecida al Nubis del cómic 1, con mejor entonación y fiel al guion. La semilla elegida está en `radionovela/lineas_nochebuena.json`. La versión con Azure directo (Marta +18 %) sonaba robotizada; su generador queda como respaldo.
   - **Los demás (20 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. En 03_2 y 08_3 se usó la toma 21.
   - Todas se compararon con el guion por transcripción automática. Falta la escucha final de Joel.
 - **Transiciones:** `audio/amb/` tiene `tema`, `cambio` y `final`, los mismos archivos de la radionovela del cómic 1, con los mismos tiempos.
 - **`exportar/Nubis_Nochebuena.zip`:** es el paquete anterior a las voces.
+- **Dedicatoria («Para quienes nos cuidan»):** diapositiva final, después de la escena 12. Texto de Joel.
+  - Paisaje y Nubis volando generados con ChatGPT a lápiz y acuarela; los logos del suéter y la bufanda son los originales, colocados encima. Capas: `b_ded_bg` (cielo), `l_ded_montes`, `l_ded_pueblo`, `l_ded_techos` y `nv` (Nubis).
+  - Fuegos artificiales en vivo detrás de los volcanes: unos 75 segundos con gran final y luego uno de vez en cuando. Al tocar el cielo se lanza uno.
+  - Sonidos sintetizados para este cuento, sin material de terceros: `silbido`, `fuego_1` a `fuego_3` y `chispas`, en `audio/amb/`.
+  - Voz: Nubis con la IA local (13_1 a 13_5).

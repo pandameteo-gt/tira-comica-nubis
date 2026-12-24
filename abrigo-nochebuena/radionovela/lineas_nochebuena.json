@@ -384,5 +384,55 @@
   "seeds": [
    7
   ]
+ },
+ {
+  "id": "13_1",
+  "ref": "nubis",
+  "text": "Para quienes nos cuidan.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   33
+  ]
+ },
+ {
+  "id": "13_2",
+  "ref": "nubis",
+  "text": "A todas las personas que, con esfuerzo y dedicación, trabajan cada día para construir un mundo mejor, incluso durante estas fechas especiales.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   21
+  ]
+ },
+ {
+  "id": "13_3",
+  "ref": "nubis",
+  "text": "Que nunca les falte esperanza, que su esfuerzo sea reconocido, y que siempre tengan un feliz y seguro retorno a casa.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   64
+  ]
+ },
+ {
+  "id": "13_4",
+  "ref": "nubis",
+  "text": "¡Feliz Nochebuena, Guatemala! Con cariño, Nubis.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   21
+  ]
+ },
+ {
+  "id": "13_5",
+  "ref": "nubis",
+  "text": "Que la esperanza nos reúna.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   64
+  ]
  }
 ]
