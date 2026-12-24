@@ -1,0 +1,376 @@
+[
+ {
+  "id": "01_1",
+  "ref": "narrador",
+  "text": "Era veinticuatro de diciembre. En toda Guatemala, las familias se preparaban para celebrar la Nochebuena.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "01_2",
+  "ref": "nubis",
+  "text": "¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "02_1",
+  "ref": "narrador",
+  "text": "Cuando cayó la noche, Nubis pasó frente al Centro Nacional de Monitoreo. Una ventana seguía iluminada.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "02_2",
+  "ref": "nubis",
+  "text": "¡Mira! ¿Quién estará despierto trabajando?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "03_1",
+  "ref": "nubis",
+  "text": "¿Todavía estás trabajando? ¡Es Nochebuena!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "03_2",
+  "ref": "cientifica",
+  "text": "El tiempo no toma vacaciones, Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "04_1",
+  "ref": "cientifica",
+  "text": "Mira aquí: un frente frío se acerca a Yucatán. Esta noche tendremos más nubes, viento norte y bastante frío en las zonas altas.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "04_2",
+  "ref": "nubis",
+  "text": "¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "05_1",
+  "ref": "nubis",
+  "text": "¿Y las nubes ayudamos a que el suelo no pierda tanto calor?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "05_2",
+  "ref": "cientifica",
+  "text": "¡Sí! De noche, el suelo suelta el calor del día, y las nubes le devuelven una parte. Pero si llega aire frío, igual toca abrigarse.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "05_3",
+  "ref": "nubis",
+  "text": "¡Entonces somos un poquito como una cobija del cielo!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "06_1",
+  "ref": "narrador",
+  "text": "Muy cerca de allí, en La Aurora, alguien más seguía de turno.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "06_2",
+  "ref": "nubis",
+  "text": "¡Los aviones también viajan en Nochebuena!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "06_3",
+  "ref": "tecnico",
+  "text": "Sí, Nubis. Yo vigilo el viento, las nubes y la visibilidad para ayudar a que vuelen seguros.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "06_4",
+  "ref": "nubis",
+  "text": "¡Entonces ayudas a que muchas familias se encuentren!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "07_1",
+  "ref": "tecnico",
+  "text": "Cada hora reviso cómo está el tiempo y envío un reporte. Se llama métar.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "07_2",
+  "ref": "nubis",
+  "text": "¿Incluso cuando todos están celebrando?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "07_3",
+  "ref": "tecnico",
+  "text": "¡Claro! Nos turnamos de día y de noche, todos los días del año.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "07_4",
+  "ref": "nubis",
+  "text": "¡Son los ojos que cuidan el cielo!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "08_1",
+  "ref": "narrador",
+  "text": "Nubis quiso ayudar también. Viajó hasta una aldea del altiplano llevando un regalo que no necesitaba moño: el pronóstico.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "08_2",
+  "ref": "nubis",
+  "text": "Hola, familia. Esta noche habrá viento norte y mucho frío. ¡Abríguense muy bien!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "08_3",
+  "ref": "gotita",
+  "text": "¡Gracias, Nubis! Ya vamos por los suéteres y las cobijas.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "09_1",
+  "ref": "gotita",
+  "text": "Hicimos tamales y ponche de más. ¡Llévales a quienes están trabajando!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "09_2",
+  "ref": "narrador",
+  "text": "De regreso, cada farol le recordó a Nubis algo que aprendió en diciembre.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "09_3",
+  "ref": "nubis",
+  "text": "Servir, agradecer, vivir en paz y guardar esperanza... ¡vaya que todo eso también da calorcito!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "10_1",
+  "ref": "narrador",
+  "text": "Nubis dejó unos tamales en La Aurora y volvió al Centro Nacional de Monitoreo con el resto.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "10_2",
+  "ref": "nubis",
+  "text": "¡La ciencia también merece su cena de Nochebuena!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "10_3",
+  "ref": "cientifica",
+  "text": "¡Qué detalle, Nubis! Qué bonito es pasar la Nochebuena en compañía.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_1",
+  "ref": "narrador",
+  "text": "A medianoche, unas luces de colores brillaron a lo lejos.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_2",
+  "ref": "nubis",
+  "text": "¡Ay! ¿Una tormenta?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_3",
+  "ref": "cientifica",
+  "text": "Calma, Nubis. Son fuegos artificiales.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_4",
+  "ref": "nubis",
+  "text": "¡Uf! ¡Ya iba corriendo a revisar el detector de relámpagos!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "12_1",
+  "ref": "narrador",
+  "text": "Aquella noche, Nubis comprendió que hay muchas maneras de dar abrigo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "12_2",
+  "ref": "nubis",
+  "text": "Una cobija abriga el cuerpo, un pronóstico nos ayuda a cuidarnos y un abrazo abriga el corazón. ¡Feliz Nochebuena, Guatemala!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ }
+]
