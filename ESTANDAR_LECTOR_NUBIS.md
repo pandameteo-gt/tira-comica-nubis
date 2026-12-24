@@ -28,3 +28,7 @@ Mismo lector sin panel: historieta centrada y barra inferior fija.
 1366×650, 1920×950, 390×745, 844×390 y 820×1100. En cada uno: controles dentro de la ventana y recorrido completo solo con «Siguiente».
 
 El CSS común está en el bloque «ESTÁNDAR DEL LECTOR DE NUBIS v1» de cada `index.html` y en `lector-nubis.css`.
+
+## Estatura oficial de Nubis
+
+Nubis tiene la estatura de un niño o niña: **75 % de la altura de los adultos del INSIVUMEH** cuando comparten escena (adulto de 350 px → Nubis de unos 262 px, en un lienzo de 1280 × 720). Se mide de los pies a la punta de la cabeza, sin contar lo que levante con las manos. Saltando o con las piernas dobladas se reduce un poco, para que la cabeza conserve el mismo tamaño.
