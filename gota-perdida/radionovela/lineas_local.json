@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "00_0",
+  "ref": "narrador",
+  "text": "Radio Nubis presenta: Nubis y el misterio de la gota perdida. El increíble viaje del agua.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "00_1",
+  "ref": "narrador",
+  "text": "Desde Panajachel, Nubis dibujaba un mapa del lago de Atitlán. Ya llevaba tres volcanes, dos lanchas y una mancha de tinta con forma de tortilla.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "00_2",
+  "ref": "nubis",
+  "text": "Este río entra al lago... ¿y dónde dibujo la flecha del río que sale?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "00_3",
+  "ref": "cientifica",
+  "text": "Guardá esa flecha, Nubis. Aquí no vas a encontrar un río que salga del lago por la superficie.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "00_4",
+  "ref": "nubis",
+  "text": "¿Y entonces cómo puede irse el agua? ¡Esa pregunta sí merece una página entera!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "01_1",
+  "ref": "narrador",
+  "text": "En una vista aérea de Panajachel, el equipo siguió el curso del río San Francisco hasta la orilla del lago.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "01_2",
+  "ref": "nubis",
+  "text": "Si sigo el cauce desde las montañas, llego al lago. ¡Esta flecha ya tiene casa!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "01_3",
+  "ref": "tecnico",
+  "text": "¿Y qué pasa con la lluvia que cae a los lados del río?",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "01_4",
+  "ref": "nubis",
+  "text": "Parte baja por las laderas y puede llegar al cauce. ¡Hay que dibujar también las montañas!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "02_1",
+  "ref": "narrador",
+  "text": "Bajo el corredor de la escuela, una gotita de agua limpia resbaló de la jarra y se quedó sobre un plato azul. Nubis se agachó. En su imaginación, la gota le sonrió.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "02_2",
+  "ref": "gotita",
+  "text": "¿Me dibujás un camino para conocer el cielo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "02_3",
+  "ref": "nubis",
+  "text": "Con gusto. ¿Tenés alas?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "02_4",
+  "ref": "gotita",
+  "text": "Ni alas ni zapatos. Me llamo Gotita. ¿Y vos, cómo hiciste para llegar hasta aquí?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "02_5",
+  "ref": "nubis",
+  "text": "¡Flotando! Aunque ahora que lo preguntás... ¿cómo llegó el agua hasta una nube como yo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "03_1",
+  "ref": "narrador",
+  "text": "Después del recreo, la flor seguía en el plato. Gotita ya no estaba.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "03_2",
+  "ref": "nubis",
+  "text": "¿Gotita? ¿Te escondiste detrás de un pétalo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "03_3",
+  "ref": "cientifica",
+  "text": "Veamos lo que anotaste. ¿Qué cambió desde la mañana?",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "03_4",
+  "ref": "nubis",
+  "text": "El plato sigue entero y la mesa está seca. ¡Me falta averiguar si el agua pudo irse por el aire!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "03_8",
+  "ref": "narrador",
+  "text": "En la libreta quedaron tres ideas: el agua se derramó, pasó al aire, o todavía no lo sé. ¿Cuál elegirías vos?",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "04_1",
+  "ref": "narrador",
+  "text": "En el sur de la cuenca se levantan los volcanes San Pedro, Tolimán y Atitlán. Las partes altas del terreno ayudan a delimitar hacia dónde corre el agua.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "04_2",
+  "ref": "nubis",
+  "text": "¡Ahora entiendo por qué mi dibujo necesitaba montañas!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "05_1",
+  "ref": "narrador",
+  "text": "A la mañana siguiente, la clase puso la misma cantidad de agua en dos platos iguales. Uno quedó al aire y otro bajo una cubierta transparente. Más tarde compararon los resultados.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "05_2",
+  "ref": "nubis",
+  "text": "En el plato abierto queda menos agua. Y mirá, ¡hay gotitas por dentro de la cubierta!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "05_3",
+  "ref": "cientifica",
+  "text": "Parte del agua líquida pasó al aire como vapor. A ese cambio lo llamamos evaporación.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "05_4",
+  "ref": "nubis",
+  "text": "¡Y ni siquiera tuvimos que hervirla! ¿También le pasa al agua del lago?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "05_8",
+  "ref": "narrador",
+  "text": "Durante el día, el nivel del plato abierto bajó poco a poco. En el tapado, parte del agua pasó al aire de adentro y volvió a ser gotitas en la cubierta. La comparación nos da una pista, pero no mide cuánta agua evapora el lago.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "06_1",
+  "ref": "narrador",
+  "text": "Desde el corredor, Nubis miró la superficie del lago. Una lancha dejaba dos líneas que poco a poco se borraban.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "06_2",
+  "ref": "nubis",
+  "text": "Si el agua de un plato puede pasar al aire, ¡el lago tiene una salida por toda su superficie!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "06_3",
+  "ref": "tecnico",
+  "text": "Así es. El Sol aporta energía y el aire puede transportar el vapor.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "06_4",
+  "ref": "nubis",
+  "text": "Voy a limpiar mis lentes por si acaso... Nada. Sigo sin verlo.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "06_5",
+  "ref": "tecnico",
+  "text": "Tus lentes están bien. El vapor de agua es invisible.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "07_1",
+  "ref": "narrador",
+  "text": "A la hora de la refacción, la científica puso dos vasos secos por fuera sobre la mesa. Uno tenía agua fría.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "07_2",
+  "ref": "nubis",
+  "text": "¡Aparecieron gotas en el de agua fría! ¿Se habrá agujereado?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "07_3",
+  "ref": "cientifica",
+  "text": "Fijate en las paredes de los dos vasos. El aire junto al frío se enfrió lo suficiente para que parte de su vapor se hiciera líquido.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "07_4",
+  "ref": "nubis",
+  "text": "Entonces estas gotas llegaron del aire. ¡Acabamos de encontrar el camino de regreso!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "08_1",
+  "ref": "narrador",
+  "text": "En una secuencia de la ladera sobre el lago, una nube empezó a cubrir parte del paisaje.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "08_2",
+  "ref": "nubis",
+  "text": "¡Esa montaña se puso una bufanda como la mía! ¿Dónde escondió el vaso frío?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "08_3",
+  "ref": "cientifica",
+  "text": "Aquí el aire húmedo puede ascender por la ladera. Al subir, se expande y se enfría. Si alcanza la saturación, pueden formarse gotitas.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "08_4",
+  "ref": "nubis",
+  "text": "¡Ahora veo lo que pasa cuando nacen muchas gotitas juntas!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "08_8",
+  "ref": "narrador",
+  "text": "En el modelo, el aire húmedo subió por la ladera y formó una nube. Con aire más seco, el cielo siguió despejado en ese tramo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "09_1",
+  "ref": "narrador",
+  "text": "En la mesa había hielo dentro del vaso, agua líquida y vapor invisible en el aire.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "09_2",
+  "ref": "nubis",
+  "text": "¡Tres formas de agua en un solo lugar de Panajachel!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "10_1",
+  "ref": "narrador",
+  "text": "En su libreta, Nubis dibujó una nube sobre el lago. Luego acercó la lupa del dibujo hasta descubrir un montón de puntitos.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "10_2",
+  "ref": "nubis",
+  "text": "Si el vapor es invisible y ustedes sí pueden verme... ¿qué hay en una nube de verdad?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "10_3",
+  "ref": "cientifico",
+  "text": "Gotitas diminutas, cristales de hielo o ambos. Al dispersar la luz podemos ver la nube.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "10_4",
+  "ref": "nubis",
+  "text": "¡Con razón me cuesta tanto dibujarme gotita por gotita!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "11_1",
+  "ref": "narrador",
+  "text": "Desde la página de la nube se oyeron dos golpecitos. Nubis reconoció aquel saludo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "11_2",
+  "ref": "gotita",
+  "text": "¿Ya me dibujaste el camino al cielo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_3",
+  "ref": "nubis",
+  "text": "¡Gotita! Te busqué por todo Panajachel. ¡Y estabas en mi dibujo!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "11_4",
+  "ref": "gotita",
+  "text": "Me faltaba una flecha. ¿Cómo paso del aire a una gotita de nube?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "11_5",
+  "ref": "nubis",
+  "text": "Cuando el vapor se condensa. ¡Ahora sí podemos terminar la página juntos!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "12_1",
+  "ref": "narrador",
+  "text": "Una nube cruzó la bahía sin dejar lluvia. En el dibujo de Nubis, otras gotas comenzaron a juntarse.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "12_2",
+  "ref": "nubis",
+  "text": "¿Por qué no llueve cada vez que pasa una nube?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "12_3",
+  "ref": "cientifica",
+  "text": "Muchas gotitas siguen suspendidas o se evaporan. Algunas chocan y se unen. Si crecen lo suficiente, pueden caer a través del aire que sube.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "12_4",
+  "ref": "gotita",
+  "text": "¡En esta página voy a viajar acompañada!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "12_8",
+  "ref": "narrador",
+  "text": "En un dibujo, las gotitas se evaporaron antes de crecer. En el otro chocaron, se unieron, se hicieron grandes y cayeron.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "13_1",
+  "ref": "narrador",
+  "text": "Ya bajo resguardo en el aula, el equipo comparó dos imágenes tomadas a la misma hora. Una cortina de lluvia cubría parte de la orilla opuesta. El patio de la escuela seguía seco.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "13_2",
+  "ref": "nubis",
+  "text": "¡Mirá qué curioso! Si me preguntan si llueve en Atitlán, ¿qué digo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "13_3",
+  "ref": "tecnico",
+  "text": "Empezá por decir dónde y cuándo observaste.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "13_4",
+  "ref": "nubis",
+  "text": "En nuestro patio, a esta hora, todavía no llueve. Al otro lado del lago sí se ve lluvia.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "14_1",
+  "ref": "narrador",
+  "text": "La clase hizo una postal del lago con dos lugares y una misma hora.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "14_2",
+  "ref": "nubis",
+  "text": "¿Qué pondrías debajo para que otra persona entienda lo que viste?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "15_1",
+  "ref": "narrador",
+  "text": "Más tarde llovió también en la escuela. Al terminar la jornada de observación, el equipo revisó el registro del pluviómetro.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "15_2",
+  "ref": "tecnico",
+  "text": "En nuestro ejemplo cayeron cinco milímetros en este punto durante la tarde.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "15_3",
+  "ref": "nubis",
+  "text": "¿Cuánta agua recibiría un cuadrado de patio de un metro por lado?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "15_4",
+  "ref": "tecnico",
+  "text": "Si recibió esa misma lluvia, cinco litros.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "15_5",
+  "ref": "nubis",
+  "text": "¡Y yo que pensaba que cinco milímetros eran poquita cosa!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "15_8",
+  "ref": "narrador",
+  "text": "La cuenta es así: un litro repartido sobre un metro cuadrado forma una capa de un milímetro. Con diez milímetros serían diez litros. Eso vale para ese punto, no para toda la cuenca.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "16_1",
+  "ref": "narrador",
+  "text": "Al día siguiente, el equipo visitó un cafetal de San Juan La Laguna. Entre las hileras, Nubis vio hojas mojadas y un surquito en la tierra.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "16_2",
+  "ref": "nubis",
+  "text": "¡Mirá, Gotita! Aquí el agua dejó un camino.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "16_3",
+  "ref": "gotita",
+  "text": "¿Y la que cayó entre esas hojas?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "16_4",
+  "ref": "nubis",
+  "text": "Buena pregunta. Si sólo sigo el surco, me voy a perder la mitad de la historia.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "17_1",
+  "ref": "narrador",
+  "text": "En la libreta apareció un corte del terreno. Entre los pedacitos de suelo había espacios pequeños por donde podía entrar el agua.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "17_2",
+  "ref": "nubis",
+  "text": "Ah, ¡este camino baja por debajo de mis pies!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "17_3",
+  "ref": "cientifica",
+  "text": "Se llama infiltración. Parte del agua queda en el suelo, cerca de las raíces. Otra parte puede seguir bajando y recargar el agua subterránea.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "17_4",
+  "ref": "nubis",
+  "text": "Voy a dibujar dos caminos. A veces el agua también se queda un rato.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "17_8",
+  "ref": "narrador",
+  "text": "En un suelo suelto y con hojas, el agua encuentra más espacio para entrar. En uno apretado, más agua corre por encima. Y aunque pase por el suelo, eso no la vuelve segura para beber.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "18_1",
+  "ref": "narrador",
+  "text": "Gotita apareció dibujada junto a una raíz. Nubis trazó una línea por el tallo hasta una hoja del cafeto.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "18_2",
+  "ref": "gotita",
+  "text": "¿Y aquí se acaba mi boleto?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "18_3",
+  "ref": "nubis",
+  "text": "A ver... las raíces absorben agua y parte llega hasta las hojas. ¿Qué sigue?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "18_4",
+  "ref": "cientifica",
+  "text": "Parte de esa agua pasa al aire como vapor por unos poros diminutos. Es la transpiración.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "18_5",
+  "ref": "nubis",
+  "text": "¡Encontramos otra flecha hacia el cielo, en una hoja de café!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "18_8",
+  "ref": "narrador",
+  "text": "Son dos caminos distintos. La gota de lluvia que quedó sobre la hoja se evapora por fuera. El agua de las raíces viaja por dentro de la planta y sale por los poros: eso es transpirar.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "19_1",
+  "ref": "narrador",
+  "text": "En el cafetal, una capa de hojas cubría parte del suelo. En el dibujo de la parcela vecina, la lluvia golpeaba la tierra descubierta.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "19_2",
+  "ref": "nubis",
+  "text": "¿Qué otras cosas podría llevarse el agua cuesta abajo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "20_1",
+  "ref": "narrador",
+  "text": "En San Juan La Laguna, Nubis abrió la libreta sobre una mesa. Gotita se sentó en la esquina de la página del lago.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "20_2",
+  "ref": "gotita",
+  "text": "Yo quiero empezar por el cafeto.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "20_3",
+  "ref": "nubis",
+  "text": "¿Y yo puedo empezar por el lago?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "20_4",
+  "ref": "cientifico",
+  "text": "Claro. Veamos dónde se cruzan sus caminos.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "20_5",
+  "ref": "nubis",
+  "text": "¡En el aire! Por la hoja o por el lago, el agua puede volver a la atmósfera.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "20_8",
+  "ref": "narrador",
+  "text": "Un camino sale del lago, por evaporación. Otro sube del suelo a la raíz, de la raíz a la hoja, y sale por transpiración. Los dos se encuentran en el aire.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "21_1",
+  "ref": "narrador",
+  "text": "Al terminar el dibujo, Nubis dejó un espacio en blanco encima del cafetal.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "21_2",
+  "ref": "nubis",
+  "text": "Gotita, ¿te dibujo de regreso aquí mañana a las tres?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "21_3",
+  "ref": "gotita",
+  "text": "¡Ay, Nubis! ¿Y si el viento me lleva a otra parte?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "21_4",
+  "ref": "nubis",
+  "text": "Tenés razón. Sé cómo puede volver el agua, pero todavía no sé dónde ni cuándo lloverá.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "21_5",
+  "ref": "cientifico",
+  "text": "Por eso seguimos observando el tiempo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "22_1",
+  "ref": "narrador",
+  "text": "¿Te acordás de la primera página? Allí seguía la flecha suelta, al lado de aquella mancha de tinta con forma de tortilla.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "22_2",
+  "ref": "nubis",
+  "text": "Ya sé dónde va. Del lago hacia el aire, por evaporación. Y en el plato pudo pasar lo mismo.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "22_3",
+  "ref": "gotita",
+  "text": "¿Ahora sí me dibujás el camino para conocer el cielo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "22_4",
+  "ref": "nubis",
+  "text": "¡Te dibujé dos! Y si volvés en forma de lluvia, hay toda una cuenca por explorar.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "22_8",
+  "ref": "narrador",
+  "text": "Una flecha quedó dibujada sobre el lago, apuntando hacia el cielo. La otra sale de la hoja del cafeto. Eran dos los caminos que faltaban.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "23_1",
+  "ref": "narrador",
+  "text": "De vuelta en el Observatorio, Nubis guardó la libreta. Toc, toc. La abrió otra vez.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "23_2",
+  "ref": "gotita",
+  "text": "Te faltó firmar el dibujo.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "23_3",
+  "ref": "nubis",
+  "text": "¿Y si lo firmamos juntos? Vos me enseñaste a mirar el agua hasta cuando no la veo.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "23_4",
+  "ref": "gotita",
+  "text": "¡Trato hecho!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "23_5",
+  "ref": "nubis",
+  "text": "Si alguna vez visitás Atitlán, buscá con la mirada los caminos del agua. Y si encontrás otro que no dibujamos, ¡guardame una página!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "02_d",
+  "ref": "narrador",
+  "text": "Es un plato azul con una flor blanca pintada, de centro amarillo. La gota está a la derecha de la flor, sola y redondita.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "23_9",
+  "ref": "narrador",
+  "text": "Y así, con dos flechas en la libreta y una amiga en cada página, terminó una nueva aventura de Nubis. El agua cambia de forma y de lugar: su viaje continúa. ¡Hasta la próxima!",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7
+  ]
+ }
+]

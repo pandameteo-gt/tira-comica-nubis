@@ -11,21 +11,13 @@ Historia y propuesta educativa: Joel Ixcamparij · Centro Nacional de Monitoreo 
 En esta carpeta: `python -m http.server`, y abrir `http://localhost:8000`. También funciona abriendo `index.html`, sin el efecto de profundidad del fondo.
 
 ## Voces
-Todavía no hay grabaciones: `voz.js` está en `false` y la página usa la voz del navegador.
-1. En la PC que tiene `G:\GeoTIFF_IA\.env`, ejecutar `radionovela/GENERAR_VOCES.bat`.
-2. Las 108 frases quedan en `audio/l/`. Si no falla ninguna, `voz.js` pasa solo a `true`.
-3. Subir `audio/l/` y `voz.js`.
+Las 108 frases están en `audio/l/`, hechas con la IA local de la PC de Joel: Chatterbox es-MX en la GPU, igual que en «El viaje de Nubis».
 
-| Personaje | Voz de Azure | Estado |
-|---|---|---|
-| Nubis | es-GT-MartaNeural, tono +18 %, ritmo +2 % | aprobada |
-| Narrador | es-MX-JorgeNeural | aprobada |
-| Científica | es-MX-DaliaNeural | aprobada |
-| Científico mayor | es-GT-AndresNeural | aprobada |
-| Técnico | es-MX-CecilioNeural | aprobada |
-| Gotita | es-MX-MarinaNeural, tono +8 % (respaldo: NuriaNeural) | **propuesta, falta aprobar** |
-
-Para escuchar primero a Gotita, dejar en `lineas.json` solo una de sus líneas y ejecutar el .bat. `script-voices.csv` trae el guion por escena; la duración queda vacía hasta tener audio real.
+- Referencias: narrador, Nubis, científica, científico y técnico son las mismas del cómic 1 (`G:\Nubis_Voz\referencias`).
+- **Gotita:** aguda y suave. Referencia `gotita2.wav` (voz «niña suave» v2); el tono se ajusta después a unos 530 Hz sin cambiar el timbre. **Falta la aprobación de Joel.**
+- Guion y ajustes: `radionovela/lineas_local.json`. Generador: `radionovela/generar_gota_local.py`, que se ejecuta con `G:\Nubis_Voz\GENERAR_VOCES_GOTA.bat`.
+- Cada audio se comparó con el guion mediante transcripción automática. Falta la escucha final de Joel.
+- `radionovela/GENERAR_VOCES.bat` queda como alternativa con Azure; **sobrescribe** `audio/l/`.
 
 ## Arte
 - **Nubis:** 20 poses, una distinta por escena, generadas con ChatGPT a partir de la imagen oficial. Los logos del suéter y de la bufanda (rótulo e íconos, sello del INSIVUMEH y CIV) no los dibujó la IA: son los originales, colocados encima. Pluviómetro sin burbujas. Mide el 75 % de un adulto. Va en su propia capa (`sNN_nb.webp`).
@@ -44,7 +36,7 @@ Para escuchar primero a Gotita, dejar en `lineas.json` solo una de sus líneas y
 
 ## Pendientes
 - [ ] Aprobar la voz y el diseño de Gotita.
-- [ ] Generar las voces de Azure.
+- [ ] Escuchar la radionovela completa.
 - [ ] Cotejar divisoria, cauces y panorámica con cartografía de AMSCLAE o fotos propias.
 - [ ] Revisión científica final de Joel.
 - [ ] Traducciones a k'iche', kaqchikel, q'eqchi' y mam: el selector avisa que están en preparación y muestra el español.
