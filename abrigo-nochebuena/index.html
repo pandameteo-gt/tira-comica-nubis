@@ -168,7 +168,7 @@ const CL=['ti','','','fe','es'],lineas=e=>e.d.map(([,t],k)=>`<p class="${CL[k]}"
 let rel=[];function asoma(k){document.querySelectorAll('#dedi p,.ded #dial p').forEach(p=>{if(+p.dataset.l<=k)p.classList.add('va')})}
 function paso(m){mo=m;textos();globos()}
 function ver(n,foco,auto,ult){const sigue=!auto&&sona&&!uno;if(!auto&&sona)parar();i=Math.max(0,Math.min(E.length-1,n));const e=E[i];mo=ult?e.m.length-1:0;
-$('esc').setAttribute('aria-label',e.a);const im=(f)=>`<img alt="" src="img/l_${f}.webp?v=2" draggable="false">`,cs=e.c||[];
+$('esc').setAttribute('aria-label',e.a);const im=(f)=>`<img alt="" src="img/l_${f}.webp?v=3" draggable="false">`,cs=e.c||[];
 $('esc').innerHTML=`<div class="capa ent" id="fondo"><img alt="" src="${url(`img/${e.b}_bg.jpg`)}"></div>`+(e.av?'<div class="capa" data-p=".05"><img class="avion" alt="" src="img/l_avion.webp"></div>':'')
 +(e.ded?'<div class="capa" data-p=".12"><canvas id="cielo"></canvas></div>':'')+cs.filter(c=>!c[2]).map(([f,z])=>`<div class="capa ent rel" data-p="${z}">${im(f)}</div>`).join('')+(e.x?`<div class="capa ent" data-p="${e.fin?1.2:0}">${e.x}</div>`:'')
 +e.p.map(([f,x,y,h,c],k)=>`<div class="capa" data-p="${/obj/.test(c||'')?.4:e.ded?1.5:hondo(y).toFixed(2)}"><div class="pj ${c||''}" style="left:${x}%;bottom:${100-y}%;height:${h}%"><div class="sube" style="animation-delay:${.12+k*.12}s"><img alt="" src="img/${f}.webp" draggable="false"></div></div></div>`).join('')
@@ -183,7 +183,7 @@ else if(!quieto)$('hoja').animate([{transform:'perspective(1600px) rotateY(-12de
 [...$('pts').children].forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
 history.replaceState(null,'','#'+(i+1));if(foco)document.querySelector('h1').focus({preventScroll:true});
 if(sigue)escena();
-const q=E[i+1];if(q)[...(window.IMG?[]:[q.b+'_bg.jpg',q.b+'_d.jpg']),...(q.c||[]).map(c=>`l_${c[0]}.webp?v=2`),...q.p.map(p=>p[0]+'.webp')].forEach(f=>new Image().src='img/'+f)}
+const q=E[i+1];if(q)[...(window.IMG?[]:[q.b+'_bg.jpg',q.b+'_d.jpg']),...(q.c||[]).map(c=>`l_${c[0]}.webp?v=3`),...q.p.map(p=>p[0]+'.webp')].forEach(f=>new Image().src='img/'+f)}
 // Siguiente y Atrás pasan primero por los globos de la escena
 function avanza(d){const e=E[i],m=mo+d;if(m>=0&&m<e.m.length){const v=sona&&!uno;if(sona)parar();paso(m);if(v)decir(e.m[m][0]+1)}else if(d>0&&i<E.length-1)ver(i+1,1);else if(d<0&&i)ver(i-1,1,0,1)}
 // ---- fuegos artificiales de la dedicatoria: pintados con trazos cortos, detrás de los volcanes; tocar el cielo lanza uno ----
