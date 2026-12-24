@@ -103,10 +103,46 @@ header strong small{display:block;color:#fff;letter-spacing:.5px;font-weight:600
 
 .pl[data-k='1']{z-index:2}.scr.piz{background:transparent}
 .hot{position:absolute;z-index:4;background:transparent!important;border:0;border-radius:16px;padding:0;min-height:0}.hot:hover{box-shadow:0 0 0 .4cqw #ffda80aa}
+#seguir:not([hidden]){position:fixed;left:50%;bottom:66px;transform:translateX(-50%);z-index:30;box-shadow:0 8px 24px #0008;max-width:92vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* ---- todo en una pantalla: historieta, retos y controles siempre a la vista ---- */
+html,body{height:100%;overflow:hidden}
+main{--side:clamp(230px,22vw,330px);--chrome:184px;max-width:none;width:100%;height:100vh;height:100dvh;margin:0;padding:8px 12px;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(120px,1fr) auto;gap:8px 14px}
+main.con-reto{--side:clamp(320px,31vw,500px)}
+header{grid-column:1/-1;flex-wrap:nowrap}header nav{flex-wrap:nowrap;gap:6px}header strong{white-space:nowrap}
+button,select{padding:6px 13px;min-height:40px}.big{font-size:16px;padding:6px 16px}details#opts summary{padding:6px 13px;min-height:40px;white-space:nowrap}
+header button,footer button{white-space:nowrap}
+article{--sw:min(calc(100vw - var(--side) - 76px),calc((100vh - var(--chrome))*16/9));grid-column:1/-1;align-self:center;justify-self:center;margin:0;max-width:none;max-height:100%;min-height:0;padding:12px 14px 12px 20px;display:grid;grid-template:auto auto/var(--sw) var(--side);gap:6px 16px}
+@supports(height:100dvh){article{--sw:min(calc(100vw - var(--side) - 76px),calc((100dvh - var(--chrome))*16/9))}}
+article>.head{grid-area:1/1;display:flex;align-items:baseline;gap:12px;min-width:0}.head h1{font-size:clamp(18px,2vw,30px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.head small{white-space:nowrap;font-size:12px}
+article>.stage{grid-area:2/1;width:100%}
+article>section{grid-area:1/2/3/3;height:0;min-height:100%;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:4px;margin:0;scrollbar-width:thin;padding-right:4px}
+section>*{flex:none}section p{font-size:clamp(15px,1.15vw,19px)}#trbar{order:9;margin-top:auto;justify-content:flex-end}#windhint{order:8}
+.prog{grid-area:3/1;min-width:0}footer{grid-area:3/2;flex-wrap:nowrap;gap:8px}footer select{width:clamp(130px,24vw,330px)}
+header details#opts{margin:0}.menu{position:fixed;right:12px;top:58px}
+.tx{margin-left:.3em}.trans{margin-top:2px;font-size:14px}
+#globos{gap:5px;margin:0 2px 2px}#globos button{min-height:34px;padding:4px 10px;font-size:14px}
+#dial .say{margin:7px 2px;padding:8px 12px;font-size:clamp(15px,1.25vw,20px);cursor:pointer}main:not(.con-reto) #txt{font-size:clamp(16px,1.3vw,21px)}
+.reto{padding:9px 11px;margin:2px 0}.reto h2{font-size:18px}.reto p{font-size:15px;margin:2px 0 5px}.reto button,.reto select{font-size:14px;min-height:38px;padding:4px 9px}.reto .fila{gap:6px;margin:4px 0}.reto input[type=range]{height:34px;min-width:110px}
+.cards{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px}.card{padding:7px;font-size:14px}
+#ord{grid-template-columns:repeat(3,1fr)}#ord .fila{justify-content:center;flex-wrap:nowrap}#ord button{padding:4px 9px;min-width:38px}#ord .card{padding:5px;font-size:12.5px;text-align:center}
+.cards:has(.bin){grid-template-columns:repeat(3,1fr)}.bin{min-height:64px;padding:5px;font-size:13px}.chip{font-size:12px;padding:2px 6px;margin:2px 0}
+.big-scr{display:none!important}
+#lupa{position:absolute;right:7%;bottom:2.5%;z-index:6;background:#13394bd9;color:#fff;font-size:14px;min-height:36px;padding:4px 12px}
+.rig{transition:transform .35s}.stage.cerca .rig{transform:scale(1.52);transform-origin:98% 6%}.stage.cerca .bubs,.stage.cerca .pl[data-k="1"]{opacity:0;pointer-events:none}
+@media(max-height:560px) and (min-aspect-ratio:11/10){main{--chrome:122px;padding:4px 8px;gap:4px 8px}main.con-reto{--side:clamp(230px,36vw,420px)}article{padding:6px 8px 6px 14px;gap:2px 10px}header strong{display:none}header nav{width:100%;justify-content:flex-end}button,select,details#opts summary,.big{min-height:32px;padding:3px 10px;font-size:13px}.head h1{font-size:16px}.menu{top:40px;max-height:80vh}#txt,main:not(.con-reto) #txt{font-size:13.5px;line-height:1.25}.reto h2{font-size:15px}.reto p{font-size:13px;margin:1px 0}.reto{padding:5px 8px}#dial .say{font-size:13px;padding:4px 9px;margin:3px 0}.say b{font-size:11px}#globos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#globos button{white-space:nowrap;font-size:12.5px;min-height:28px;padding:2px 9px}.prog #count{font-size:12px}.reto button,.reto select{min-height:36px;font-size:14px}}
+@media(max-aspect-ratio:11/10){
+ main,main.con-reto{--chrome:0px;padding:6px 8px;grid-template:auto minmax(0,1fr) auto auto/minmax(0,1fr);gap:6px}
+ header nav{width:100%;justify-content:space-between;gap:4px}
+ article{align-self:stretch;justify-self:center;width:100%;max-width:900px;padding:8px 8px 8px 12px;display:flex;flex-direction:column;gap:5px}
+ article>.stage{flex:none;width:min(100%,calc(46vh*16/9));margin-inline:auto}article>section{height:auto;min-height:0;flex:1}
+ .prog{grid-area:3/1}footer{grid-area:4/1}footer select{flex:1;min-width:0;width:auto}footer button{min-height:46px}
+ #txt{font-size:14.5px;line-height:1.3}#globos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#globos button{white-space:nowrap}.reto h2{font-size:16px}.reto p{font-size:14px;line-height:1.3;margin:1px 0 3px}.reto{padding:7px 9px}.reto .fila:has(input[type=range]){flex-wrap:nowrap}.reto .fila:has(input[type=range]) button{font-size:13px;line-height:1.1;padding:4px 7px}.reto input[type=range]{min-width:60px}.ley{font-size:12px;flex-wrap:nowrap}.ley i{width:auto;flex:1}#sug{min-height:30px;padding:3px 10px;font-size:13px}
+ .bub{font-size:clamp(10.5px,2.7cqw,18px)!important}.stage.cerca .rig{transform:scale(1.5)}#lupa{min-height:32px;font-size:12px;padding:2px 9px;bottom:3%}}
+@media(max-width:900px){header strong{display:none}button,select,details#opts summary,.big{font-size:14px;padding:6px 10px}.tx{display:none}.head h1{font-size:18px}.menu{right:8px}}
 </style></head><body>
-<main><header><strong>☁ NUBIS<small>Historia 2 · Los ojos del cielo</small></strong><nav><select id="lang" aria-label="Idioma"></select><select id="modo" aria-label="Modo"><option value="explorar">🧭 Explorar</option><option value="leer">📖 Leer</option></select><button id="play" class="big" aria-pressed="false">🎧 Radionovela</button><button id="voice" aria-pressed="false">🔊 Narrar</button><button id="cuadb" aria-label="Cuaderno de campo">📒 Cuaderno</button><details id="opts"><summary>⚙️ Opciones</summary><div class="menu"><button id="rep">↻ Repetir narración</button><label>Voces<input type="range" id="vv" min="0" max="1" step="0.05"></label><label>Música y efectos<input type="range" id="vm" min="0" max="0.6" step="0.05"></label><label>Ritmo de la voz<input type="range" id="vl" min="0.8" max="1.3" step="0.05"></label><label><input type="checkbox" id="sinx"> Radionovela sin extras</label><label><input type="checkbox" id="quie"> Sin animaciones</label><button id="incl">📱 Mover con inclinación</button><button id="fueb">📚 Créditos y fuentes</button><button id="mine">📥 Mis sugerencias guardadas</button></div></details></nav></header>
+<main class="con-reto"><header><strong>☁ NUBIS<small>Historia 2 · Los ojos del cielo</small></strong><nav><select id="lang" aria-label="Idioma"></select><select id="modo" aria-label="Modo"><option value="explorar">🧭 Explorar</option><option value="leer">📖 Leer</option></select><button id="play" class="big" aria-pressed="false">🎧 Radionovela</button><button id="voice" aria-pressed="false">🔊 Narrar</button><button id="cuadb" aria-label="Cuaderno de campo">📒<span class="tx"> Cuaderno</span></button><button id="fs" aria-label="Pantalla completa" title="Pantalla completa">⛶</button><details id="opts"><summary>⚙️<span class="tx"> Opciones</span></summary><div class="menu"><button id="rep">↻ Repetir narración</button><label>Voces<input type="range" id="vv" min="0" max="1" step="0.05"></label><label>Música y efectos<input type="range" id="vm" min="0" max="0.6" step="0.05"></label><label>Ritmo de la voz<input type="range" id="vl" min="0.8" max="1.3" step="0.05"></label><label><input type="checkbox" id="sinx"> Radionovela sin extras</label><label><input type="checkbox" id="quie"> Sin animaciones</label><button id="incl">📱 Mover con inclinación</button><button id="fueb">📚 Créditos y fuentes</button><button id="mine">📥 Mis sugerencias guardadas</button></div></details></nav></header>
 <button id="seguir" class="big" hidden></button>
-<article><div class="head"><h1></h1><small></small></div><div class="stage" id="stage"><div class="rig" id="rig"></div><canvas id="wind"></canvas><button class="edge l" id="eprev" aria-label="Escena anterior"><span>‹</span></button><button class="edge r" id="enext" aria-label="Escena siguiente"><span>›</span></button></div><section><p id="txt" class="narr" aria-live="polite"></p><div id="xg" aria-live="polite"></div><div id="globos" aria-label="Globos de diálogo"></div><div id="trbar"><span id="trnote"></span><button id="sug" type="button">✏️ Sugerir mejora</button></div><p id="windhint">🌬️ Tocá la imagen para soplar el viento</p><div id="more"></div></section></article>
+<article><div class="head"><h1></h1><small></small></div><div class="stage" id="stage"><div class="rig" id="rig"></div><canvas id="wind"></canvas><button id="lupa" type="button" hidden>🔍 Acercar</button><button class="edge l" id="eprev" aria-label="Escena anterior"><span>‹</span></button><button class="edge r" id="enext" aria-label="Escena siguiente"><span>›</span></button></div><section><p id="txt" class="narr" aria-live="polite"></p><div id="xg" aria-live="polite"></div><div id="globos" aria-label="Globos de diálogo"></div><div id="trbar"><span id="trnote"></span><button id="sug" type="button">✏️ Sugerir mejora</button></div><p id="windhint">🌬️ Tocá la imagen para soplar el viento</p><div id="more"></div></section></article>
 <div class="prog"><progress></progress><b id="count"></b></div><footer><button id="prev">← Atrás</button><select aria-label="Ir a escena"></select><button id="next">Siguiente →</button></footer></main>
 <div id="aviso" role="status"></div>
 <dialog id="cuad"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 style="margin:0;font-family:Georgia">📒 Cuaderno de campo de Nubis</h2><button onclick="cuad.close()">Cerrar ✕</button></div><ul class="logros" id="clist"></ul>
@@ -254,7 +290,7 @@ s09:{t:'¿Dónde está la humedad?',scr:()=>svgS(im('wv2.webp')+bord('cam','#223
 s10:{t:'Ordená la secuencia',scr:()=>svgS([0,1,2].map(k=>im(`vis${k}.webp`,k?'style="opacity:0"':'','f'+k)).join('')+bord('cam')+['15:00 (21:00 UTC)','15:10 (21:10 UTC)','15:20 (21:20 UTC)'].map((t,k)=>`<g class="sw f${k}" style="opacity:${k?0:1}">${HORA(t)}</g>`).join('')+SIM),
  h:`<p>Mové las tarjetas hasta que queden de la más antigua a la más reciente.</p><div class="cards" id="ord"></div><div class="fila">${btn('ver','✔️ Revisar orden')}${btn('pl','▶ Reproducir',false)}<select id="vel" aria-label="Velocidad"><option value="1100">Lento</option><option value="600" selected>Normal</option><option value="300">Rápido</option></select><input type="range" id="fr" min="0" max="2" step="1" value="0" aria-label="Imagen"></div><p class="pista"></p>`,
  i(){let o=[2,0,1],k=0;const HH=['15:00','15:10','15:20'];const show=v=>{k=v;[0,1,2].forEach(q=>op('f'+q,q===v));fr.value=v};
-  const pin=()=>{ord.innerHTML=o.map((v,p)=>`<div class="card"><img src="${src(`img/vis${v}.webp`)}" alt="Nubes a las ${HH[v]}"><b>${HH[v]} hora de Guatemala</b><div class="fila"><button data-m="${p},-1" ${p?'':'disabled'} aria-label="Mover ${HH[v]} antes">◀ Antes</button><button data-m="${p},1" ${p<2?'':'disabled'} aria-label="Mover ${HH[v]} después">Después ▶</button></div></div>`).join('')};pin();
+  const pin=()=>{ord.innerHTML=o.map((v,p)=>`<div class="card"><img src="${src(`img/vis${v}.webp`)}" alt="Nubes a las ${HH[v]}"><b>${HH[v]}</b><div class="fila"><button data-m="${p},-1" ${p?'':'disabled'} aria-label="Mover ${HH[v]} antes">◀</button><button data-m="${p},1" ${p<2?'':'disabled'} aria-label="Mover ${HH[v]} después">▶</button></div></div>`).join('')};pin();
   ord.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;jugar();fxp('fichas');const[p,d]=b.dataset.m.split(',').map(Number);[o[p],o[p+d]]=[o[p+d],o[p]];pin();if(o.join()==='0,1,2')bien()});
   const bien=()=>{say('¡Perfecto! En 20 minutos el grupo de nubes creció. Es lo que ya pasó: la secuencia no adivina sola el futuro.');fxp('bien')};on('ver',()=>o.join()==='0,1,2'?bien():say('Casi. Fijate en la hora de cada tarjeta: ¿cuál fue primero?'));
   const go=()=>{clr();loopT=setInterval(()=>show((k+1)%3),+vel.value)};on('pl',e=>{if(loopT){clr();e.textContent='▶ Reproducir';e.setAttribute('aria-pressed',false)}else{go();e.textContent='Ⅱ Pausa';e.setAttribute('aria-pressed',true)}});vel.onchange=()=>{if(loopT)go()};rng('fr',v=>show(v))}},
@@ -348,6 +384,7 @@ function speak(){hush();if(!voice)return;const s=S[i];if(s.amb&&vM){BED.src=aurl
 document.addEventListener('click',e=>{const b=e.target.closest('.bub'),tx=e.target.closest('#txt');if(!b&&!tx)return;one(b?id2(i,+b.dataset.j+2):id2(i,1))});
 const num=j=>S.slice(0,j+1).filter(x=>!x.x).length;
 function draw(){const s=S[i],r=R[s.id],k=i;clr();turn=0;s.f=s.id;s.rect=s.scr?SCR(s):null;
+ stage.classList.remove('cerca');$('#lupa').textContent='🔍 Acercar';$('#lupa').hidden=!s.scr;$('section').scrollTop=0;
  rig.innerHTML=render(s);if(s.bg&&DG)DG.set(s.bg);windSet(s.w||0);
  const lab=s.x?'Extra':'Escena '+num(i)+' de '+STORY;$('.head small').textContent=(s.x?'EXTRA · OPCIONAL':lab.toUpperCase());$('#count').textContent=lab;
  $('h1').textContent=s.t;$('#txt').textContent=s.n;$('#xg').innerHTML='';trBar();bubble();document.fonts&&document.fonts.ready.then(tails);
@@ -363,7 +400,7 @@ function stop(){clearTimeout(timer);timer=0;$('#play').textContent='🎧 Radiono
 function go(j){i=j;draw()}
 function move(d){go((i+d+S.length)%S.length)}
 function toggleVoice(v){voice=v;$('#voice').setAttribute('aria-pressed',v);$('#voice').textContent=v?'⏹ Detener':'🔊 Narrar';if(!v)hush();else speak()}
-$('#play').onclick=()=>{if(timer){stop();toggleVoice(false);return}timer=1;$('#play').textContent='Ⅱ Pausar radionovela';$('#play').setAttribute('aria-pressed',true);if(i===S.length-1)i=0;voice=true;$('#voice').setAttribute('aria-pressed',true);$('#voice').textContent='⏹ Detener';draw()};
+$('#play').onclick=()=>{if(timer){stop();toggleVoice(false);return}timer=1;$('#play').textContent='Ⅱ Pausar';$('#play').setAttribute('aria-pressed',true);if(i===S.length-1)i=0;voice=true;$('#voice').setAttribute('aria-pressed',true);$('#voice').textContent='⏹ Detener';draw()};
 $('#voice').onclick=()=>{if(voice)stop();toggleVoice(!voice)};
 $('#modo').value=mode;$('#modo').onchange=()=>{mode=$('#modo').value;LSS('modo',mode);draw()};
 $('#prev').onclick=()=>{stop();move(-1)};$('#next').onclick=()=>{stop();move(1)};sel.onchange=()=>{stop();go(sel.selectedIndex)};
@@ -408,6 +445,7 @@ const K=[0,.008,.013,.004];let lt=0;
  tx+=(gx-tx)*.12;ty+=(gy-ty)*.12;
  if(!still){const W=stage.clientWidth;document.querySelectorAll('.pl').forEach(el=>{const k=K[+el.dataset.k];const pk=el.dataset.k==='1'?push:0;el.style.transform=`translate(${(-tx*k*W+pk).toFixed(2)}px,${(-ty*k*W*.6-Math.abs(pk)*.15).toFixed(2)}px) rotate(${(pk*.04).toFixed(2)}deg)`});
   if(DG)DG.draw(tx*.012,ty*.007)}
+ if(still&&DG)DG.draw(0,0);
  windTick(dt);
  requestAnimationFrame(tick)})(0);
 
@@ -437,6 +475,10 @@ $('#sform').onsubmit=async e=>{if(e.submitter&&e.submitter.value!=='ok')return;e
  if(await post(o)){$('#sres').textContent='¡Gracias! Tu sugerencia quedó guardada.';setTimeout(()=>sdlg.close(),1400)}
  else{setQ([...queue(),o]);$('#sres').textContent='Sin conexión con el servidor de sugerencias: la guardé en este dispositivo. Podés descargarla y enviarla después.';$('#sdl').hidden=false}};
 
+// pantalla completa y selectores compactos en teléfonos
+{const f=$('#fs'),d=document,el=d.documentElement;if(!(d.fullscreenEnabled||d.webkitFullscreenEnabled))f.hidden=true;f.onclick=()=>{(d.fullscreenElement||d.webkitFullscreenElement)?(d.exitFullscreen||d.webkitExitFullscreen).call(d):(el.requestFullscreen||el.webkitRequestFullscreen).call(el)};
+const mq=matchMedia('(max-width:900px)'),mv=()=>{const m=$('.menu'),n=$('header nav'),L=['#lang','#modo'].map(s=>$(s));mq.matches?m.prepend(...L):n.prepend(...L);setTimeout(tails,60)};mq.addEventListener('change',mv);mv();new ResizeObserver(()=>tails()).observe(stage)}
+$('#lupa').onclick=()=>{const c=stage.classList.toggle('cerca');$('#lupa').textContent=c?'↩ Alejar':'🔍 Acercar'};
 flush();
 {const u=+LSG('escena','0');if(u>0&&u<S.length){const b=$('#seguir');b.hidden=false;b.textContent='↪ Seguir en: '+S[u].t;b.onclick=()=>{b.hidden=true;go(u)};setTimeout(()=>b.hidden=true,15000)}}
 window.NUBIS={go,S,R,setTurn,state:()=>({i,turn,voice,timer})};draw();
