@@ -7,7 +7,13 @@ Cuento de 12 escenas para el día 24 del Calendario de Adviento. Guion: Joel Ixc
 - **Meteoróloga de turno:** adaptada con ChatGPT del personaje que dio Joel. En la escena 2 solo está iluminado el segundo nivel del CNM.
 - **Logos:** recortados de `ojos-del-cielo/img/nubis_insignia.webp` y `logo_ins.webp`. El rótulo del CNM se compuso con tipografía parecida a la de la fachada.
 - **Mapa y pantalla de la cobija:** dibujo propio e ilustrativo. Costas de Natural Earth (dominio público). No son imagen satelital ni mapa oficial.
-- **Capas:** cada personaje es un archivo aparte en `img/`; su posición está en `index.html`.
+- **Cómic 3D por capas** (mismo sistema de «El viaje de Nubis»), en `img/`:
+  - Fondo limpio `b_*_bg.jpg` con mapa de profundidad `b_*_d.jpg` (Depth Anything V2 small): cada píxel se desplaza según su distancia (WebGL).
+  - Recortes `l_*.webp`: casa, árbol, caseta, edificio del CNM, pantalla de la sala, arbustos y avión. Salen de los mismos fondos; no se redibujó nada.
+  - Personajes, uno por archivo; faroles, primer plano y globos en capas propias.
+  - Se mueve con el ratón, el dedo o la inclinación del teléfono. La posición y la profundidad de cada capa están en `index.html`.
+  - `fondos_locales.js` solo se usa al abrir `index.html` con doble clic.
+- **Globos:** se acomodan solos junto a quien habla, sin tapar caras. Las escenas largas (5, 6, 7, 9 y 11) se leen por partes con «Siguiente».
 - **Voces:** 36 frases en `audio/l/` (`EE_K.mp3`: escena y frase).
   - **Nubis (16 frases):** Marta de Guatemala (Azure `es-GT-MartaNeural`), tono +18 %, ritmo +2 %: la voz dulce oficial, igual que en «Los ojos del cielo». Se genera en la PC de Joel con `radionovela/GENERAR_NUBIS_MARTA.bat`. No usar la imitación de la IA local para Nubis en este cuento.
   - **Los demás (20 frases):** IA local (Chatterbox es-MX), con `generar_nochebuena_local.py`. La niña usa `gotita2`. En 03_2 y 08_3 se usó la toma 21.
