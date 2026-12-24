@@ -1,8 +1,8 @@
-# Nubis y el abrigo de Nochebuena (vista previa)
+# Nubis y el abrigo de Nochebuena
 
 Cuento de 12 escenas para el día 24 del Calendario de Adviento. Guion: Joel Ixcamparij, revisión 4.
 
-- **Estado:** vista previa. Ya tiene narración completa (botón «Narrar»; al tocar una frase, suena sola). No está enlazada desde el índice ni desde el calendario. Pendiente de aprobación editorial e institucional.
+- **Estado:** publicado el 24 de diciembre de 2026 a pedido de Joel. Ya tiene narración completa (botón «Narrar»; al tocar una frase, suena sola). Enlazado desde el día 24 del Calendario de Adviento (botón en la ventana del sticker). No está en el índice de cómics y conserva `noindex`.
 - **Arte:** fondos y personajes generados con ChatGPT a partir del arte de esta colección y de fotos de Joel (CNM y La Aurora). Son capturas de 1248 px; conviene reemplazarlas por los originales.
 - **Meteoróloga de turno:** adaptada con ChatGPT del personaje que dio Joel. En la escena 2 solo está iluminado el segundo nivel del CNM.
 - **Logos:** recortados de `ojos-del-cielo/img/nubis_insignia.webp` y `logo_ins.webp`. El rótulo del CNM se compuso con tipografía parecida a la de la fachada.
