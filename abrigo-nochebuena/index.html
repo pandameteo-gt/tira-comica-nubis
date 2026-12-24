@@ -9,6 +9,7 @@
 <style>
 :root{--n:#0b1740;--n2:#14235c;--oro:#ffd36b;--cr:#fff7e6;--az:#9fd0ff}
 *{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
 html,body{height:100%}
 body{background:var(--n);color:var(--cr);font:clamp(15px,1.15vw + 10px,20px)/1.42 "Trebuchet MS","Nunito",system-ui,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 header,footer{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--n2)}
@@ -38,7 +39,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto mi
 #txt h2{color:var(--oro);font-size:1.2em;line-height:1.2;margin-bottom:8px;text-wrap:balance}
 #txt h2:focus{outline:none}
 #txt p{margin-bottom:8px}.narr{font-style:italic;color:#dfe7ff}
-.q{color:var(--az);font-weight:700}.q.Nubis{color:#fff}.q.Observador{color:#ffb070}.q.Niña{color:#ffa3d0}.q.Científica{color:#ff9d92}
+.q{color:var(--az);font-weight:700}.q.Nubis{color:#fff}.q.Observador{color:#ffb070}.q.Niña{color:#ffa3d0}.q.Meteoróloga{color:#ff9d92}
+#txt p[data-l]{border-radius:8px;transition:background .2s;box-shadow:0 0 0 5px transparent}#txt p[data-l].voz{background:#2a3f94;box-shadow:0 0 0 5px #2a3f94}.con-voz #txt p[data-l]{cursor:pointer}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.chips .b{padding:6px 14px}
 .fin{border-top:1px solid #3a4c94;margin-top:10px;padding-top:10px}.fin strong{color:var(--oro);font-size:1.15em}.nota{font-size:.82em;color:#c4cff2}
 footer{justify-content:space-between}
@@ -49,49 +51,60 @@ footer{justify-content:space-between}
 main{grid-template-columns:minmax(0,1fr) clamp(270px,29vw,460px);grid-template-rows:minmax(0,1fr)}
 .marco{width:min(100%,calc((100dvh - 120px)*16/9));align-self:center}
 #txt{padding:20px 22px;align-self:center;max-height:100%}}
-@media (max-width:640px){#pts{display:none}#num{display:block}.marco{width:100%}}
+@media (max-width:640px){.con-voz .pre{display:none}header{gap:8px;padding:8px 10px}header .b{padding:8px 12px}#pts{display:none}#num{display:block}.marco{width:100%}}
 @media (max-height:480px){body{font-size:15px}header,footer{padding:3px 12px}.b{min-height:38px;padding:5px 14px}#txt{padding:8px 14px!important}.marco{width:min(100%,calc((100dvh - 92px)*16/9))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><h1>Nubis y el abrigo de Nochebuena</h1><span class="pre">Vista previa</span><a class="b" href="https://pandameteo-gt.github.io/nubis-adviento/?dia=24" aria-label="Volver al calendario">Calendario</a></header>
+<header><h1>Nubis y el abrigo de Nochebuena</h1><span class="pre">Vista previa</span><button class="b oro" id="nar" type="button" aria-pressed="false" hidden>Narrar</button><a class="b" href="https://pandameteo-gt.github.io/nubis-adviento/?dia=24" aria-label="Volver al calendario">Calendario</a></header>
 <main><div class="marco" id="esc" role="img"></div><section id="txt" tabindex="-1"></section></main>
 <footer><button class="b" id="ant" type="button">Atrás</button><nav id="pts" aria-label="Escenas"></nav><span id="num"></span><button class="b oro" id="sig" type="button">Siguiente</button></footer>
+<script src="audio/voz.js"></script>
 <script>
 // Personajes: [archivo, x %, y de los pies %, alto %, clase]
 const NB=36.5,AD=48.5,CAL='https://pandameteo-gt.github.io/nubis-adviento/?dia=';
 const FAR=[['Servicio',20],['Gratitud',22],['Paz',23],['Esperanza',24]];
-const N='Narrador',U='Nubis',C='Científica',O='Observador',G='Niña';
+const N='Narrador',U='Nubis',C='Meteoróloga',O='Observador',G='Niña';
 const pant=f=>`<img alt="" src="img/${f}.jpg" style="left:34.4%;top:5.4%;width:62.1%;height:47.2%;object-fit:cover">`;
 const E=[
 {t:'¡Es Nochebuena!',b:'b_ocaso',a:'Nubis abre los brazos frente al Observatorio Nacional al atardecer.',p:[['a1',78.5,93.5,NB,'nubis']],d:[[N,'Era 24 de diciembre. En toda Guatemala, las familias se preparaban para celebrar la Nochebuena.'],[U,'¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?']]},
 {t:'Una luz sigue encendida',b:'b_cnm',a:'Nubis señala las ventanas iluminadas del Centro Nacional de Monitoreo.',p:[['a2',22,97,NB,'nubis']],d:[[N,'Cuando cayó la noche, Nubis pasó frente al Centro Nacional de Monitoreo. Una ventana seguía iluminada.'],[U,'¡Mira! ¿Quién estará despierto trabajando?']]},
-{t:'La guardia de Nochebuena',b:'b_sala',x:pant('p_mapa'),a:'Nubis saluda a la científica de turno, que sostiene una taza caliente.',p:[['b1',38,96,AD],['a5',62,96,NB,'nubis']],d:[[U,'¿Todavía estás trabajando? ¡Es Nochebuena!'],[C,'El tiempo no toma vacaciones, Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.']]},
-{t:'Una visita del norte',b:'b_sala',x:pant('p_mapa'),a:'La científica muestra en la pantalla un frente frío que se acerca a Yucatán.',p:[['a3',20,96,NB,'nubis'],['b2',88,97,AD]],d:[[C,'Mira aquí: un frente frío se acerca a Yucatán. Esta noche tendremos más nubes, viento norte y bastante frío en las zonas altas.'],[U,'¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!']]},
-{t:'La cobija del cielo',b:'b_sala',x:pant('p_cobija'),a:'En la pantalla, el suelo de una aldea suelta calor y las nubes devuelven una parte. Nubis se envuelve en su bufanda.',p:[['c1',21,96,NB,'nubis'],['b4',88,97,AD]],d:[[U,'¿Y las nubes ayudamos a que el suelo no pierda tanto calor?'],[C,'¡Sí! De noche, el suelo suelta el calor del día, y las nubes le devuelven una parte. Pero si llega aire frío, igual toca abrigarse.'],[U,'¡Entonces somos un poquito como una cobija del cielo!']]},
+{t:'La guardia de Nochebuena',b:'b_sala',x:pant('p_mapa'),a:'Nubis saluda a la meteoróloga de turno, que sostiene una taza caliente.',p:[['m1',38,96,AD],['a5',62,96,NB,'nubis']],d:[[U,'¿Todavía estás trabajando? ¡Es Nochebuena!'],[C,'El tiempo no toma vacaciones, Nubis. Esta noche hay familias que necesitan nuestro pronóstico para cuidarse.']]},
+{t:'Una visita del norte',b:'b_sala',x:pant('p_mapa'),a:'La meteoróloga muestra en la pantalla un frente frío que se acerca a Yucatán.',p:[['a3',20,96,NB,'nubis'],['m2',88,97,AD]],d:[[C,'Mira aquí: un frente frío se acerca a Yucatán. Esta noche tendremos más nubes, viento norte y bastante frío en las zonas altas.'],[U,'¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!']]},
+{t:'La cobija del cielo',b:'b_sala',x:pant('p_cobija'),a:'En la pantalla, el suelo de una aldea suelta calor y las nubes devuelven una parte. Nubis se envuelve en su bufanda.',p:[['c1',21,96,NB,'nubis'],['m3',88,97,AD]],d:[[U,'¿Y las nubes ayudamos a que el suelo no pierda tanto calor?'],[C,'¡Sí! De noche, el suelo suelta el calor del día, y las nubes le devuelven una parte. Pero si llega aire frío, igual toca abrigarse.'],[U,'¡Entonces somos un poquito como una cobija del cielo!']]},
 {t:'El aeropuerto que nunca duerme',b:'b_aurora',a:'Nubis y el observador miran un avión desde una terraza de La Aurora.',p:[['c2',35,95,NB,'nubis'],['c7',69,95,AD]],d:[[N,'Muy cerca de allí, en La Aurora, alguien más seguía de turno.'],[U,'¡Los aviones también viajan en Nochebuena!'],[O,'Sí, Nubis. Yo vigilo el viento, las nubes y la visibilidad para ayudar a que vuelen seguros.'],[U,'¡Entonces ayudas a que muchas familias se encuentren!']]},
 {t:'Los ojos del cielo',b:'b_garita',a:'Junto a la garita meteorológica, el observador y Nubis anotan en sus libretas.',p:[['c3',26,93,NB,'nubis'],['c6',49,92,AD]],d:[[O,'Cada hora reviso cómo está el tiempo y envío un reporte. Se llama METAR.'],[U,'¿Incluso cuando todos están celebrando?'],[O,'¡Claro! Nos turnamos de día y de noche, todos los días del año.'],[U,'¡Son los ojos que cuidan el cielo!']]},
 {t:'Un regalo sin envoltura',b:'b_aldea',a:'Nubis lleva el pronóstico a una niña, su mamá y su abuela en una aldea del altiplano.',p:[['a8',27,93,NB,'nubis'],['b8',75,91,46],['d2',54,94,36]],d:[[N,'Nubis quiso ayudar también. Viajó hasta una aldea del altiplano llevando un regalo que no necesitaba moño: el pronóstico.'],[U,'Hola, familia. Esta noche habrá viento norte y mucho frío. ¡Abríguense muy bien!'],[G,'¡Gracias, Nubis! Ya vamos por los suéteres y las cobijas.']]},
 {t:'Los faroles del camino',b:'b_aldea',f:1,a:'Nubis se despide con una canasta de tamales y un farol. Cuatro faroles bordean el patio.',p:[['b8',19,80,43],['d2',38,82,34],['c4',62,84,NB,'nubis']],d:[[G,'Hicimos tamales y ponche de más. ¡Llévales a quienes están trabajando!'],[N,'De regreso, cada farol le recordó a Nubis algo que aprendió en diciembre.'],[U,'Servir, agradecer, vivir en paz y guardar esperanza… ¡vaya que todo eso también da calorcito!']]},
-{t:'Compartir también abriga',b:'b_sala',x:pant('p_mapa'),a:'La científica abraza a Nubis. A un lado espera la canasta con tamales y ponche.',p:[['d4',75,67.5,18,'obj'],['d1',47,97,52,'nubis']],d:[[N,'Nubis dejó unos tamales en La Aurora y volvió al Centro Nacional de Monitoreo con el resto.'],[U,'¡La ciencia también merece su cena de Nochebuena!'],[C,'¡Qué detalle, Nubis! Qué bonito es pasar la Nochebuena en compañía.']]},
-{t:'¡¿Relámpagos?!',b:'b_sala',x:pant('p_mapa')+'<svg viewBox="0 0 1600 900" style="inset:0;width:100%;height:100%" aria-hidden="true" id="cohetes"></svg>',a:'Nubis brinca de sorpresa al ver luces de colores lejanas por la ventana.',p:[['a7',41,90,NB+1,'nubis aire'],['b1',68,97,AD]],d:[[N,'A medianoche, unas luces de colores brillaron a lo lejos.'],[U,'¡Ay! ¿Una tormenta?'],[C,'Calma, Nubis. Son fuegos artificiales.'],[U,'¡Uf! ¡Ya iba corriendo a revisar el detector de relámpagos!']]},
-{t:'Que la esperanza nos reúna',b:'b_obs',a:'Nubis, la científica y el observador frente al Observatorio iluminado. Arriba, el Centro Nacional de Monitoreo, La Aurora y la aldea.',x:[['cnm',66.5],['aurora',80.5],['aldea',94]].map((v,i)=>`<i class="vin" style="left:${v[1]-1}%;top:15%;background-image:url(img/b_${v[0]}.jpg);background-position:${[20,15,55][i]}% 50%"></i>`).join(''),p:[['b3',63,95,AD],['c8',92,95,AD],['c5',78,97,NB,'nubis']],fin:1,d:[[N,'Aquella noche, Nubis comprendió que hay muchas maneras de dar abrigo.'],[U,'Una cobija abriga el cuerpo, un pronóstico nos ayuda a cuidarnos y un abrazo abriga el corazón. ¡Feliz Nochebuena, Guatemala!']]}
+{t:'Compartir también abriga',b:'b_sala',x:pant('p_mapa'),a:'La meteoróloga abraza a Nubis. A un lado espera la canasta con tamales y ponche.',p:[['d4',75,67.5,18,'obj'],['m5',47,97,AD+1,'nubis']],d:[[N,'Nubis dejó unos tamales en La Aurora y volvió al Centro Nacional de Monitoreo con el resto.'],[U,'¡La ciencia también merece su cena de Nochebuena!'],[C,'¡Qué detalle, Nubis! Qué bonito es pasar la Nochebuena en compañía.']]},
+{t:'¡¿Relámpagos?!',b:'b_sala',x:pant('p_mapa')+'<svg viewBox="0 0 1600 900" style="inset:0;width:100%;height:100%" aria-hidden="true" id="cohetes"></svg>',a:'Nubis brinca de sorpresa al ver luces de colores lejanas por la ventana.',p:[['a7',41,90,NB+1,'nubis aire'],['m1',68,97,AD]],d:[[N,'A medianoche, unas luces de colores brillaron a lo lejos.'],[U,'¡Ay! ¿Una tormenta?'],[C,'Calma, Nubis. Son fuegos artificiales.'],[U,'¡Uf! ¡Ya iba corriendo a revisar el detector de relámpagos!']]},
+{t:'Que la esperanza nos reúna',b:'b_obs',a:'Nubis, la meteoróloga y el observador frente al Observatorio iluminado. Arriba, el Centro Nacional de Monitoreo, La Aurora y la aldea.',x:[['cnm',66.5],['aurora',80.5],['aldea',94]].map((v,i)=>`<i class="vin" style="left:${v[1]-1}%;top:15%;background-image:url(img/b_${v[0]}.jpg);background-position:${[20,15,55][i]}% 50%"></i>`).join(''),p:[['m4',63,95,AD],['c8',92,95,AD],['c5',78,97,NB,'nubis']],fin:1,d:[[N,'Aquella noche, Nubis comprendió que hay muchas maneras de dar abrigo.'],[U,'Una cobija abriga el cuerpo, un pronóstico nos ayuda a cuidarnos y un abrazo abriga el corazón. ¡Feliz Nochebuena, Guatemala!']]}
 ];
 const $=s=>document.getElementById(s),luz=new Set();let i=0;
 const farol=([n,d],k)=>`<a class="farol${luz.has(d)?' on':''}" data-f="${d}" style="left:${[14,36,79,93][k]}%" href="${CAL+d}" target="_blank" rel="noopener" aria-label="${n}: abrir el día ${d}"><svg viewBox="0 0 60 90" aria-hidden="true"><circle class="hal" cx="30" cy="52" r="42" fill="#ffd65e" opacity="0"/><path d="M20 20a10 12 0 0 1 20 0" fill="none" stroke="#2b1608" stroke-width="4"/><path d="M12 30 30 14 48 30z" fill="#7a4a22" stroke="#2b1608" stroke-width="4" stroke-linejoin="round"/><rect class="luz" x="15" y="30" width="30" height="42" stroke="#2b1608" stroke-width="4"/><path d="M30 30v42" stroke="#2b1608" stroke-width="3"/><rect x="10" y="72" width="40" height="10" rx="3" fill="#7a4a22" stroke="#2b1608" stroke-width="4"/></svg><b>${n}</b></a>`;
 function cohetes(){const s=$('cohetes');if(!s)return;let h='';[[140,170,'#ff9d6b',34],[300,215,'#8fe3ff',40],[190,290,'#ffe27a',26],[340,300,'#ff9ad5',22]].forEach(([x,y,c,r],k)=>{h+=`<g stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".95">`;for(let a=0;a<10;a++){const q=a*Math.PI/5;h+=`<path d="M${x+Math.cos(q)*r*.4} ${y+Math.sin(q)*r*.4}L${x+Math.cos(q)*r} ${y+Math.sin(q)*r}"/>`}h+=matchMedia('(prefers-reduced-motion:reduce)').matches?'</g>':`<animate attributeName="opacity" values=".15;1;.8;.15" dur="4s" begin="${-k}s" repeatCount="indefinite"/></g>`});s.innerHTML=h}
-function ver(n,foco){i=Math.max(0,Math.min(E.length-1,n));const e=E[i];
+function ver(n,foco,auto){if(!auto&&sona)parar();i=Math.max(0,Math.min(E.length-1,n));const e=E[i];
 $('esc').setAttribute('role',e.f?'group':'img');$('esc').setAttribute('aria-label',e.a);
 $('esc').innerHTML=`<img class="fondo" alt="" src="img/${e.b}.jpg">${e.x||''}`+e.p.map(([f,x,y,h,c])=>`<div class="pj ${c||''}" style="left:${x}%;bottom:${100-y}%;height:${h}%"><img alt="" src="img/${f}.webp"></div>`).join('')+(e.f?FAR.map(farol).join(''):'');
 cohetes();
-$('txt').innerHTML=`<h2 tabindex="-1">${i+1}. ${e.t}</h2>`+e.d.map(([w,t])=>w===N?`<p class="narr">${t}</p>`:`<p><span class="q ${w}">${w}:</span> ${t}</p>`).join('')
+$('txt').innerHTML=`<h2 tabindex="-1">${i+1}. ${e.t}</h2>`+e.d.map(([w,t],k)=>w===N?`<p class="narr" data-l="${k+1}">${t}</p>`:`<p data-l="${k+1}"><span class="q ${w}">${w}:</span> ${t}</p>`).join('')
 +(e.f?`<p class="nota">Toca un farol para recordar ese día:</p><div class="chips">${FAR.map(([n,d])=>`<a class="b" data-f="${d}" href="${CAL+d}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`:'')
 +(e.fin?`<div class="fin"><p><strong>Que la esperanza nos reúna.</strong></p><p>A quienes trabajan de día y de noche para cuidar a Guatemala, incluso en Nochebuena.</p><p>En familia: compartan un agradecimiento y un deseo.</p><div class="chips"><button class="b" type="button" id="otra">Leer otra vez</button><button class="b" type="button" id="comp">Compartir</button></div><p class="nota" style="margin-top:10px">Es un cuento inspirado en el pronóstico del 24 de diciembre de 2026. No es un aviso ni un pronóstico vigente.</p></div>`:'');
 $('txt').scrollTop=0;$('ant').disabled=!i;$('sig').disabled=i===E.length-1;$('num').textContent=`${i+1} de ${E.length}`;
 [...$('pts').children].forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
 history.replaceState(null,'','#'+(i+1));if(foco)$('txt').querySelector('h2').focus({preventScroll:true});
 const s=E[i+1];if(s)[s.b+'.jpg',...s.p.map(p=>p[0]+'.webp')].forEach(f=>new Image().src='img/'+f)}
+// Narración: audio/l/EE_K.mp3 (escena y frase). Se activa cuando audio/voz.js pone VOZ_LISTA=true.
+const au=new Audio();let sona=false,k1=0,uno=false,esp;
+const arch=k=>`audio/l/${String(i+1).padStart(2,'0')}_${k}.mp3`;
+function marca(k){document.querySelectorAll('#txt p.voz').forEach(p=>p.classList.remove('voz'));const p=k&&document.querySelector(`#txt p[data-l="${k}"]`);if(p){p.classList.add('voz');p.scrollIntoView({block:'nearest'})}}
+function boton(){$('nar').textContent=sona?'Pausar':'Narrar';$('nar').setAttribute('aria-pressed',sona)}
+function parar(){sona=false;clearTimeout(esp);au.pause();marca(0);boton()}
+function decir(k,solo){sona=true;uno=!!solo;k1=k;marca(k);boton();au.src=arch(k);au.play().catch(e=>{if(e.name!=='AbortError')parar()})}
+au.onended=()=>{if(uno)return parar();if(k1<E[i].d.length)esp=setTimeout(()=>decir(k1+1),260);else if(i<E.length-1)esp=setTimeout(()=>{ver(i+1,0,1);esp=setTimeout(()=>decir(1),500)},900);else parar()};
+$('nar').onclick=()=>sona?parar():decir(1);
+if(window.VOZ_LISTA){$('nar').hidden=false;document.body.classList.add('con-voz');$('txt').addEventListener('click',v=>{const p=v.target.closest('p[data-l]');if(p&&!String(getSelection()))decir(+p.dataset.l,1)})}
 $('pts').innerHTML=E.map((e,k)=>`<button type="button" data-k="${k}" aria-label="Escena ${k+1}: ${e.t}"></button>`).join('');
 $('pts').onclick=v=>{const b=v.target.closest('button');if(b)ver(+b.dataset.k,1)};
 $('ant').onclick=()=>ver(i-1,1);$('sig').onclick=()=>ver(i+1,1);
@@ -100,6 +113,7 @@ if(v.target.id==='otra')ver(0,1);if(v.target.id==='comp'){const u=location.href.
 addEventListener('keydown',v=>{if(v.altKey||v.ctrlKey||v.metaKey)return;if(v.key==='ArrowRight')ver(i+1,1);if(v.key==='ArrowLeft')ver(i-1,1)});
 let x0=null,y0;$('esc').addEventListener('pointerdown',v=>{x0=v.clientX;y0=v.clientY});addEventListener('pointerup',v=>{if(x0===null)return;const d=v.clientX-x0,e=v.clientY-y0;x0=null;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(e)*1.5)ver(i+(d<0?1:-1))});
 $('esc').addEventListener('dragstart',v=>v.preventDefault());
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&sona)parar()});
 addEventListener('hashchange',()=>ver((parseInt(location.hash.slice(1))||1)-1));
 ver((parseInt(location.hash.slice(1))||1)-1);
 </script>
