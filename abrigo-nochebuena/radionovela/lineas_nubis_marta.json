@@ -1,0 +1,98 @@
+[
+ {
+  "id": "01_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?</prosody>"
+ },
+ {
+  "id": "02_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Mira! ¿Quién estará despierto trabajando?</prosody>"
+ },
+ {
+  "id": "03_1",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Todavía estás trabajando? ¡Es Nochebuena!</prosody>"
+ },
+ {
+  "id": "04_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!</prosody>"
+ },
+ {
+  "id": "05_1",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y las nubes ayudamos a que el suelo no pierda tanto calor?</prosody>"
+ },
+ {
+  "id": "05_3",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces somos un poquito como una cobija del cielo!</prosody>"
+ },
+ {
+  "id": "06_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Los aviones también viajan en Nochebuena!</prosody>"
+ },
+ {
+  "id": "06_4",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Entonces ayudas a que muchas familias se encuentren!</prosody>"
+ },
+ {
+  "id": "07_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Incluso cuando todos están celebrando?</prosody>"
+ },
+ {
+  "id": "07_4",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Son los ojos que cuidan el cielo!</prosody>"
+ },
+ {
+  "id": "08_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Hola, familia. Esta noche habrá viento norte y mucho frío. ¡Abríguense muy bien!</prosody>"
+ },
+ {
+  "id": "09_3",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Servir, agradecer, vivir en paz y guardar esperanza... ¡vaya que todo eso también da calorcito!</prosody>"
+ },
+ {
+  "id": "10_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡La ciencia también merece su cena de Nochebuena!</prosody>"
+ },
+ {
+  "id": "11_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Ay! ¿Una tormenta?</prosody>"
+ },
+ {
+  "id": "11_4",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Uf! ¡Ya iba corriendo a revisar el detector de relámpagos!</prosody>"
+ },
+ {
+  "id": "12_2",
+  "voice": "es-GT-MartaNeural",
+  "fallback": "",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Una cobija abriga el cuerpo, un pronóstico nos ayuda a cuidarnos y un abrazo abriga el corazón. ¡Feliz Nochebuena, Guatemala!</prosody>"
+ }
+]

@@ -60,7 +60,7 @@ main{grid-template-columns:minmax(0,1fr) clamp(270px,29vw,460px);grid-template-r
 <header><h1>Nubis y el abrigo de Nochebuena</h1><span class="pre">Vista previa</span><button class="b oro" id="nar" type="button" aria-pressed="false" hidden>Narrar</button><a class="b" href="https://pandameteo-gt.github.io/nubis-adviento/?dia=24" aria-label="Volver al calendario">Calendario</a></header>
 <main><div class="marco" id="esc" role="img"></div><section id="txt" tabindex="-1"></section></main>
 <footer><button class="b" id="ant" type="button">Atrás</button><nav id="pts" aria-label="Escenas"></nav><span id="num"></span><button class="b oro" id="sig" type="button">Siguiente</button></footer>
-<script src="audio/voz.js"></script>
+<script src="audio/voz.js?v=2"></script>
 <script>
 // Personajes: [archivo, x %, y de los pies %, alto %, clase]
 const NB=36.5,AD=48.5,CAL='https://pandameteo-gt.github.io/nubis-adviento/?dia=';
@@ -97,7 +97,7 @@ history.replaceState(null,'','#'+(i+1));if(foco)$('txt').querySelector('h2').foc
 const s=E[i+1];if(s)[s.b+'.jpg',...s.p.map(p=>p[0]+'.webp')].forEach(f=>new Image().src='img/'+f)}
 // Narración: audio/l/EE_K.mp3 (escena y frase). Se activa cuando audio/voz.js pone VOZ_LISTA=true.
 const au=new Audio();let sona=false,k1=0,uno=false,esp;
-const arch=k=>`audio/l/${String(i+1).padStart(2,'0')}_${k}.mp3`;
+const arch=k=>`audio/l/${String(i+1).padStart(2,'0')}_${k}.mp3?v=2`;
 function marca(k){document.querySelectorAll('#txt p.voz').forEach(p=>p.classList.remove('voz'));const p=k&&document.querySelector(`#txt p[data-l="${k}"]`);if(p){p.classList.add('voz');p.scrollIntoView({block:'nearest'})}}
 function boton(){$('nar').textContent=sona?'Pausar':'Narrar';$('nar').setAttribute('aria-pressed',sona)}
 function parar(){sona=false;clearTimeout(esp);au.pause();marca(0);boton()}
