@@ -14,11 +14,10 @@
   "id": "01_2",
   "ref": "nubis",
   "text": "¡Hoy hay tamales, ponche y abrazos! ¿Con quién celebro primero?",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
-   21
+   33
   ]
  },
  {
@@ -39,7 +38,6 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
    21
   ]
  },
@@ -50,8 +48,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   7
   ]
  },
  {
@@ -80,11 +77,10 @@
   "id": "04_2",
   "ref": "nubis",
   "text": "¡Vaya! ¡Hasta el viento del norte viene de visita en Navidad!",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
-   21
+   33
   ]
  },
  {
@@ -107,8 +103,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   33
   ]
  },
  {
@@ -131,8 +126,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   7
   ]
  },
  {
@@ -166,7 +160,6 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
    21
   ]
  },
@@ -185,10 +178,9 @@
   "id": "06_4",
   "ref": "nubis",
   "text": "¡Entonces ayudas a que muchas familias se encuentren!",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
    21
   ]
  },
@@ -210,7 +202,6 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
    21
   ]
  },
@@ -229,11 +220,10 @@
   "id": "07_4",
   "ref": "nubis",
   "text": "¡Son los ojos que cuidan el cielo!",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
-   21
+   7
   ]
  },
  {
@@ -251,10 +241,9 @@
   "id": "08_2",
   "ref": "nubis",
   "text": "Hola, familia. Esta noche habrá viento norte y mucho frío. ¡Abríguense muy bien!",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
    21
   ]
  },
@@ -298,8 +287,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   48
   ]
  },
  {
@@ -320,8 +308,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   33
   ]
  },
  {
@@ -350,11 +337,10 @@
   "id": "11_2",
   "ref": "nubis",
   "text": "¡Ay! ¿Una tormenta?",
-  "ex": 0.6,
-  "cfg": 0.45,
+  "ex": 0.75,
+  "cfg": 0.35,
   "seeds": [
-   7,
-   21
+   33
   ]
  },
  {
@@ -375,8 +361,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   7
   ]
  },
  {
@@ -397,8 +382,7 @@
   "ex": 0.6,
   "cfg": 0.45,
   "seeds": [
-   7,
-   21
+   7
   ]
  }
 ]
