@@ -1,0 +1,205 @@
+[
+ {
+  "id": "01_1",
+  "speaker": "Narrador",
+  "voice": "es-MX-JorgeNeural",
+  "text": "La última noche de dos mil veintiséis, Nubis miró las luces de Guatemala desde el Observatorio y esperó el año nuevo.",
+  "inner": "<prosody rate=\"-6%\">La última noche de dos mil veintiséis, Nubis miró las luces de Guatemala desde el Observatorio y esperó el año nuevo.</prosody>"
+ },
+ {
+  "id": "01_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¿Será que mañana el Sol también estrenará algo?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Será que mañana el Sol también estrenará algo?</prosody>"
+ },
+ {
+  "id": "01_3",
+  "speaker": "Meteoróloga",
+  "voice": "es-MX-DaliaNeural",
+  "text": "¡Mañana temprano iremos al occidente a descubrirlo!",
+  "inner": "<prosody rate=\"-2%\">¡Mañana temprano iremos al occidente a descubrirlo!</prosody>"
+ },
+ {
+  "id": "02_1",
+  "speaker": "Meteoróloga",
+  "voice": "es-MX-DaliaNeural",
+  "text": "La Tierra gira sobre sí misma; por eso tenemos día y noche. Al mismo tiempo, da una vuelta alrededor del Sol en aproximadamente un año.",
+  "inner": "<prosody rate=\"-2%\">La Tierra gira sobre sí misma; por eso tenemos día y noche. Al mismo tiempo, da una vuelta alrededor del Sol en aproximadamente un año.</prosody>"
+ },
+ {
+  "id": "02_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Y ni siquiera hemos tenido que comprar boleto para este viaje!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Y ni siquiera hemos tenido que comprar boleto para este viaje!</prosody>"
+ },
+ {
+  "id": "02_3",
+  "speaker": "Meteoróloga",
+  "voice": "es-MX-DaliaNeural",
+  "text": "El calendario cambia esta noche, pero nuestro planeta sigue su camino con calma.",
+  "inner": "<prosody rate=\"-2%\">El calendario cambia esta noche, pero nuestro planeta sigue su camino con calma.</prosody>"
+ },
+ {
+  "id": "03_1",
+  "speaker": "Narrador",
+  "voice": "es-MX-JorgeNeural",
+  "text": "Al amanecer del primero de enero, Nubis llegó a las orillas del lago de Atitlán, sintiendo el aire fresco de la mañana.",
+  "inner": "<prosody rate=\"-6%\">Al amanecer del primero de enero, Nubis llegó a las orillas del lago de Atitlán, sintiendo el aire fresco de la mañana.</prosody>"
+ },
+ {
+  "id": "03_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Miren esa luz! Parece que Guatemala está estrenando colores.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Miren esa luz! Parece que Guatemala está estrenando colores.</prosody>"
+ },
+ {
+  "id": "04_1",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Buenos días! ¿Qué estás guardando en la tierra?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Buenos días! ¿Qué estás guardando en la tierra?</prosody>"
+ },
+ {
+  "id": "04_2",
+  "speaker": "Lucía",
+  "voice": "es-MX-MarinaNeural",
+  "text": "Es un frijol. Lo estoy sembrando para comenzar el año.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Es un frijol. Lo estoy sembrando para comenzar el año.</prosody>"
+ },
+ {
+  "id": "04_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¿Y mañana tendremos una planta enorme con vainas?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Y mañana tendremos una planta enorme con vainas?</prosody>"
+ },
+ {
+  "id": "04_4",
+  "speaker": "Lucía",
+  "voice": "es-MX-MarinaNeural",
+  "text": "¡Paciencia, Nubis! Primero debe despertar bajo la tierra.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¡Paciencia, Nubis! Primero debe despertar bajo la tierra.</prosody>"
+ },
+ {
+  "id": "05_1",
+  "speaker": "Lucía",
+  "voice": "es-MX-MarinaNeural",
+  "text": "Para germinar, la semilla necesita agua justa, buena temperatura y aire entre los granos de tierra.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Para germinar, la semilla necesita agua justa, buena temperatura y aire entre los granos de tierra.</prosody>"
+ },
+ {
+  "id": "05_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¿Entonces le echo toda el agua de la regadera?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¿Entonces le echo toda el agua de la regadera?</prosody>"
+ },
+ {
+  "id": "05_3",
+  "speaker": "Lucía",
+  "voice": "es-MX-MarinaNeural",
+  "text": "¡No, cuidado! Si la inundamos, el suelo se queda sin aire y la semilla no puede respirar.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">¡No, cuidado! Si la inundamos, el suelo se queda sin aire y la semilla no puede respirar.</prosody>"
+ },
+ {
+  "id": "05_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Vaya! Cuidar algo también significa saber cuándo parar y aprender a esperar.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Vaya! Cuidar algo también significa saber cuándo parar y aprender a esperar.</prosody>"
+ },
+ {
+  "id": "06_1",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "Y si no podemos ver debajo de la tierra, ¿cómo sabemos cuándo necesita agua?",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Y si no podemos ver debajo de la tierra, ¿cómo sabemos cuándo necesita agua?</prosody>"
+ },
+ {
+  "id": "06_2",
+  "speaker": "Meteoróloga",
+  "voice": "es-MX-DaliaNeural",
+  "text": "Observando la lluvia, la temperatura y qué tan húmedo está el suelo. El pronóstico del tiempo también ayuda a planificar el riego, sobre todo en meses secos.",
+  "inner": "<prosody rate=\"-2%\">Observando la lluvia, la temperatura y qué tan húmedo está el suelo. El pronóstico del tiempo también ayuda a planificar el riego, sobre todo en meses secos.</prosody>"
+ },
+ {
+  "id": "06_3",
+  "speaker": "Lucía",
+  "voice": "es-MX-MarinaNeural",
+  "text": "Así protegemos la planta y cuidamos cada gota de agua.",
+  "inner": "<prosody rate=\"-4%\" pitch=\"+8%\">Así protegemos la planta y cuidamos cada gota de agua.</prosody>"
+ },
+ {
+  "id": "06_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Eso es agrometeorología! La ciencia que acompaña al campo entendiendo el tiempo.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Eso es agrometeorología! La ciencia que acompaña al campo entendiendo el tiempo.</prosody>"
+ },
+ {
+  "id": "07_1",
+  "speaker": "Narrador",
+  "voice": "es-MX-JorgeNeural",
+  "text": "Mientras anotaba en su libreta, Nubis comprendió que no solo se siembran semillas en la tierra.",
+  "inner": "<prosody rate=\"-6%\">Mientras anotaba en su libreta, Nubis comprendió que no solo se siembran semillas en la tierra.</prosody>"
+ },
+ {
+  "id": "07_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "También podemos sembrar curiosidad, bondad y paciencia… ¡y regarlas un poquito cada día!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">También podemos sembrar curiosidad, bondad y paciencia… ¡y regarlas un poquito cada día!</prosody>"
+ },
+ {
+  "id": "08_1",
+  "speaker": "Narrador",
+  "voice": "es-MX-JorgeNeural",
+  "text": "Nubis miró el nuevo amanecer sobre el lago y sonrió.",
+  "inner": "<prosody rate=\"-6%\">Nubis miró el nuevo amanecer sobre el lago y sonrió.</prosody>"
+ },
+ {
+  "id": "08_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "No hace falta cambiar el mundo en un solo día. Basta con sembrar algo bueno hoy y cuidarlo con cariño.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">No hace falta cambiar el mundo en un solo día. Basta con sembrar algo bueno hoy y cuidarlo con cariño.</prosody>"
+ },
+ {
+  "id": "08_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Feliz dos mil veintisiete, Guatemala!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Feliz dos mil veintisiete, Guatemala!</prosody>"
+ },
+ {
+  "id": "09_1",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "Que nuestros sueños encuentren raíces.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Que nuestros sueños encuentren raíces.</prosody>"
+ },
+ {
+  "id": "09_2",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "Que este nuevo año nos encuentre con curiosidad para aprender, paciencia para crecer y generosidad para compartir.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Que este nuevo año nos encuentre con curiosidad para aprender, paciencia para crecer y generosidad para compartir.</prosody>"
+ },
+ {
+  "id": "09_3",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "¡Feliz dos mil veintisiete, Guatemala!",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">¡Feliz dos mil veintisiete, Guatemala!</prosody>"
+ },
+ {
+  "id": "09_4",
+  "speaker": "Nubis",
+  "voice": "es-GT-MartaNeural",
+  "text": "Con cariño, Nubis.",
+  "inner": "<prosody rate=\"+2%\" pitch=\"+18%\">Con cariño, Nubis.</prosody>"
+ }
+]

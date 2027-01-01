@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nubis y la semilla del primer amanecer</title>
+<meta name="description" content="Cuento de Año Nuevo 2027 de Nubis: el amanecer, una semilla de frijol y la paciencia de crecer.">
+<style>
+:root{--n:#0b1740;--n2:#14235c;--oro:#ffd36b;--cr:#fff7e6;--pap:#fff8e7;--tin:#1b2a55}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{grid-template-columns:minmax(0,1fr);background:radial-gradient(ellipse at top,#23397f,var(--n) 75%);color:var(--cr);font:16px/1.4 "Trebuchet MS","Segoe UI",system-ui,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px;height:100dvh;overflow:hidden;padding:8px 12px;padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+header,footer{display:flex;align-items:center;gap:10px}
+header strong{flex:1;min-width:0;color:var(--oro);letter-spacing:.04em;font-size:17px;line-height:1.2}
+.pre{font-size:12px;background:var(--oro);color:#2a1c00;border-radius:99px;padding:2px 10px;white-space:nowrap}
+a,button{color:inherit;font:inherit}
+.b{background:#22367e;border:1px solid #ffffff40;border-radius:22px;padding:6px 16px;cursor:pointer;text-decoration:none;min-height:42px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.b:hover{background:#2f48a0}.b.oro{background:var(--oro);color:#2a1c00;font-weight:700}.b[disabled]{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+/* página del cómic, como en «El viaje de Nubis» */
+article{--w:min(calc(100vw - 58px),calc((100dvh - 206px)*16/9));background:var(--pap);color:var(--tin);border-radius:8px 24px 24px 8px;box-shadow:0 14px 34px #0008,inset 7px 0 #e2dac4,0 5px #cabfa5;padding:8px 14px 12px 21px;min-height:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr);gap:6px 16px;transform-origin:left center}
+.cab{display:flex;align-items:center;gap:4px 20px;min-height:50px}
+.cab>div{flex:none}h1{font:bold clamp(18px,1.9vw,28px)/1.1 Georgia,serif}h1:focus{outline:none}
+#num{display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;color:#a3341f;text-transform:uppercase}
+#nar1{flex:1;font-style:italic;font-size:clamp(14px,1.2vw,18px);line-height:1.28;color:#41507c}
+#nar1 span,#dial p{border-radius:8px;transition:background .25s}#nar1 span.voz{background:#ffe9a8;color:var(--tin);box-shadow:0 0 0 4px #ffe9a8}
+.con-voz [data-l]{cursor:pointer}
+.stage{place-self:center;width:var(--w);aspect-ratio:16/9;position:relative;overflow:hidden;background:#07102e;border-radius:14px;box-shadow:inset 0 0 0 3px #1b2a55;container-type:inline-size;perspective:1100px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.capa{position:absolute;inset:0;width:100%;height:100%;will-change:transform;pointer-events:none}
+.capa>canvas,.capa>img{position:absolute;inset:0;width:100%;height:100%;display:block}.capa>img,#cohetes{transform:scale(1.085)}
+.capa.rel>img{filter:drop-shadow(-.35cqw .6cqw .5cqw rgba(4,8,30,.5))}
+.capa.ent{animation:fondo .8s ease-out both}@keyframes fondo{from{opacity:.25}}
+.pj{position:absolute;transform:translateX(-50%);transform-origin:50% 100%}
+.sube{height:100%;transform-origin:50% 100%;animation:popup .85s cubic-bezier(.25,1.35,.5,1) both}@keyframes popup{from{transform:rotateX(-75deg);opacity:0}}
+.pj img{height:100%;width:auto;display:block;filter:drop-shadow(.35cqw .6cqw .45cqw rgba(4,8,30,.45))}
+.pj::before{content:"";position:absolute;left:8%;right:8%;bottom:-1.5%;height:7%;border-radius:50%;background:rgba(5,8,30,.42);filter:blur(.25cqw)}
+.pj.aire::before{bottom:-14%;opacity:.7}.pj.obj::before{display:none}
+.nubis img{animation:r 3.6s ease-in-out infinite;transform-origin:50% 100%}
+.pj.aire img{animation:s 1.1s ease-in-out infinite}
+@keyframes r{50%{transform:scale(1.012,.985)}}@keyframes s{50%{transform:translateY(-4%)}}
+.capa>img.avion{inset:auto;left:46%;top:6%;width:8%;height:auto;animation:vuela 26s linear infinite}@keyframes vuela{from{transform:translate(-680%,110%)}to{transform:translate(760%,-70%)}}
+.farol{position:absolute;pointer-events:auto;width:7.6cqw;height:13cqw;transform:translateX(-50%);bottom:1.2cqw;text-decoration:none;display:flex;flex-direction:column;align-items:center;color:#fff}
+.farol svg{height:10cqw;overflow:visible;filter:drop-shadow(.3cqw .5cqw .4cqw rgba(4,8,30,.5))}.farol .luz{fill:#59607c;transition:fill .3s}.farol .hal{opacity:0;transition:opacity .3s}
+.farol:hover .luz,.farol.on .luz,.farol:focus-visible .luz{fill:#ffd65e}.farol:hover .hal,.farol.on .hal,.farol:focus-visible .hal{opacity:.55}
+.farol b{font-size:max(9px,1.5cqw);line-height:1.2;background:rgba(8,16,50,.85);border-radius:6px;padding:0 .4em}
+.vin{position:absolute;width:12.5cqw;aspect-ratio:1;border-radius:50%;border:.35cqw solid var(--oro);background-size:cover;transform:translate(-50%,-50%);box-shadow:0 .5cqw 1cqw #0006}
+/* globos */
+#globos svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bub{position:absolute;pointer-events:auto;transform:translateX(-50%);background:#fff;border:max(1.5px,.3cqw) solid #1d2742;border-radius:1.4em;padding:.4em .75em .5em;font:700 clamp(9px,1.72cqw,21px)/1.2 "Comic Neue","Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;color:#131a2c;text-align:center;box-shadow:0 .4cqw 0 #1d274240;animation:bub .5s cubic-bezier(.3,1.6,.5,1) both}
+.bub b{display:block;font-size:.7em;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.05em;color:#1c5fb8}
+.bub.Nubis,.cola.Nubis{background:#f1f8ff;fill:#f1f8ff}.bub.Meteoróloga b,#dial .Meteoróloga b{color:#a3341f}.bub.Observador b,#dial .Observador b{color:#a85008}.bub.Niña b,#dial .Niña b{color:#a52a70}
+.bub.voz{box-shadow:0 0 0 .5cqw #ffd23f,0 .4cqw 0 #1d274240;transform:translateX(-50%) scale(1.04);transition:transform .25s,box-shadow .25s}
+@keyframes bub{from{transform:translateX(-50%) scale(.3);opacity:0}}
+.cola{fill:#fff;stroke:#1d2742;stroke-linejoin:round;animation:ap .5s both}@keyframes ap{from{opacity:0}}
+/* texto grande para teléfono y cierre */
+#mas{min-height:0;overflow:auto;scrollbar-width:thin}
+/* ==== lector con panel de interacción a la derecha (estándar del lector de Nubis) ==== */
+[data-l] b{pointer-events:none}
+.bub.Lucía b,#dial .Lucía b{color:#a52a70}
+.ico{display:none}header .b{min-height:40px;padding:5px 14px}
+#voz{background:#22367e;color:#fff;border:1px solid #ffffff40;border-radius:22px;min-height:40px;padding:5px 10px;font:inherit}
+article{position:relative}.stage>.capa>canvas{width:100.3%;left:-.15%}
+article.panel{--w:min(calc((100vw - 74px)*.75),calc((100dvh - 196px)*16/9));grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
+article.panel.plegado{--w:min(calc(100vw - 58px),calc((100dvh - 196px)*16/9));grid-template-columns:minmax(0,1fr)}
+.cab{grid-column:1/-1}article.panel .cab{padding-right:170px}
+.stage{grid-area:2/1}
+#mas{display:none}#dial p{background:#fff;border:2px solid #1d2742;border-radius:16px;padding:8px 12px;margin:0 2px 8px;font-size:17px;line-height:1.32;transition:background .25s}#dial p.Nubis{background:#f1f8ff}#dial p.voz{background:#ffe9a8;border-color:#d99a00}#dial b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#1c5fb8}#dial .Meteoróloga b{color:#a3341f}
+#reto{grid-area:2/2;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;background:#fff;border:2px solid #1b2a55;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.35}
+article:not(.panel) #reto,article.plegado #reto,article:not(.panel) #plegar{display:none}
+#plegar{position:absolute;right:14px;top:12px;background:#2c7a83;color:#fff;min-height:38px;padding:4px 14px;font-size:14px}
+#reto h2{font:bold 18px/1.15 Georgia,serif;color:#a3341f}#reto p{margin:0}
+.fila{display:flex;flex-wrap:wrap;gap:7px}
+.op{flex:1 1 44%;background:#e9f1ff;color:#1b2a55;border:2px solid #9db7ea;border-radius:12px;min-height:44px;padding:6px 8px;cursor:pointer;text-align:left;font-size:14.5px;line-height:1.2}
+.op:hover{background:#d8e6ff}.op[aria-pressed=true]{background:#ffe9a8;border-color:#d99a00}.op[disabled]{opacity:.45;cursor:default}
+.op small{display:block;font-size:12.5px;color:#4a5a86}
+.dice{background:#eef8ea;border-left:5px solid #4f9a3c;border-radius:8px;padding:8px 10px;min-height:3em}
+#reto label{font-weight:700;font-size:14px}#reto input[type=range]{width:100%;height:32px;accent-color:#2c7a83}
+#reto details{background:#fff4d6;border-radius:10px;padding:7px 10px;font-size:14px}#reto summary{cursor:pointer;font-weight:700;min-height:28px}
+.pie{margin-top:auto!important;font-size:12.5px;color:#5b678c}
+.op,.dice,#reto h2,#reto p{flex-shrink:0}
+/* capas propias */
+.capa>svg.lam{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.085)}
+.pj.o::before{height:12%;bottom:-3%;left:4%;right:4%}.pj.o img{height:100%}
+.pj.nubis .sube{animation-delay:.12s}
+#luz{position:absolute;inset:-4%;pointer-events:none;transition:opacity .2s}
+.noche .pj img{filter:brightness(var(--br,1)) saturate(var(--sa,1)) drop-shadow(.35cqw .6cqw .45cqw rgba(4,8,30,.45))}
+.noche .rel>img{filter:brightness(var(--br,1)) saturate(var(--sa,1))}
+.cal{position:absolute;left:11%;bottom:5%;width:13.5%;aspect-ratio:.92;background:#fff;border:.35cqw solid #1d2742;border-radius:1cqw;overflow:hidden;text-align:center;color:#1d2742;box-shadow:.3cqw .6cqw .5cqw #04081e80;font-weight:700;display:flex;flex-direction:column}
+.cal b{background:#c8352b;color:#fff;font-size:2cqw;line-height:1.5}.cal i{font:bold 4.4cqw/1.15 Georgia,serif;flex:1}.cal small{font-size:1.75cqw;line-height:1.7}.cal svg{width:74%;margin:auto}
+.cal.gira{animation:gira .7s ease-in-out}@keyframes gira{50%{transform:rotateX(88deg)}}
+.mapa{animation:rota 7s linear infinite}@keyframes rota{from{transform:translateX(-136px)}to{transform:none}}
+.aro{position:absolute;border:.5cqw solid #ffd23f;border-radius:50%;box-shadow:0 0 1.6cqw #ffd23f,inset 0 0 1.2cqw #ffd23f90;opacity:0;transform:scale(1.5);transition:.35s}.aro.si{opacity:1;transform:none}
+.gota{position:absolute;width:.75cqw;height:1.1cqw;background:#57b8ff;border:.12cqw solid #14539a;border-radius:55% 55% 50% 50%/75% 75% 45% 45%;animation:cae .75s linear infinite}@keyframes cae{from{transform:translateY(-6cqw);opacity:1}to{transform:none;opacity:.2}}
+.grano{position:absolute;width:2.1cqw;height:1.35cqw;background:#f3ddb8;border:.22cqw solid #2b1608;border-radius:50% 50% 45% 45%;box-shadow:inset .5cqw .1cqw 0 -.2cqw #a0522d;animation:siembra .8s cubic-bezier(.5,0,.8,.5) both}@keyframes siembra{from{transform:translateY(-8cqw) rotate(-50deg)}}
+.riega{position:absolute;animation:incl .8s ease both;transform-origin:70% 60%}@keyframes incl{from{transform:rotate(18deg) translateY(-3cqw);opacity:0}to{transform:rotate(-20deg)}}
+.lupa{position:absolute;background:#fff8e7;border:.45cqw solid #1d2742;border-radius:1.6cqw;overflow:hidden;box-shadow:.3cqw .7cqw .7cqw #04081e80}.lupa svg{display:block;width:100%;height:100%}
+.lupa g.e{opacity:0;transition:opacity .5s}.lupa g.e.si{opacity:1}
+.cartel{position:absolute;transform:translateX(-50%);background:#ffe9a8;border:.35cqw solid #6b3d12;border-radius:.8cqw;padding:.1em .5em;font:700 2.5cqw/1.3 "Comic Neue","Comic Sans MS","Trebuchet MS",sans-serif;color:#4a2908;animation:bub .5s cubic-bezier(.3,1.6,.5,1) both;white-space:nowrap}
+.capa>img.crece{inset:auto;width:auto;position:absolute;transform-origin:50% 100%;animation:crece 1.1s cubic-bezier(.3,1.4,.5,1) both}@keyframes crece{from{transform:scale(.1)}}
+.suelta{position:absolute;left:24%;top:60%;font:700 2.1cqw/1.2 "Comic Neue","Comic Sans MS","Trebuchet MS",sans-serif;color:#1d4d16;background:#f4ffe6;border:.3cqw solid #3c7a2b;border-radius:2cqw;padding:.25em .8em;white-space:nowrap;animation:viento 9s ease-in forwards}@keyframes viento{0%{transform:scale(.2);opacity:0}8%{transform:none;opacity:1}85%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--g));opacity:0}}
+.pj.vol img{animation:s 2.8s ease-in-out infinite}.pj.vol::before{display:none}
+footer{justify-content:space-between}footer .b{min-width:112px}
+#pts{display:flex;gap:2px;flex-wrap:wrap;justify-content:center}#pts button{width:28px;height:28px;border:0;background:none;padding:8px;cursor:pointer}#pts button::before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:#5b70bf}#pts button[aria-current]::before{background:var(--oro)}
+/* dedicatoria */
+article.ded .rel>img{filter:none}
+article.ded{--w:min(calc(100vw - 24px),calc((100dvh - 142px)*16/9));background:none;color:var(--cr);box-shadow:none;padding:0;grid-template-columns:minmax(0,1fr)}
+article.ded .cab{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}article.ded .stage{grid-row:1/-1;box-shadow:0 14px 34px #0008}
+.llega{animation:llega 3s cubic-bezier(.2,.7,.25,1) both}.llega::before{display:none!important}.llega .sube{animation:planea 7s ease-in-out 3s infinite}.llega img{filter:drop-shadow(0 .4cqw .6cqw #6b4a7a55)}
+@keyframes llega{from{transform:translate(35%,40%) rotate(8deg);opacity:0}to{transform:translateX(-50%)}}@keyframes planea{25%{transform:translate(-1.2%,-3%) rotate(-1.2deg)}70%{transform:translate(1%,2.4%) rotate(1.4deg)}}
+#dedi,.ded #dial{font-family:"Palatino Linotype","Book Antiqua",Palatino,"URW Palladio L",Georgia,serif}
+#dedi{color:#3a2455;text-shadow:0 0 .8cqw #fff6ec,0 0 .3cqw #fff6ec}#dedi div.tx{position:absolute;left:5%;top:7.5%;width:51%}
+#dedi p{font-size:2.1cqw;line-height:1.4;margin-bottom:1.1cqw;text-wrap:pretty}#dedi .ti{font-size:3.9cqw;line-height:1.1;font-weight:700;color:#8a2f3c}#dedi .fe{font-size:2.7cqw;font-weight:700;color:#8a2f3c;margin-bottom:.4cqw}#dedi .es{font-style:italic}
+.bots{display:flex;flex-wrap:wrap;gap:8px}.bots .b{color:#fff;font-family:"Trebuchet MS","Segoe UI",sans-serif;text-shadow:none;min-height:42px;font-size:15px}.bots .b.oro{color:#2a1c00}
+#dedi .bots{position:absolute;left:5%;bottom:5%;pointer-events:auto;max-width:62%}
+.bots a.fino{align-self:center;color:inherit;font-size:14px;padding:10px 4px}
+#dedi p,.ded #dial p{opacity:0;transform:translateY(.5em);transition:opacity 1.5s ease,transform 1.5s ease}#dedi p.va,.ded #dial p.va{opacity:1;transform:none}
+/* teléfono acostado */
+@media(max-height:500px) and (min-aspect-ratio:11/10){body{gap:4px;padding-block:4px}article{--w:min(calc(100vw - 58px),calc((100dvh - 142px)*16/9));padding-block:4px 7px;gap:3px 8px}article.panel{--w:min(calc((100vw - 62px)*.68),calc((100dvh - 142px)*16/9));grid-template-columns:minmax(0,68fr) minmax(0,32fr)}article.panel.plegado{--w:min(calc(100vw - 58px),calc((100dvh - 142px)*16/9))}.cab{min-height:32px}article.panel .cab{padding-right:130px}#nar1{font-size:12.5px;line-height:1.15}h1{font-size:15px}#num{font-size:9.5px}.b,header .b,#voz{min-height:34px;padding:3px 12px;font-size:13.5px}header strong{font-size:14px}#plegar{min-height:30px;top:5px;font-size:12.5px;padding:2px 10px}
+#reto{padding:7px 8px;gap:5px;font-size:13px;line-height:1.25}#reto h2{font-size:15px}.op{min-height:38px;padding:4px 7px;font-size:13px}.op small{font-size:11.5px}.dice{padding:5px 8px}.pie{font-size:11.5px}article.ded{--w:min(calc(100vw - 24px),calc((100dvh - 96px)*16/9))}.bots .b{min-height:32px;font-size:12px;padding:2px 10px}#dedi .bots{bottom:3%;max-width:80%;gap:4px 6px}.bots a.fino{font-size:12px;padding:3px}}
+@media(max-width:900px){header strong{font-size:14.5px}.ico{display:inline}.lab{display:none}header .b{padding:5px 12px}}
+/* vertical: el panel es una hoja inferior plegable */
+@media(max-aspect-ratio:11/10){
+article,article.panel,article.panel.plegado{--w:min(100%,calc(46dvh*16/9));padding:8px 9px 9px 15px;display:flex;flex-direction:column;gap:7px}.cab,article.panel .cab{display:block;min-height:0;flex:none;padding:0}h1{display:inline;font-size:20px;margin-right:8px}#num{display:inline;white-space:nowrap}#nar1{font-size:16px;margin-top:3px}
+.stage{flex:none;align-self:center;place-self:auto;margin-inline:auto}.bub{font-size:clamp(9.5px,2.6cqw,20px)}
+#mas{display:block;flex:1;min-height:0;overflow:auto}#dial{display:block}
+#plegar{position:static;flex:none;order:3;width:100%;border-radius:14px 14px 6px 6px;font-size:16px;min-height:44px}#reto{order:4;flex:1.2;min-height:0}
+article.panel:not(.plegado) #mas{display:none}article.panel.plegado #reto{display:none}
+article.ded{--w:100%;padding:0}article.ded #mas{padding:10px 6px}.ded #dial p{background:none;border:0;padding:0 4px;margin:0 0 12px;font:18px/1.42 "Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;color:#fff3d6}.ded #dial p.voz{background:none}.ded #dial .ti{font-size:27px;line-height:1.12;color:#ffd9a0}.ded #dial .fe{font-size:21px;color:#ffd9a0;margin-bottom:4px}.ded #dial .es{font-style:italic}#dedi{display:none}}
+@media(max-width:640px){body{padding-inline:8px}footer .b{min-width:88px;padding:4px 12px}#pts{flex-wrap:nowrap;min-width:0;flex:0 1 auto}#pts button{width:16px;flex:0 1 16px;padding:7px 2px}}
+@media(max-width:560px){.con-voz header strong{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.con-voz header{justify-content:flex-end}.con-voz #voz{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><strong>Nubis y la semilla del primer amanecer</strong>
+<select id="voz" aria-label="Voces de la narración" hidden><option value="local">IA local</option><option value="azure">Azure</option></select>
+<button class="b oro" id="nar" type="button" aria-pressed="false" hidden>Narrar</button>
+<button class="b" id="pant" type="button" aria-label="Pantalla completa"><span class="ico" aria-hidden="true">⛶</span><span class="lab">Pantalla completa</span></button>
+<a class="b" href="../" aria-label="Más historias de Nubis"><span class="ico" aria-hidden="true">☰</span><span class="lab">Historias</span></a></header>
+<article id="hoja"><div class="cab"><div><h1 tabindex="-1"></h1><small id="num"></small></div><p id="nar1"></p></div>
+<div class="stage" id="esc" role="group"></div><section id="mas"><div id="dial"></div><div id="ext"></div></section>
+<button class="b" id="plegar" type="button" aria-controls="reto"></button><section id="reto" aria-label="Actividad"></section></article>
+<footer><button class="b" id="ant" type="button">Atrás</button><nav id="pts" aria-label="Escenas"></nav><button class="b oro" id="sig" type="button">Siguiente</button></footer>
+<script src="audio/voz.js"></script>
+<script>
+// Cada escena se arma por capas: fondo con mapa de profundidad (b_*_bg + b_*_d), recortes c:[archivo, profundidad, al frente], objetos, personajes y globos.
+// Personajes p:[archivo o lista por parte, x %, y de los pies %, alto %, clase] · o: objetos [archivo,x,y,alto,profundidad] · m: frases que se ven juntas · z: zonas que los globos evitan [x0,y0,x1,y1,peso]
+const N='Narrador',U='Nubis',C='Meteoróloga',G='Lucía';
+const E=[
+{t:'La última noche del año',b:'b_obs',c:[['arbustos_noche',.95]],z:[[9,60,27,97,3]],m:[[0,1,2]],a:'Es de noche en el Observatorio Nacional. Nubis, con su libreta, mira hacia arriba junto a la meteoróloga.',p:[['n_libreta',58,96,37.5,'nubis'],['m2',84,95.5,50]],
+d:[[N,'La última noche de 2026, Nubis miró las luces de Guatemala desde el Observatorio y esperó el año nuevo.'],[U,'¿Será que mañana el Sol también estrenará algo?'],[C,'¡Mañana temprano iremos al occidente a descubrirlo!']]},
+{t:'Una vuelta más',b:'b_sala2',z:[[34,3,98,56,2.2]],m:[[0,1],[2]],a:'En la sala, la meteoróloga señala una pantalla con la Tierra girando alrededor del Sol. Nubis hace una broma.',p:[['n_broma',21,97,37.5,'nubis'],[['m2','m3'],86,97,50]],
+d:[[C,'La Tierra gira sobre sí misma; por eso tenemos día y noche. Al mismo tiempo, da una vuelta alrededor del Sol en aproximadamente un año.'],[U,'¡Y ni siquiera hemos tenido que comprar boleto para este viaje!'],[C,'El calendario cambia esta noche, pero nuestro planeta sigue su camino con calma.']]},
+{t:'El primer amanecer',b:'b_lago',c:[['sanpedro',.36],['flores_lago',1.3,1]],z:[[14,30,34,72,1.5]],m:[[0,1]],a:'Amanece en el lago de Atitlán, con volcanes al fondo. Nubis abre los brazos de asombro.',p:[['n_asombro',57,93,46,'nubis']],
+d:[[N,'Al amanecer del 1 de enero, Nubis llegó a las orillas del lago de Atitlán, sintiendo el aire fresco de la mañana.'],[U,'¡Miren esa luz! Parece que Guatemala está estrenando colores.']]},
+{t:'Una pequeña semilla',b:'b_huerto',c:[['casa',.7],['flores_huerto',1.3,1]],z:[[41,70,57,98,3]],m:[[0,1],[2,3]],a:'En un huerto de San Juan La Laguna, Lucía, arrodillada, coloca un frijol en la tierra. Nubis mira con curiosidad.',o:[['o_hoyo',49.5,96.5,12.5,1.12,'monte']],p:[['g_siembra',37.5,93,37],['n_curioso',72,93,45,'nubis']],
+d:[[U,'¡Buenos días! ¿Qué estás guardando en la tierra?'],[G,'Es un frijol. Lo estoy sembrando para comenzar el año.'],[U,'¿Y mañana tendremos una planta enorme con vainas?'],[G,'¡Paciencia, Nubis! Primero debe despertar bajo la tierra.']]},
+{t:'El tiempo de crecer',b:'b_huerto',c:[['casa',.7],['flores_huerto',1.3,1]],z:[[34,46,67,99,6]],m:[[0,1],[2,3]],a:'Nubis abraza una regadera. Lucía explica lo que necesita la semilla. Al centro, un corte de la tierra muestra cómo germina el frijol.',p:[['n_regadera',19,95,44,'nubis'],[['g_explica','g_alto'],83,94.5,43]],
+d:[[G,'Para germinar, la semilla necesita agua justa, buena temperatura y aire entre los granos de tierra.'],[U,'¿Entonces le echo toda el agua de la regadera?'],[G,'¡No, cuidado! Si la inundamos, el suelo se queda sin aire y la semilla no puede respirar.'],[U,'¡Vaya! Cuidar algo también significa saber cuándo parar y aprender a esperar.']]},
+{t:'La ciencia al servicio del campo',b:'b_huerto',c:[['casa',.7],['flores_huerto',1.3,1]],z:[[33,58,45,92,1]],m:[[0,1],[2],[3]],a:'La meteoróloga explica en el huerto. Lucía toca la tierra para sentir la humedad y Nubis sostiene un pluviómetro vacío.',o:[['o_termometro',39,89,25,.93],['o_monte',47.5,97.5,10,1.12]],p:[['m3',83,95,52],['n_pluvio',19,95,39,'nubis'],['g_toca',58,96.5,31]],
+d:[[U,'Y si no podemos ver debajo de la tierra, ¿cómo sabemos cuándo necesita agua?'],[C,'Observando la lluvia, la temperatura y qué tan húmedo está el suelo. El pronóstico del tiempo también ayuda a planificar el riego, sobre todo en meses secos.'],[G,'Así protegemos la planta y cuidamos cada gota de agua.'],[U,'¡Eso es agrometeorología! La ciencia que acompaña al campo entendiendo el tiempo.']]},
+{t:'Mi semilla para 2027',b:'b_huerto',c:[['casa',.7],['flores_huerto',1.3,1]],z:[[48,50,73,99,4]],m:[[0,1]],a:'Nubis, en el suelo, anota en su libreta junto a un semillero. Lucía sonríe a un lado.',o:[['o_semillero',60,95,24,1.05]],p:[['n_anota',32,95,42,'nubis'],['g_alto',84,93,42]],
+d:[[N,'Mientras anotaba en su libreta, Nubis comprendió que no solo se siembran semillas en la tierra.'],[U,'También podemos sembrar curiosidad, bondad y paciencia… ¡y regarlas un poquito cada día!']]},
+{t:'Un año para crecer',b:'b_pano',c:[['sanpedro2',.42],['orilla',.85]],m:[[0,1],[2]],a:'Nubis vuela con su bufanda al viento sobre el lago de Atitlán, sus volcanes y las comunidades de la orilla.',p:[['n_vuela',56,64,48,'nubis vol']],
+d:[[N,'Nubis miró el nuevo amanecer sobre el lago y sonrió.'],[U,'No hace falta cambiar el mundo en un solo día. Basta con sembrar algo bueno hoy y cuidarlo con cariño.'],[U,'¡Feliz 2027, Guatemala!']]},
+{t:'Que nuestros sueños encuentren raíces',ded:1,b:'b_ded',c:[['montes',.16],['brote',.95]],m:[[0,1,2,3]],a:'Ilustración en acuarela: amanece en el lago de Atitlán, un brote verde crece en primer plano y Nubis vuela sonriendo.',p:[['n_acuarela',78,57,46,'llega']],
+d:[[U,'Que nuestros sueños encuentren raíces.'],[U,'Que este nuevo año nos encuentre con curiosidad para aprender, paciencia para crecer y generosidad para compartir.'],[U,'¡Feliz 2027, Guatemala!'],[U,'Con cariño, Nubis.']]}
+];
+const $=s=>document.getElementById(s);let i=0,mo=0;
+const SIL={"n_libreta":[0.757,"03c00ff03ffc3ffc7ffeffffffffffff7ffe3ffe7ffefffe7ffe3ffc1ffc0ff8"],"n_broma":[0.815,"03c00fe03ff83ff87ffcfffefffefffc7ffe7ffffffe7ff03ff81ff81ff01ee0"],"n_asombro":[0.856,"01e007f01ff81ffc3ffc7ffe7ffeffffffff3ffe1ff81ff81ff80ff807e00780"],"n_curioso":[0.675,"07c00ff03ffc7ffc7ffefffffffffffe7ffc1ffc1ffe0ffe07ff07ff07f807f8"],"n_regadera":[0.684,"07c00ff03ffc7ffc7ffefffffffffffe3ff87ffc7ffc3ffe1ffe1ffe1ffc1e78"],"n_pluvio":[0.779,"07800fe03ff07ff87ffcfffcfffefffe7fee7ffe7fff3fff3ff01ff03fe03de0"],"n_anota":[0.666,"03c00ff03ffc7ffe7ffeffffffffffff3ffc3ffc7ffe3ffe3ffe3fff3ff81de0"],"n_vuela":[0.975,"07000f803fe03fe07fe07ff07ff07ff7ffffffff7ff10ff807fc03fc00f00030"],"n_feliz":[0.726,"07800fe03ff87ff87ffcfffefffeffff3fff1ffc3ff83ff01ff01ff81ff01fe0"],"n_acuarela":[1.161,"07000f003fc03fc07fc07fe07fe17fefffffffff7ff01ff00ff007f001e00060"],"g_siembra":[0.673,"03e00ff81ffc1ffc1ff81ff83ff03fe03ff03fff3f873fc27fe07ff0fff0ffe0"],"g_explica":[0.539,"01fc03fe03ff03ff23fefbfe7fff07ff03fe03fc07fe07fe07fe07fe03dc07de"],"g_alto":[0.483,"03f80ffe0ffe6ffefffc7ffc7ffe07fe07fe07ff0fff0ffe0ffe0ffe07bc0fbe"],"g_toca":[0.682,"1f807fc07fe0ffe0ffe07fe03ff81ffe1ffe3fff3fff3fff7ffe77fcf3fc63fc"],"o_hoyo":[1.679,"03c007e00ff01ff81ff83ffc7ffe7ffe7ffeffffffffffffffff7ffe1ff803b0"],"o_brote":[1.166,"0e700ff80ff007f003c003c00ff01ff83ffc7ffe7ffeffffffffffff7ffe0ff0"],"o_regadera":[1.311,"00e001f00318331873f8f7fef7fffffb7ffb1ffb0ffe0ffe07fc07fc07fc03f8"],"o_termometro":[0.342,"7ffeffffffffffffffffffffffffffffffffffff7ffe07e007e007e007e003c0"],"o_semillero":[1.268,"03e003e003e001807ffc7ffe7ffe7ffe7ffefffeffffffffffffffffffff7ffe"],"o_pluviometro":[0.357,"7ffeffffffffffffffffffffffffffffffffffffffff1ff807e007e007e003c0"],"o_monte":[1.679,"03c007e00ff01ff81ff83ffc7ffe7ffe7ffeffffffffffffffff7ffe1ff803b0"],"m2":[0.533,"00f803fc07fe0fff0fffe7ff7ffe1ffe03fe03f803fc07fc03fc03f803bc07bc"],"m3":[0.674,"03c007e00ff81ff81ff80ff00ff07ffef7ef07e007e007e007e007e007e00ff0"]};
+const BOCA={"n_libreta":[0.55,0.42],"n_broma":[0.51,0.46],"n_asombro":[0.47,0.46],"n_curioso":[0.47,0.45],"n_regadera":[0.58,0.43],"n_pluvio":[0.49,0.435],"n_anota":[0.5,0.44],"n_vuela":[0.33,0.48],"n_feliz":[0.47,0.455],"n_acuarela":[0.3,0.52],"g_siembra":[0.59,0.39],"g_explica":[0.58,0.27],"g_alto":[0.48,0.26],"g_toca":[0.31,0.4],"m2":[0.55,0.28],"m3":[0.51,0.28]};
+
+const url=f=>f,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,vert=matchMedia('(max-aspect-ratio:11/10)');
+const fig=p=>Array.isArray(p[0])?p[0][Math.min(mo,p[0].length-1)]:p[0];
+// Fondo 3D: cada píxel se desplaza según su mapa de profundidad (WebGL), igual que en «El viaje de Nubis»
+const FZ=.046,FY=.022,ESC=1.085;
+const DG=(()=>{const c=document.createElement('canvas'),g=c.getContext('webgl',{premultipliedAlpha:false});if(!g)return null;
+const sh=(t,q)=>{const o=g.createShader(t);g.shaderSource(o,q);g.compileShader(o);return o},p=g.createProgram();
+g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0,1);}'));
+g.attachShader(p,sh(g.FRAGMENT_SHADER,'precision mediump float;varying vec2 v;uniform sampler2D im,dp;uniform vec2 o;void main(){vec2 u=(v-.5)/1.085+.5;float d=texture2D(dp,u).r;vec2 w=u+o*(d-.45);d=texture2D(dp,w).r;w=u+o*(d-.45);gl_FragColor=texture2D(im,clamp(w,.001,.999));}'));
+g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);
+const al=g.getAttribLocation(p,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);
+const tx=[g.createTexture(),g.createTexture()],uo=g.getUniformLocation(p,'o');g.uniform1i(g.getUniformLocation(p,'im'),0);g.uniform1i(g.getUniformLocation(p,'dp'),1);let ok=false,n=0,cual='';
+const up=(k,m)=>{g.activeTexture(g.TEXTURE0+k);g.bindTexture(g.TEXTURE_2D,tx[k]);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,m);[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T].forEach(q=>g.texParameteri(g.TEXTURE_2D,q,g.CLAMP_TO_EDGE));g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR)};
+const ld=u=>new Promise((r,j)=>{const m=new Image();m.onload=()=>r(m);m.onerror=j;m.src=u});
+const pon=()=>{const f=$('fondo');if(f)f.replaceChildren(c)};
+return{async set(f){const t=++n;if(cual===f&&ok){pon();return}ok=false;try{const[a,b]=await Promise.all([ld(url(`img/${f}_bg.jpg`)),ld(url(`img/${f}_d.jpg`))]);if(t!==n)return;up(0,a);up(1,b);ok=true;cual=f;pon()}catch(e){}},
+draw(x,y){if(!ok||!c.isConnected)return;const W=Math.min(1600,Math.round(c.clientWidth*Math.min(devicePixelRatio||1,2))),H=Math.round(W*9/16);if(!W)return;if(c.width!==W){c.width=W;c.height=H}g.viewport(0,0,W,H);g.uniform2f(uo,x,y);g.drawArrays(g.TRIANGLE_STRIP,0,4)}}})();
+// movimiento: ratón, dedo o inclinación del teléfono; en reposo se mece solo
+let gx=0,gy=0,mx=0,my=0,uso=0,ox=0,oy=0,og=0,bas=null;const lim=v=>Math.max(-1,Math.min(1,v));
+function mueve(){const W=$('esc').clientWidth;$('esc').querySelectorAll('.capa[data-p]').forEach(e=>{const k=+e.dataset.p-.45;e.style.transform=`translate(${(-mx*FZ*k*W).toFixed(2)}px,${(-my*FY*k*W*9/16).toFixed(2)}px)`});if(DG)DG.draw(mx*FZ,my*FY)}
+// con «reducir movimiento» no se mece solo, pero sí responde al ratón, al dedo y a la inclinación
+(function pulso(t){const g=og&&t-og<600,k=quieto?0:g?.3:1;if(!uso||t-uso>1800){gx=lim(Math.sin(t/2100)*.75*k+(g?ox:0));gy=lim(Math.sin(t/3300)*.35*k+(g?oy:0))}mx+=(gx-mx)*.085;my+=(gy-my)*.085;mueve();requestAnimationFrame(pulso)})(0);
+const hondo=y=>.95+(y-80)*.0175;
+// globos: cada uno busca el lugar libre más cercano a la boca de quien habla
+function globos(){const e=E[i],g=$('globos');if(!g||e.ded)return;const L=e.m[mo].filter(k=>e.d[k][0]!==N);
+g.innerHTML='<svg aria-hidden="true"></svg>'+L.map((k,q)=>`<div class="bub ${e.d[k][0]}" data-l="${k+1}" style="animation-delay:${(.15+q*.35)}s"><b>${e.d[k][0]}</b>${e.d[k][1]}</div>`).join('');acomoda()}
+function acomoda(){const e=E[i],g=$('globos'),W=$('esc').clientWidth,H=W*9/16;if(!g||!W||e.ded)return;
+const A=new Uint8Array(100*100);e.p.forEach(p=>{const f=fig(p),[,x,y,h]=p;const[r,b]=SIL[f],w=h*r*9/16;for(let v=0;v<16;v++){const q=parseInt(b.substr(v*4,4),16);for(let u=0;u<16;u++)if(q>>(15-u)&1){const cab=v<8?2:1;for(let Y=Math.floor(y-h+v*h/16);Y<y-h+(v+1)*h/16;Y++)for(let X=Math.floor(x-w/2+u*w/16);X<x-w/2+(u+1)*w/16;X++)if(X>=0&&X<100&&Y>=0&&Y<100)A[Y*100+X]=Math.max(A[Y*100+X],cab)}}});
+const pos=[],L2=g.querySelectorAll('.bub').length;let h='';g.querySelectorAll('.bub').forEach((el,n)=>{const w=e.d[el.dataset.l-1][0],[f,px,py,ph]=quien(e,w),[r]=SIL[f],pw=ph*r*9/16,[bx,by]=BOCA[f],qx=px-pw/2+bx*pw,qy=py-ph+by*ph;
+let best=null;for(const a of [20,24,28,33,38,44,50]){el.style.width=a+'%';el.style.left='50%';el.style.top='0';const c=el.offsetHeight/H*100;if(c>66)continue;
+for(let y=2;y+c<97;y+=2)for(let x=a/2+2.6;x+a/2<97.4;x+=2){const x0=x-a/2,x1=x+a/2,y1=y+c;let s=0;
+for(let Y=Math.floor(y);Y<y1;Y+=2)for(let X=Math.floor(x0);X<x1;X+=2)s+=A[Y*100+X]*(A[Y*100+X]>1?9:4);
+for(const[za,zb,zc,zd,zk]of e.z||[]){s+=Math.max(0,Math.min(x1,zc)-Math.max(x0,za))*Math.max(0,Math.min(y1,zd)-Math.max(y,zb))*zk}
+for(const o of pos){s+=Math.max(0,Math.min(x1+1.5,o[2])-Math.max(x0-1.5,o[0]))*Math.max(0,Math.min(y1+3,o[3])-Math.max(y-3,o[1]))*9;const der=x0>o[2]-6;s+=Math.max(0,o[1]+(der?0:9)-y)*(der?1.5:7)}
+const dx=Math.max(x0+4-qx,0,qx-x1+4),dy=Math.max(y-qy,0,qy-y1),di=Math.hypot(dx*1.0,dy*.6);s+=Math.max(0,di-7)*3+(y>qy?60:0)+a*c*.012+(L2>1&&!n?y*.45:0)+Math.abs(x-qx)*.25+Math.max(0,c*.5625-a*.62)*5;
+if(!best||s<best.s)best={s,a,x,y,x0,x1,y1}}}
+if(!best)return;el.style.width=best.a+'%';el.style.left=best.x+'%';el.style.top=best.y+'%';pos.push([best.x0,best.y,best.x1,best.y1]);
+// la cola llega al contorno de la cabeza, sin cruzar la cara
+const X=qx/100*W,Y=qy/100*H,cx=Math.max(best.x0+best.a*.22,Math.min(best.x1-best.a*.22,qx))/100*W,cy=(best.y+best.y1)/200*H,an=Math.atan2(Y-cy,X-cx),D=Math.hypot(X-cx,Y-cy);let fin=D;
+for(let t=(best.y1-best.y)/200*H;t<D;t+=2){const u=Math.floor((cx+Math.cos(an)*t)/W*100),v=Math.floor((cy+Math.sin(an)*t)/H*100);if(A[v*100+u]){fin=t+W*.004;break}}
+const ex=cx+Math.cos(an)*fin,ey=cy+Math.sin(an)*fin,gr=W*.013,nx=-Math.sin(an)*gr,ny=Math.cos(an)*gr;
+h+=`<path class="cola ${w}" stroke-width="${Math.max(1.5,W*.003)}" style="animation-delay:${el.style.animationDelay}" d="M${cx+nx} ${cy+ny}Q${(cx+ex)/2+nx*.4} ${(cy+ey)/2+ny*.4} ${ex} ${ey}Q${(cx+ex)/2-nx*.2} ${(cy+ey)/2-ny*.2} ${cx-nx} ${cy-ny}Z"/>`});
+const v=g.querySelector('svg');v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.innerHTML=h}
+function quien(e,w){const p=e.p.find(q=>(w===U?/^n_/:w===C?/^m/:/^g_/).test(fig(q)));return[fig(p),...p.slice(1)]}
+function textos(){const e=E[i],tope=Math.max(...e.m[mo]);
+$('nar1').innerHTML=e.d.map(([w,t],k)=>w===N&&k<=tope?`<span data-l="${k+1}">${t}</span>`:'').join('');
+$('dial').innerHTML=e.ded?lineas(e):e.m[mo].filter(k=>e.d[k][0]!==N).map(k=>`<p class="${e.d[k][0]}" data-l="${k+1}"><b>${e.d[k][0]}</b>${e.d[k][1]}</p>`).join('');$('mas').scrollTop=0;
+$('ant').disabled=!i&&!mo;$('sig').disabled=i===E.length-1&&mo===e.m.length-1}
+const CL=['ti','','fe','es'],lineas=e=>e.d.map(([,t],k)=>`<p class="${CL[k]}" data-l="${k+1}">${t}</p>`).join('');
+let rel=[];function asoma(k){document.querySelectorAll('#dedi p,.ded #dial p').forEach(p=>{if(+p.dataset.l<=k)p.classList.add('va')})}
+function paso(m){mo=m;E[i].p.forEach((p,k)=>{if(Array.isArray(p[0])){const g=$('esc').querySelector(`[data-pj="${k}"] img`);g.src=`img/${fig(p)}.webp`}});textos();globos()}
+const BOTS=`<button class="b oro" type="button" data-otra>Leer otra vez</button><button class="b" type="button" data-comp>Compartir</button><a class="b" href="../">Ver más historias de Nubis</a><a class="fino" href="https://pandameteo-gt.github.io/nubis-adviento/">Recordar el Calendario de Adviento 2026</a>`;
+function ver(n,foco,auto,ult){const sigue=!auto&&sona&&!uno;if(!auto&&sona)parar();i=Math.max(0,Math.min(E.length-1,n));const e=E[i];mo=ult?e.m.length-1:0;
+$('esc').setAttribute('aria-label',e.a);$('esc').className='stage';$('esc').style.cssText='';const cs=e.c||[],rc=([f,z])=>`<div class="capa ent rel" data-p="${z}"><img alt="" src="img/l_${f}.webp" draggable="false"></div>`;
+$('esc').innerHTML=`<div class="capa ent" id="fondo"><img alt="" src="img/${e.b}_bg.jpg"></div>`+cs.filter(c=>!c[2]).map(rc).join('')+`<div class="capa" id="fx0" data-p=".45"></div>`
++(e.o||[]).filter(o=>o[2]<92).map(obj).join('')+e.p.map((p,k)=>`<div class="capa" data-pj="${k}" data-p="${e.ded?1.4:/vol/.test(p[4])?1.25:hondo(p[2]).toFixed(2)}"><div class="pj ${p[4]||''}" style="left:${p[1]}%;bottom:${100-p[2]}%;height:${p[3]}%"><div class="sube" style="animation-delay:${.12+k*.12}s"><img alt="" src="img/${fig(p)}.webp" draggable="false"></div></div></div>`).join('')
++(e.o||[]).filter(o=>o[2]>=92).map(obj).join('')+`<div class="capa" id="fx1" data-p="1.12"></div>`+cs.filter(c=>c[2]).map(rc).join('')
++(e.ded?`<div class="capa" id="dedi" data-p=".7"><div class="tx">${lineas(e)}</div><div class="bots">${BOTS}</div></div>`:'<div class="capa" id="globos" data-p="1.05"></div>');
+if(DG)DG.set(e.b);const h=$('hoja');h.classList.toggle('ded',!!e.ded);h.classList.toggle('panel',!e.ded);pliega();rel.forEach(clearTimeout);rel=[];
+document.querySelector('h1').textContent=e.t;$('num').textContent=e.ded?'Dedicatoria':`Escena ${i+1} de ${E.length-1}`;$('ext').innerHTML=e.ded?`<div class="bots">${BOTS}</div>`:'';
+textos();const r=R[i];$('reto').innerHTML=r?`<h2>${r.t}</h2>${r.h}`:'';$('reto').scrollTop=0;if(r&&r.on)r.on();globos();
+if(e.ded){if(quieto)asoma(9);else if(!sigue&&!auto)[.9,2.6,5.6,7].forEach((t,k)=>rel.push(setTimeout(()=>asoma(k+1),t*1000)))}
+if(!quieto)h.animate(e.ded?[{opacity:0},{opacity:1}]:[{transform:'perspective(1600px) rotateY(-12deg)',opacity:.5},{transform:'none',opacity:1}],{duration:e.ded?1500:480,easing:'ease-out'});
+[...$('pts').children].forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+history.replaceState(null,'','#'+(i+1));if(foco)document.querySelector('h1').focus({preventScroll:true});if(sigue)escena();
+const q=E[i+1];if(q)[q.b+'_bg.jpg',q.b+'_d.jpg',...(q.c||[]).map(c=>`l_${c[0]}.webp`),...q.p.flatMap(p=>[p[0]].flat().map(f=>f+'.webp'))].forEach(f=>new Image().src='img/'+f)}
+const obj=([f,x,y,h,z,id])=>`<div class="capa" data-p="${z}"><div class="pj o"${id?` id="${id}"`:''} style="left:${x}%;bottom:${100-y}%;height:${h}%"><div class="sube"><img alt="" src="img/${f}.webp" draggable="false"></div></div></div>`;
+function avanza(d){const e=E[i],m=mo+d;if(m>=0&&m<e.m.length){const v=sona&&!uno;if(sona)parar();paso(m);if(v)decir(e.m[m][0]+1)}else if(d>0&&i<E.length-1)ver(i+1,1);else if(d<0&&i)ver(i-1,1,0,1)}
+// ---- panel de interacción: a la derecha; en vertical, hoja inferior ----
+let abierto={h:true,v:false};try{const g=localStorage.getItem('nubis-panel');if(g==='0')abierto.h=false}catch(e){}
+function pliega(){const a=vert.matches?abierto.v:abierto.h;$('hoja').classList.toggle('plegado',!a);$('plegar').textContent=vert.matches?(a?'Volver a los diálogos':'Abrir actividad'):(a?'Ocultar actividad':'Ver actividad');$('plegar').setAttribute('aria-expanded',a)}
+$('plegar').onclick=()=>{const k=vert.matches?'v':'h';abierto[k]=!abierto[k];if(k==='h')try{localStorage.setItem('nubis-panel',abierto.h?1:0)}catch(e){}pliega()};vert.addEventListener('change',pliega);
+const ops=(a,c)=>`<div class="fila">${a.map((x,k)=>`<button type="button" class="op" data-k="${k}" aria-pressed="false">${x}</button>`).join('')}</div><p class="dice" id="dice" aria-live="polite">${c}</p>`;
+const oye=f=>$('reto').querySelectorAll('.op').forEach(b=>b.onclick=()=>f(+b.dataset.k,b));
+const unica=b=>$('reto').querySelectorAll('.op').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const PIE='<p class="pie">Es opcional: puedes seguir con «Siguiente» cuando quieras.</p>';
+const TIERRA='<circle r="40" fill="#2f86d6"/><g clip-path="url(#gl)"><g class="mapa" fill="#58a845"><path id="cont" d="M-40-26c14-8 30-6 32 4s-10 10-8 18 14 8 12 20-12 20-16 12 0-18-8-26-20-20-12-28zM20-20c14-6 30-2 28 8s-14 4-14 14 8 14 0 20-14-6-14-16-14-20 0-26z"/><use href="#cont" x="136"/></g></g>';
+const R=[
+{t:'¿Qué cambia a medianoche?',h:'<p>Toca cada uno y mira la tarjeta junto al jardín.</p>'+ops(['Calendario','Sol','Tierra'],'¿Cuál de los tres estrena algo a las doce?')+PIE,
+on(){$('fx1').innerHTML='<div class="cal" id="cal"></div>';const c=$('cal'),pon=(n)=>c.innerHTML=n;pon('<b>DIC</b><i>31</i><small>2026</small>');
+oye((k,b)=>{unica(b);c.classList.remove('gira');void c.offsetWidth;c.classList.add('gira');setTimeout(()=>pon(['<b>ENE</b><i>1</i><small>2027</small>','<svg viewBox="-60 -60 120 120" aria-hidden="true"><g stroke="#e79a00" stroke-width="7" stroke-linecap="round">'+[...Array(8)].map((_,q)=>`<path d="M0-44V-56" transform="rotate(${q*45})"/>`).join('')+'</g><circle r="33" fill="#ffd23f" stroke="#1d2742" stroke-width="4"/></svg><small>igual</small>','<svg viewBox="-50 -50 100 100" aria-hidden="true"><clipPath id="gl"><circle r="40"/></clipPath>'+TIERRA+'<circle r="40" fill="none" stroke="#1d2742" stroke-width="4"/></svg><small>sigue</small>'][k]),quieto?0:330);
+$('dice').textContent=['El calendario sí cambia: es un acuerdo entre las personas para contar los días.','El Sol sigue brillando igual. No se entera del cambio de año.','La Tierra sigue girando y viajando, sin saltos ni pausas.'][k]})}},
+{t:'El viaje de la Tierra',h:'<label for="mes">Mueve la Tierra en su camino</label><input type="range" id="mes" min="0" max="12" step="0.1" value="0"><p class="dice" id="dice" aria-live="polite"></p><p><b>Rotación:</b> el giro sobre sí misma. Dura un día.</p><p><b>Traslación:</b> la vuelta alrededor del Sol. Dura cerca de un año.</p><p class="pie">El dibujo no está a escala: los tamaños, las distancias y la velocidad de los movimientos son solo ilustrativos.</p>',
+on(){const cx=1047,cy=262,rx=360,ry=148;$('fx0').innerHTML=`<svg class="lam" viewBox="0 0 1600 900" aria-hidden="true"><defs><clipPath id="gl"><circle r="40"/></clipPath><radialGradient id="so"><stop offset="0" stop-color="#fff6b8"/><stop offset=".45" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff9d2e"/></radialGradient><marker id="fl" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#ffd36b"/></marker><marker id="fr" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10z" fill="#8fe3ff"/></marker></defs>
+<g fill="#fff" opacity=".75">${[[600,90],[690,420],[760,70],[880,440],[930,85],[1200,70],[1290,440],[1400,95],[1500,400],[1490,150],[620,250],[1130,455]].map(([x,y],k)=>`<circle cx="${x}" cy="${y}" r="${1.6+k%3}"/>`).join('')}</g>
+<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#7f93d8" stroke-width="3" stroke-dasharray="4 11" stroke-linecap="round"/>
+<path d="M${cx+rx*.5} ${cy+ry*.866}A${rx} ${ry} 0 0 0 ${cx+rx*.87} ${cy+ry*.5}" transform="translate(16 16)" fill="none" stroke="#ffd36b" stroke-width="5" marker-end="url(#fl)"/>
+<circle cx="${cx}" cy="${cy}" r="88" fill="#ffb52e" opacity=".2"/><circle cx="${cx}" cy="${cy}" r="62" fill="url(#so)" stroke="#2b1608" stroke-width="4"/>
+<g fill="#fff" font-family="Trebuchet MS,sans-serif" font-weight="700" font-size="27"><text x="${cx}" y="${cy+100}" text-anchor="middle">Sol</text></g>
+<g id="tie"><path d="M0-58V58" stroke="#fff" stroke-width="3" stroke-dasharray="5 5" transform="rotate(23)"/><g transform="rotate(23)">${TIERRA}</g><path id="som" d="M0-40A40 40 0 0 1 0 40A12 40 0 0 0 0-40z" fill="#030a26" opacity=".62"/><circle r="40" fill="none" stroke="#2b1608" stroke-width="4"/><path d="M-36 44Q0 66 36 44" fill="none" stroke="#8fe3ff" stroke-width="5" marker-end="url(#fr)" transform="rotate(23)"/><text id="tte" y="-58" text-anchor="middle" fill="#fff" font-family="Trebuchet MS,sans-serif" font-weight="700" font-size="27" stroke="#04102e" stroke-width="7" paint-order="stroke">Tierra</text></g></svg>`;
+const ME=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],s=$('mes');let toca=0;
+const pinta=()=>{const v=+s.value,a=Math.PI*(1-v/6),X=cx+rx*Math.cos(a),Y=cy+ry*Math.sin(a);$('tie').setAttribute('transform',`translate(${X.toFixed(1)} ${Y.toFixed(1)})`);$('som').setAttribute('transform',`rotate(${(Math.atan2(Y-cy,X-cx)*180/Math.PI).toFixed(1)})`);s.setAttribute('aria-valuetext',v>=12?'una vuelta completa':ME[Math.floor(v)]);if(toca||quieto||!$('dice').textContent)$('dice').textContent=v>=12?'¡Vuelta completa! Pasó cerca de un año y la Tierra giró sobre sí misma unas 365 veces.':`Vamos por ${ME[Math.floor(v)]}. Mientras avanza, la Tierra sigue girando: día, noche, día, noche…`};
+s.oninput=()=>{toca=1;pinta()};pinta();if(!quieto){let t=performance.now();const an=n=>{if(toca||!s.isConnected)return;s.value=((n-t)/3500)%12;pinta();requestAnimationFrame(an)};requestAnimationFrame(an)}}},
+{t:'Haz que amanezca',h:'<label for="alba">De la madrugada a la mañana</label><input type="range" id="alba" min="0" max="100" value="62"><p class="dice" id="dice" aria-live="polite">Mueve el control y mira cómo cambian los colores del cielo y del lago.</p><p>El Sol no sube: es la Tierra la que gira, y este lado de Guatemala va quedando de frente a su luz.</p><p class="pie">Recreación del amanecer. No es un pronóstico ni una observación de ese día.</p>',
+on(){$('esc').classList.add('noche');$('fx0').innerHTML='<div id="luz"></div>';const s=$('alba'),f=(q)=>{const v=+s.value,l=$('luz');if(v<60){const o=1-v/60;l.style.background='linear-gradient(#050b2e,#1a2a66 45%,#0a1440)';l.style.opacity=(o*.86).toFixed(2);$('esc').style.setProperty('--br',(1-o*.5).toFixed(2));$('esc').style.setProperty('--sa',(1-o*.35).toFixed(2))}else{const o=(v-60)/40;l.style.background='linear-gradient(#8fd0ff,#ffeab0 48%,#fff3c4 60%,#ffffff00 80%)';l.style.opacity=(o*.5).toFixed(2);$('esc').style.setProperty('--br',(1+o*.06).toFixed(2));$('esc').style.setProperty('--sa',1)}
+if(q){const k=v<20?0:v<55?1:v<80?2:3;$('dice').textContent=['Todavía es de noche: este lado de la Tierra mira hacia el otro lado del Sol.','Alba: el Sol aún no se asoma, pero el aire ya reparte un poco de su luz.','¡Asoma el Sol! Su luz cruza mucho aire y nos llegan más los tonos rojos y naranjas.','Ya es de mañana: la luz se ve más blanca y el cielo, más celeste.'][k]}};s.oninput=()=>f(1);f()}},
+{t:'Siembra un frijol',h:'<p>Sigue los pasos, uno por uno.</p>'+ops(['1. Poner el frijol','2. Cubrirlo','3. Regar poquito'],'El hoyito ya está listo.')+PIE,
+on(){const bs=$('reto').querySelectorAll('.op'),m=$('monte').querySelector('img');let n=0;const act=()=>bs.forEach((b,k)=>b.disabled=k!==n);act();
+oye((k,b)=>{if(k!==n)return;b.setAttribute('aria-pressed',true);n++;act();if(k===0)$('fx1').innerHTML='<i class="grano" style="left:48.5%;top:84.6%"></i>';if(k===1){m.src='img/o_monte.webp';$('fx1').innerHTML=''}
+if(k===2){$('fx1').innerHTML='<div class="riega" style="left:50.5%;top:64%;height:15%"><img alt="" src="img/o_regadera.webp" style="height:100%"></div>'+[0,1,2,3,4].map(q=>`<i class="gota" style="left:${47+q*1.1}%;top:${84.5+q%2*1.5}%;animation-delay:${-q*.17}s"></i>`).join('');rel.push(setTimeout(()=>{if($('fx1')&&i===3)$('fx1').innerHTML=''},3200))}
+$('dice').textContent=['Un frijol seco parece dormido, pero está vivo y guarda alimento para empezar a crecer.','Queda abrigado bajo una capa delgada de tierra.','¡Listo! Mañana no habrá planta: ahora toca esperar varios días.'][k]})}},
+{t:'¿Qué necesita para despertar?',h:'<div class="fila">'+['Agua','Temperatura','Aire'].map((x,k)=>`<button type="button" class="op" data-k="${k}" aria-pressed="false">${x}</button>`).join('')+'</div><p class="dice" id="dice" aria-live="polite">Toca cada elemento y míralo en la tierra.</p><label for="dias">Pasan varios días</label><input type="range" id="dias" min="0" max="3" step="1" value="0"><p id="eta"></p>'+PIE,
+on(){$('fx1').innerHTML=`<div class="lupa" style="left:34.5%;top:47%;width:31%;height:49%"><svg viewBox="0 0 400 356" aria-hidden="true"><defs><linearGradient id="ci" x2="0" y2="1"><stop stop-color="#9fdcff"/><stop offset="1" stop-color="#eefaff"/></linearGradient></defs><rect width="400" height="150" fill="url(#ci)"/><path d="M0 150q50-12 100 0t100 0 100 0 100 0V356H0z" fill="#6d3f22"/><path d="M0 150q50-12 100 0t100 0 100 0 100 0" fill="none" stroke="#2b1608" stroke-width="6"/>
+<g fill="#54301a">${[[40,200,14],[90,300,18],[330,190,13],[360,290,19],[300,330,12],[30,330,11],[120,215,9],[285,250,10],[140,335,13]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.7}"/>`).join('')}</g>
+<g id="calor" class="e"><rect y="146" width="400" height="210" fill="#ff9a2e" opacity=".22"/><g transform="translate(34 36)" stroke="#2b1608" stroke-width="4"><rect x="-10" y="-22" width="20" height="66" rx="10" fill="#fff"/><path d="M0 2V46" stroke="#e02b20" stroke-width="8"/><circle cy="50" r="15" fill="#e02b20"/></g></g>
+<g id="aire" class="e" fill="#e8f7ff" stroke="#8cc7ea" stroke-width="2">${[[70,190],[60,260],[125,265],[105,185],[255,200],[270,290],[320,235],[355,205],[165,320],[230,325],[340,325],[20,290],[380,250],[150,200],[245,265]].map(([x,y],k)=>`<circle cx="${x}" cy="${y}" r="${5+k%4*1.6}"/>`).join('')}</g>
+<g id="agua" class="e" fill="#57b8ff" stroke="#14539a" stroke-width="2">${[[80,225],[150,240],[255,235],[310,215],[110,320],[215,300],[290,305],[180,180],[230,185],[350,255]].map(([x,y])=>`<path d="M${x} ${y-11}q9 12 0 18q-9-6 0-18z"/>`).join('')}</g>
+<g stroke="#2b1608" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g id="e0" class="e"><path d="M165 222c2-22 60-26 70-4 6 18-18 26-34 18-14 10-38 4-36-14z" fill="#f3ddb8"/><path d="M182 216q8-6 16-3M212 214q8 1 10 7" stroke="#a0522d" stroke-width="6"/></g>
+<g id="e1" class="e"><path d="M196 236c4 22-6 34 0 62" stroke="#2b1608" stroke-width="13"/><path d="M196 236c4 22-6 34 0 62" stroke="#fff1d0" stroke-width="7"/><path d="M165 222c2-22 60-26 70-4 6 18-18 26-34 18-14 10-38 4-36-14z" fill="#f3ddb8"/><path d="M182 216q8-6 16-3M212 214q8 1 10 7" stroke="#a0522d" stroke-width="6"/></g>
+<g id="e2" class="e"><g stroke="#2b1608" stroke-width="13"><path d="M200 212c4 30-6 60 0 108M198 256q-26 6-36 26M200 268q24 8 34 28"/></g><g stroke="#fff1d0" stroke-width="7"><path d="M200 212c4 30-6 60 0 108M198 256q-26 6-36 26M200 268q24 8 34 28"/></g><path d="M200 216V128c0-34 46-34 46-4" stroke-width="18"/><path d="M200 216V128c0-34 46-34 46-4" stroke="#a9d86b" stroke-width="9"/><path d="M232 124c-6 24 2 40 14 40s22-16 14-40z" fill="#e9d29a"/></g>
+<g id="e3" class="e"><g stroke="#2b1608" stroke-width="13"><path d="M200 212c4 34-6 70 0 126M198 240q-34 6-52 34M200 256q34 8 50 40M198 290q-24 8-32 30M200 300q18 6 28 24"/></g><g stroke="#fff1d0" stroke-width="7"><path d="M200 212c4 34-6 70 0 126M198 240q-34 6-52 34M200 256q34 8 50 40M198 290q-24 8-32 30M200 300q18 6 28 24"/></g><path d="M200 216V62" stroke-width="18"/><path d="M200 216V62" stroke="#7cc24a" stroke-width="9"/><path d="M200 112c-26-4-34 8-32 20 14 6 28 0 32-12zM200 112c26-4 34 8 32 20-14 6-28 0-32-12z" fill="#dcd58c"/><path d="M200 66c-22-46-70-42-84-24 6 34 54 44 84 24zM200 66c22-46 70-42 84-24-6 34-54 44-84 24z" fill="#63bd3a"/><path d="M190 60q-28-16-52-14M210 60q28-16 52-14" stroke-width="3"/></g></g>
+</svg></div>`;const d=$('dias'),et=()=>{const v=+d.value;[0,1,2,3].forEach(k=>$('e'+k).classList.toggle('si',k===v));const T=['Semilla: bajo la tierra, va absorbiendo agua.','Raíz: lo primero que sale crece hacia abajo.','Brote: el tallo se asoma doblado, como un ganchito.','Primeras hojas: con la luz del Sol, la planta ya fabrica su alimento.'][v];$('eta').textContent=T;d.setAttribute('aria-valuetext',T)};d.oninput=et;et();
+oye((k,b)=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$(['agua','calor','aire'][k]).classList.toggle('si',on);if(on)$('dice').textContent=['Agua: ablanda la cubierta de la semilla y activa su crecimiento.','Temperatura: el calor adecuado permite que la semilla despierte a su ritmo.','Aire: los espacios en el suelo llevan oxígeno a la raíz. Cuando sale el brote, la luz solar le permite hacer fotosíntesis.'][k]})}},
+{t:'¿Regamos o esperamos?',h:'<p>Reúne las cuatro pistas antes de decidir.</p>'+ops(['Lluvia','Temperatura','Suelo','Pronóstico'],'¿Por dónde empezamos?')+'<details><summary>¿Sabías que…?</summary><p>El agua regresa al aire desde el suelo por <b>evaporación</b> y desde las hojas por <b>transpiración</b>. Juntas forman la <b>evapotranspiración</b>. El sol, la temperatura, el viento y la humedad del aire hacen que ocurra más rápido o más lento.</p></details>'+PIE,
+on(){const A=[[20.9,63,8.6,21],[35.2,63,7.6,24],[42.5,85,10,14],[76,43,14,22]],v=new Set();$('fx1').innerHTML=A.map(([x,y,w,h])=>`<i class="aro" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%"></i>`).join('');const T=['El pluviómetro mide la lluvia que cayó. Ojo: no toda se queda en el suelo; una parte escurre o baja muy hondo.','Con más calor, el suelo y las plantas suelen perder agua más rápido.','Tocar la tierra ayuda: ¿se siente seca, húmeda o encharcada?','Si viene lluvia, quizá convenga esperar. El pronóstico ayuda a planificar, pero no reemplaza mirar el huerto.'];
+oye((k,b)=>{unica(b);v.add(k);$('fx1').querySelectorAll('.aro').forEach((a,q)=>a.classList.toggle('si',q===k));$('dice').textContent=T[k]+(v.size===4?' ¡Ya tienes las cuatro pistas! Juntas ayudan a decidir mejor.':'')})}},
+{t:'Elige tu semilla para 2027',h:'<p>En familia: ¿qué quieren cultivar este año?</p>'+ops(['Curiosidad<small>hacer preguntas y aprender algo nuevo</small>','Naturaleza<small>cuidar el agua y respetar los seres vivos</small>','Bondad<small>ayudar a quienes nos rodean</small>','Paciencia<small>respetar los tiempos para crecer</small>','Esperanza<small>seguir intentándolo con alegría</small>'],'Toca una y mira qué brota.')+'<button type="button" class="b" id="cmp" style="color:#fff" disabled>Compartir mi semilla</button>'+PIE,
+on(){const V=['Curiosidad','Naturaleza','Bondad','Paciencia','Esperanza'],T=['hacer preguntas y aprender algo nuevo','cuidar el agua y respetar los seres vivos','ayudar a quienes nos rodean','respetar los tiempos para crecer','seguir intentándolo con alegría'];let e=-1;
+oye((k,b)=>{unica(b);e=k;$('fx1').innerHTML=`<img class="crece" alt="" src="img/o_brote.webp" style="left:52.5%;top:51%;height:26%;filter:drop-shadow(.3cqw .5cqw .4cqw #04081e70)"><b class="cartel" style="left:60%;top:47.5%">${V[k]}</b>`;$('dice').textContent=`Tu semilla es ${V[k].toLowerCase()}: ${T[k]}. ¡A regarla un poquito cada día!`;$('cmp').disabled=false;$('cmp').textContent='Compartir mi semilla'});
+$('cmp').onclick=()=>comparte($('cmp'),`Mi semilla para 2027 es ${V[e].toLowerCase()}: ${T[e]}. — Nubis y la semilla del primer amanecer`)}},
+{t:'Algo bueno para hoy',h:'<p>Suelta semillas buenas al viento del lago.</p>'+ops(['Un gracias','Un abrazo','Una pregunta','Una ayuda','Un árbol cuidado','Una sonrisa'],'¿Cuál puedes sembrar hoy mismo?')+PIE,
+on(){let n=0;const V=['Un gracias','Un abrazo','Una pregunta','Una ayuda','Un árbol cuidado','Una sonrisa'];oye((k,b)=>{n++;unica(b);const s=document.createElement('span');s.className='suelta';s.textContent=V[k];s.style.cssText=`--dx:${-10+(n*37)%64}cqw;--dy:${-32+(n*13)%40}cqw;--g:${-12+(n*7)%24}deg`+(quieto?`;left:${12+(n*23)%60}%;top:${8+(n*17)%50}%`:'');$('fx1').append(s);while($('fx1').children.length>7)$('fx1').firstChild.remove();s.onanimationend=()=>s.remove();$('dice').textContent=`${V[k]}: pequeño hoy, grande con el tiempo.`+(n>=3?' ¡Mira cuántas semillas llevas!':'')})}}
+];
+async function comparte(b,t){const u=location.href.split('#')[0];if(navigator.share)try{return await navigator.share({title:document.title,text:t,url:u})}catch(e){if(e.name==='AbortError')return}try{await navigator.clipboard.writeText((t?t+' ':'')+u);b.textContent='¡Copiado!'}catch(e){b.textContent='No se pudo copiar'}}
+// ---- narración: audio/<voz>/EE_K.mp3. audio/voz.js dice qué voces existen. Sin reproducción automática ni voz del navegador. ----
+const VOC=Object.assign({azure:false,local:false},window.VOCES);let voz=VOC.local?'local':VOC.azure?'azure':'';
+const au=new Audio(),fx=new Audio();fx.volume=.8;let sona=false,k1=0,uno=false,esp;
+const arch=k=>`audio/${voz}/${String(i+1).padStart(2,'0')}_${k}.mp3`,cont=k=>Math.max(0,E[i].m.findIndex(g=>g.includes(k)));
+function marca(k){if(k&&E[i].ded)asoma(k);if(k){const m=cont(k-1);if(m!==mo)paso(m)}document.querySelectorAll('.voz').forEach(p=>p.classList.remove('voz'));if(k){document.querySelectorAll(`[data-l="${k}"]`).forEach(p=>p.classList.add('voz'));const p=document.querySelector('#dial .voz');if(p)$('mas').scrollTop=p.offsetTop-$('mas').offsetTop-6}}
+function boton(){$('nar').textContent=sona?'Pausar':'Narrar';$('nar').setAttribute('aria-pressed',sona)}
+function suena(f){fx.src=`audio/amb/${f}.mp3`;fx.play().catch(()=>{})}
+function escena(){sona=true;uno=false;boton();if(!E[i].ded)suena(i?'cambio':'tema');clearTimeout(esp);esp=setTimeout(()=>decir(1),E[i].ded?1800:i?650:2200)}
+function parar(){if(E[i].ded)asoma(9);sona=false;clearTimeout(esp);au.pause();fx.pause();marca(0);boton()}
+function decir(k,solo){clearTimeout(esp);sona=true;uno=!!solo;k1=k;marca(k);boton();au.src=arch(k);au.play().catch(e=>{if(e.name!=='AbortError')parar()})}
+au.onended=()=>{if(uno)return parar();if(k1<E[i].d.length)esp=setTimeout(()=>decir(k1+1),280);else if(i<E.length-1)esp=setTimeout(()=>{ver(i+1,0,1);escena()},900);else{parar();suena('final')}};
+$('nar').onclick=()=>sona?parar():escena();
+if(voz){$('nar').hidden=false;document.body.classList.add('con-voz');$('hoja').addEventListener('click',v=>{const p=v.target.closest('[data-l]');if(p&&!String(getSelection()))decir(+p.dataset.l,1)})}
+if(VOC.local&&VOC.azure){$('voz').hidden=false;$('voz').value=voz;$('voz').onchange=()=>{voz=$('voz').value;if(sona)parar()}}
+$('pts').innerHTML=E.map((e,k)=>`<button type="button" data-k="${k}" aria-label="${e.ded?'Dedicatoria':'Escena '+(k+1)}: ${e.t}"></button>`).join('');
+$('pts').onclick=v=>{const b=v.target.closest('button');if(b)ver(+b.dataset.k,1)};
+$('ant').onclick=()=>avanza(-1);$('sig').onclick=()=>avanza(1);
+if(!document.documentElement.requestFullscreen)$('pant').hidden=true;$('pant').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});
+document.addEventListener('click',v=>{if(v.target.closest('[data-otra]'))ver(0,1);const c=v.target.closest('[data-comp]');if(c)comparte(c,'')});
+addEventListener('keydown',v=>{if(v.altKey||v.ctrlKey||v.metaKey||/INPUT|SELECT/.test(v.target.tagName))return;if(v.key==='ArrowRight')avanza(1);if(v.key==='ArrowLeft')avanza(-1)});
+let x0=null,y0;$('esc').addEventListener('pointerdown',v=>{x0=v.clientX;y0=v.clientY});addEventListener('pointerup',v=>{if(x0===null)return;const d=v.clientX-x0,e=v.clientY-y0;x0=null;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(e)*1.5)avanza(d<0?1:-1)});addEventListener('pointercancel',()=>x0=null);
+$('esc').addEventListener('pointermove',v=>{const r=$('esc').getBoundingClientRect();gx=lim(((v.clientX-r.left)/r.width-.5)*2);gy=lim(((v.clientY-r.top)/r.height-.5)*2);uso=performance.now()});
+addEventListener('deviceorientation',v=>{if(v.gamma==null||v.beta==null)return;const an=((screen.orientation&&screen.orientation.angle)??window.orientation??0)%360;let x=v.gamma,y=v.beta;if(an===90)[x,y]=[v.beta,-v.gamma];else if(an===270||an===-90)[x,y]=[-v.beta,v.gamma];else if(an===180)[x,y]=[-x,-y];
+if(!bas||Math.abs(x-bas[0])>50||Math.abs(y-bas[1])>50)bas=[x,y];bas[0]+=(x-bas[0])*.006;bas[1]+=(y-bas[1])*.006;ox=lim((x-bas[0])/11);oy=lim((y-bas[1])/13);og=performance.now()});
+addEventListener('click',()=>{if(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission)DeviceOrientationEvent.requestPermission().catch(()=>{})},{once:true});
+new ResizeObserver(()=>acomoda()).observe($('esc'));if(document.fonts)document.fonts.ready.then(acomoda);
+$('esc').addEventListener('dragstart',v=>v.preventDefault());
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&sona)parar()});
+addEventListener('hashchange',()=>ver((parseInt(location.hash.slice(1))||1)-1));
+ver((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>

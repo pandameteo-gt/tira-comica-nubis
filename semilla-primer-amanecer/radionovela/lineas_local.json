@@ -1,0 +1,451 @@
+[
+ {
+  "id": "01_1",
+  "ref": "narrador",
+  "text": "La última noche de dos mil veintiséis, Nubis miró las luces de Guatemala desde el Observatorio y esperó el año nuevo.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "01_1_s21"
+ },
+ {
+  "id": "01_2",
+  "ref": "nubis",
+  "text": "¿Será que mañana el Sol también estrenará algo?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "01_2_s33b"
+ },
+ {
+  "id": "01_3",
+  "ref": "cientifica",
+  "text": "¡Mañana temprano iremos al occidente a descubrirlo!",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "01_3_s21"
+ },
+ {
+  "id": "02_1",
+  "ref": "cientifica",
+  "text": "La Tierra gira sobre sí misma; por eso tenemos día y noche. Al mismo tiempo, da una vuelta alrededor del Sol en aproximadamente un año.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "02_1_s7"
+ },
+ {
+  "id": "02_2",
+  "ref": "nubis",
+  "text": "¡Y ni siquiera hemos tenido que comprar boleto para este viaje!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "02_2_s7"
+ },
+ {
+  "id": "02_3",
+  "ref": "cientifica",
+  "text": "El calendario cambia esta noche, pero nuestro planeta sigue su camino con calma.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "02_3_s7"
+ },
+ {
+  "id": "03_1",
+  "ref": "narrador",
+  "text": "Al amanecer del primero de enero, Nubis llegó a las orillas del lago de Atitlán, sintiendo el aire fresco de la mañana.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "03_1_s21"
+ },
+ {
+  "id": "03_2",
+  "ref": "nubis",
+  "text": "¡Miren esa luz! Parece que Guatemala está estrenando colores.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "03_2_s21b"
+ },
+ {
+  "id": "04_1",
+  "ref": "nubis",
+  "text": "¡Buenos días! ¿Qué estás guardando en la tierra?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "04_1_s48"
+ },
+ {
+  "id": "04_2",
+  "ref": "gotita",
+  "text": "Es un frijol. Lo estoy sembrando para comenzar el año.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33
+  ],
+  "elegida": "04_2_s21"
+ },
+ {
+  "id": "04_3",
+  "ref": "nubis",
+  "text": "¿Y mañana tendremos una planta enorme con vainas?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "04_3_s33b"
+ },
+ {
+  "id": "04_4",
+  "ref": "gotita",
+  "text": "¡Paciencia Nubis! Primero debe despertar bajo la tierra.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33
+  ],
+  "elegida": "04_4_s7"
+ },
+ {
+  "id": "05_1",
+  "ref": "gotita",
+  "text": "Para germinar, la semilla necesita agua justa, buena temperatura y aire entre los granos de tierra.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33
+  ],
+  "elegida": "05_1_s7"
+ },
+ {
+  "id": "05_2",
+  "ref": "nubis",
+  "text": "¿Entonces le echo toda el agua de la regadera?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "05_2_s21"
+ },
+ {
+  "id": "05_3",
+  "ref": "gotita",
+  "text": "¡No, cuidado! Si la inundamos, el suelo se queda sin aire y la semilla no puede respirar.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33
+  ],
+  "elegida": "05_3_s33"
+ },
+ {
+  "id": "05_4",
+  "ref": "nubis",
+  "text": "¡Vaya! Cuidar algo también significa saber cuándo parar y aprender a esperar.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "05_4_s33"
+ },
+ {
+  "id": "06_1",
+  "ref": "nubis",
+  "text": "Y si no podemos ver debajo de la tierra, ¿cómo sabemos cuándo necesita agua?",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "06_1_s48b"
+ },
+ {
+  "id": "06_2",
+  "ref": "cientifica",
+  "text": "Observando la lluvia, la temperatura y qué tan húmedo está el suelo. El pronóstico del tiempo también ayuda a planificar el riego, sobre todo en meses secos.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "06_2_s21"
+ },
+ {
+  "id": "06_3",
+  "ref": "gotita",
+  "text": "Así protegemos la planta y cuidamos cada gota de agua.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33
+  ],
+  "elegida": "06_3_s21"
+ },
+ {
+  "id": "06_4",
+  "ref": "nubis",
+  "text": "¡Eso es agrometeorología! La ciencia que acompaña al campo entendiendo el tiempo.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "06_4_s7b"
+ },
+ {
+  "id": "07_1",
+  "ref": "narrador",
+  "text": "Mientras anotaba en su libreta, Nubis comprendió que no solo se siembran semillas en la tierra.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "07_1_s21"
+ },
+ {
+  "id": "07_2",
+  "ref": "nubis",
+  "text": "También podemos sembrar curiosidad, bondad y paciencia… ¡y regarlas un poquito cada día!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "07_2_s48"
+ },
+ {
+  "id": "08_1",
+  "ref": "narrador",
+  "text": "Nubis miró el nuevo amanecer sobre el lago y sonrió.",
+  "ex": 0.5,
+  "cfg": 0.5,
+  "seeds": [
+   7,
+   21
+  ],
+  "elegida": "08_1_s7"
+ },
+ {
+  "id": "08_2",
+  "ref": "nubis",
+  "text": "No hace falta cambiar el mundo en un solo día. Basta con sembrar algo bueno hoy y cuidarlo con cariño.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "08_2_s33b"
+ },
+ {
+  "id": "08_3",
+  "ref": "nubis",
+  "text": "¡Feliz dos mil veintisiete, Guatemala!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "08_3_s33"
+ },
+ {
+  "id": "09_1",
+  "ref": "nubis",
+  "text": "Que nuestros sueños encuentren raíces.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "09_1_s7"
+ },
+ {
+  "id": "09_2",
+  "ref": "nubis",
+  "text": "Que este nuevo año nos encuentre con curiosidad para aprender, paciencia para crecer y generosidad para compartir.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "09_2_s33b"
+ },
+ {
+  "id": "09_3",
+  "ref": "nubis",
+  "text": "¡Feliz dos mil veintisiete, Guatemala!",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "09_3_s33"
+ },
+ {
+  "id": "09_4",
+  "ref": "nubis",
+  "text": "Con cariño Nubis.",
+  "ex": 0.6,
+  "cfg": 0.45,
+  "seeds": [
+   7,
+   21,
+   33,
+   48
+  ],
+  "alt": [
+   0.75,
+   0.35
+  ],
+  "elegida": "09_4_s48"
+ }
+]
